@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: guestfs-tools 1.57.6\n"
 "Report-Msgid-Bugs-To: guestfs@lists.libguestfs.org\n"
 "POT-Creation-Date: 2026-12-01 12:25+0000\n"
-"PO-Revision-Date: 2026-11-23 19:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:46+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/guestfs-tools-docs-master/lv/>\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. type: =head1
 #: align/virt-alignment-scan.pod:1 builder/virt-builder-repository.pod:8
@@ -588,8 +588,7 @@ msgstr ""
 #: format/virt-format.pod:106 log/virt-log.pod:99 ls/virt-ls.pod:337
 #: sysprep/virt-sysprep.pod:185 tail/virt-tail.pod:117
 msgid "forces raw format (no auto-detection) for F<disk.img>."
-msgstr ""
-"piespiež raw formātu (bez automātiskas noteikšanas) failam F<disk.img>."
+msgstr "piespiež raw formātu (bez automātiskas noteikšanas) datnei F<disk.img>."
 
 #. type: verbatim
 #: align/virt-alignment-scan.pod:158
@@ -611,8 +610,8 @@ msgid ""
 "forces raw format (no auto-detection) for F<disk.img> and reverts to auto-"
 "detection for F<another.img>."
 msgstr ""
-"piespiež raw formātu (bez automātiskas noteikšanas) failam F<disk.img> un "
-"atgriežas pie automātiskas noteikšanas failam F<another.img>."
+"piespiež raw formātu (bez automātiskas noteikšanas) datnei F<disk.img> un "
+"atgriežas pie automātiskas noteikšanas datnei F<another.img>."
 
 #. type: textblock
 #: align/virt-alignment-scan.pod:163 cat/virt-cat.pod:122
@@ -877,7 +876,7 @@ msgid ""
 "network-attached storage."
 msgstr ""
 "lokālai krātuvei jaunos cietajos diskos ar 4 kilobaitu fiziskajiem "
-"sektoriem; failu krātuvei failu sistēmās ar 4 kilobaitu bloka izmēru; vai "
+"sektoriem; datņu krātuvei datņu sistēmās ar 4 kilobaitu bloka izmēru; vai "
 "dažiem tīklam pievienotas krātuves tipiem."
 
 #. type: =item
@@ -1437,10 +1436,9 @@ msgid ""
 "C<img> or without extension, extracts data from them and creates or updates "
 "the C<index> file."
 msgstr ""
-"Virt-builder-repository iet cauri failiem argumentā norādītajā direktorijā, "
-"saspiež failus, kuru nosaukums beidzas ar C<qcow2>, C<raw>, C<img> vai "
-"kuriem nav paplašinājuma, izgūst no tiem datus un izveido vai atjaunina "
-"failu C<index>."
+"Virt-builder-repository iet cauri datnēm argumentā norādītajā mapē, saspiež "
+"datnes, kuru nosaukums beidzas ar C<qcow2>, C<raw>, C<img> vai kurām nav "
+"paplašinājuma, izgūst no tām datus un izveido vai atjaunina datni C<index>."
 
 #. type: textblock
 #: builder/virt-builder-repository.pod:29
@@ -1450,9 +1448,9 @@ msgid ""
 "existing index file. If data are still missing after this, they are prompted "
 "in interactive mode, otherwise an error will be triggered."
 msgstr ""
-"Dažus indeksa failam vajadzīgos ar attēlu saistītos datus nevar aprēķināt no "
-"attēla faila. virt-builder-repository vispirms mēģina tos atrast esošajā "
-"indeksa failā. Ja dati pēc tam joprojām trūkst, interaktīvajā režīmā tie "
+"Dažus indeksa datnei vajadzīgos ar attēlu saistītos datus nevar aprēķināt no "
+"attēla datnes. virt-builder-repository vispirms mēģina tos atrast esošajā "
+"indeksa datnē. Ja dati pēc tam joprojām trūkst, interaktīvajā režīmā tie "
 "tiek pieprasīti, citādi tiek izraisīta kļūda."
 
 #. type: textblock
@@ -1461,7 +1459,7 @@ msgid ""
 "If a C<KEYID> is provided, the generated index file will be signed with this "
 "GPG key."
 msgstr ""
-"Ja norādīts C<KEYID>, ģenerētais indeksa fails tiks parakstīts ar šo GPG "
+"Ja norādīts C<KEYID>, ģenerētā indeksa datne tiks parakstīta ar šo GPG "
 "atslēgu."
 
 #. type: =head1
@@ -1483,7 +1481,7 @@ msgid ""
 "Create a folder and copy the disk image template files in it. Then run a "
 "command like the following one:"
 msgstr ""
-"Izveidojiet mapi un nokopējiet tajā diska attēlu veidņu failus. Pēc tam "
+"Izveidojiet mapi un nokopējiet tajā diska attēlu veidņu datnes. Pēc tam "
 "izpildiet šādu komandu:"
 
 #. type: verbatim
@@ -1505,8 +1503,8 @@ msgid ""
 "containing sections like this one:"
 msgstr ""
 "Ņemiet vērā, ka šī piemēra komanda darbojas interaktīvajā režīmā. Lai "
-"darbotos automatizētajā režīmā, pirms komandas izpildes jāizveido minimāls "
-"indeksa fails ar šādām sadaļām:"
+"darbotos automatizētajā režīmā, pirms komandas izpildes jāizveido minimāla "
+"indeksa datne ar šādām sadaļām:"
 
 #. type: verbatim
 #: builder/virt-builder-repository.pod:51
@@ -1529,11 +1527,12 @@ msgid ""
 "values are computed by inspecting the disk image.  For more information, see "
 "L<virt-builder(1)/Creating and signing the index file>."
 msgstr ""
-"Faila vērtībai jāatbilst attēla nosaukumam ar piedēkli C<.xz>, ja nav "
+"Datnes vērtībai jāatbilst attēla nosaukumam ar piedēkli C<.xz>, ja nav "
 "norādīts parametrs I<--no-compression>, vai attēla nosaukumam, ja saspiešana "
 "netiek izmantota. Citus neobligātos datus var aizpildīt iepriekš. "
 "Noklusējuma vērtības tiek aprēķinātas, inspicējot diska attēlu.  Plašāku "
-"informāciju skatiet L<virt-builder(1)/Indeksa faila izveide un parakstīšana>."
+"informāciju skatiet L<virt-builder(1)/Indeksa datnes izveide un parakstīšana>"
+"."
 
 #. type: =head2
 #: builder/virt-builder-repository.pod:61
@@ -1548,7 +1547,7 @@ msgid ""
 "in the repository folder."
 msgstr ""
 "Šajā lietojuma gadījumā repozitorijam jāpievieno jauns attēls vai esoša "
-"attēla jauna redakcija. Ievietojiet atbilstošos attēlu veidņu failus "
+"attēla jauna redakcija. Ievietojiet atbilstošās attēlu veidņu datnes "
 "repozitorija mapē."
 
 #. type: textblock
@@ -1557,7 +1556,7 @@ msgid ""
 "To update the revision of an image, the file needs to have the same name "
 "than the existing one (without the C<xz> extension)."
 msgstr ""
-"Lai atjauninātu attēla redakciju, failam jābūt ar tādu pašu nosaukumu kā "
+"Lai atjauninātu attēla redakciju, datnei jābūt ar tādu pašu nosaukumu kā "
 "esošajam (bez paplašinājuma C<xz>)."
 
 #. type: textblock
@@ -1569,7 +1568,7 @@ msgid ""
 "tool."
 msgstr ""
 "Tāpat kā repozitorija izveides gadījumā, automatizētajam režīmam indeksa "
-"failam var pievienot minimālu fragmentu. To var izdarīt arī parakstītā "
+"datnei var pievienot minimālu fragmentu. To var izdarīt arī parakstītā "
 "indeksā, lai gan tas var šķist dīvaini: rīks indeksu parakstīs vēlreiz."
 
 #. type: textblock
@@ -1579,13 +1578,13 @@ msgid ""
 "file before running virt-builder-repository."
 msgstr ""
 "Lai noņemtu attēlu no repozitorija, vienkārši noņemiet atbilstošo attēla "
-"failu pirms virt-builder-repository palaišanas."
+"datni pirms virt-builder-repository palaišanas."
 
 #. type: textblock
 #: builder/virt-builder-repository.pod:78
 msgid ""
 "Then running the following command will complete and update the index file:"
-msgstr "Pēc tam šīs komandas izpilde pabeigs un atjauninās indeksa failu:"
+msgstr "Pēc tam šīs komandas izpilde pabeigs un atjauninās indeksa datni:"
 
 #. type: textblock
 #: builder/virt-builder-repository.pod:83
@@ -1617,9 +1616,9 @@ msgid ""
 "this to add gpg parameters, for example to specify an alternate home "
 "directory:"
 msgstr ""
-"Norādīt alternatīvu L<gpg(1)> (GNU Privacy Guard) bināro failu.  To var "
+"Norādīt alternatīvu L<gpg(1)> (GNU Privacy Guard) bināro datni.  To var "
 "izmantot arī gpg parametru pievienošanai, piemēram, lai norādītu alternatīvu "
-"mājas direktoriju:"
+"mājas mapi:"
 
 #. type: verbatim
 #: builder/virt-builder-repository.pod:101
@@ -1664,7 +1663,7 @@ msgid ""
 "key to use. This value is passed to gpg’s I<--default-key> option and can "
 "thus be an email address or a fingerprint."
 msgstr ""
-"Norādīt GPG atslēgu repozitorija indeksa faila parakstīšanai.  Ja nav "
+"Norādīt GPG atslēgu repozitorija indeksa datnes parakstīšanai.  Ja nav "
 "norādīta, indekss paliks neparakstīts. C<KEYID> identificē izmantojamo GPG "
 "atslēgu. Šī vērtība tiek nodota gpg opcijai I<--default-key>, tāpēc tā var "
 "būt e-pasta adrese vai nospiedums."
@@ -1767,7 +1766,7 @@ msgid ""
 "ANSI colour sequences are disabled unless you use this option."
 msgstr ""
 "Izmantot ANSI krāsu secības ziņojumu iekrāsošanai.  Tas ir noklusējums, ja "
-"izvade ir tty.  Ja programmas izvade ir pāradresēta uz failu, ANSI krāsu "
+"izvade ir tty.  Ja programmas izvade ir pāradresēta uz datni, ANSI krāsu "
 "secības tiek atspējotas, ja vien neizmantojat šo opciju."
 
 #. type: textblock
@@ -1809,7 +1808,7 @@ msgid ""
 "wrapping is disabled unless you use this option."
 msgstr ""
 "Aplauzt kļūdu, brīdinājumu un informatīvos ziņojumus.  Tas ir noklusējums, "
-"ja izvade ir tty.  Ja programmas izvade ir pāradresēta uz failu, aplaušana "
+"ja izvade ir tty.  Ja programmas izvade ir pāradresēta uz datni, aplaušana "
 "tiek atspējota, ja vien neizmantojat šo opciju."
 
 #. type: =head1
@@ -1837,7 +1836,7 @@ msgid ""
 "repository binary.  Typical output looks like this:"
 msgstr ""
 "Izmantojiet opciju vienu pašu, lai noskaidrotu virt-builder-repository "
-"binārā faila spējas.  Tipiska izvade izskatās šādi:"
+"binārās datnes spējas.  Tipiska izvade izskatās šādi:"
 
 #. type: verbatim
 #: builder/virt-builder-repository.pod:193
@@ -1870,7 +1869,7 @@ msgid ""
 "It is possible to specify a format string for controlling the output; see "
 "L<guestfs(3)/ADVANCED MACHINE READABLE OUTPUT>."
 msgstr ""
-"Izvades vadībai var norādīt formāta virkni; skatiet L<guestfs(3)/PAPLAŠINĀTA "
+"Izvades vadībai var norādīt formāta virkni; skatiet L<guestfs(3)/PAPILDU "
 "MAŠĪNLASĀMA IZVADE>."
 
 #. type: textblock
@@ -2115,9 +2114,9 @@ msgid ""
 "will be F<fedora-41.img>.  You can change the output filename using the I<-"
 "o> option:"
 msgstr ""
-"Izvades faila nosaukums tiek atvasināts no veidnes nosaukuma, tāpēc iepriekš "
-"minētajā gadījumā tas būs F<fedora-41.img>.  Izvades faila nosaukumu var "
-"mainīt ar opciju I<-o>:"
+"Izvades datnes nosaukums tiek atvasināts no veidnes nosaukuma, tāpēc "
+"iepriekš minētajā gadījumā tas būs F<fedora-41.img>.  Izvades datnes "
+"nosaukumu var mainīt ar opciju I<-o>:"
 
 #. type: verbatim
 #: builder/virt-builder.pod:83
@@ -2152,7 +2151,7 @@ msgstr ""
 #: builder/virt-builder.pod:90
 msgid "As above, but write the output in qcow2 format to F<fedora-41.qcow2>."
 msgstr ""
-"Tāpat kā iepriekš, bet izvadi rakstīt qcow2 formātā failā F<fedora-41.qcow2>."
+"Tāpat kā iepriekš, bet izvadi rakstīt qcow2 formātā datnē F<fedora-41.qcow2>."
 
 #. type: verbatim
 #: builder/virt-builder.pod:92
@@ -2209,7 +2208,7 @@ msgid ""
 "Create a Fedora 41 image.  The root password is taken from the file F</tmp/"
 "rootpw>."
 msgstr ""
-"Izveidot Fedora 41 attēlu.  Root parole tiek ņemta no faila F</tmp/rootpw>."
+"Izveidot Fedora 41 attēlu.  Root parole tiek ņemta no datnes F</tmp/rootpw>."
 
 #. type: textblock
 #: builder/virt-builder.pod:109
@@ -2229,7 +2228,7 @@ msgstr ""
 #. type: =head2
 #: builder/virt-builder.pod:114
 msgid "Set the hostname"
-msgstr "Resursdatora nosaukuma iestatīšana"
+msgstr "Iestatīt resursdatora nosaukumu"
 
 #. type: verbatim
 #: builder/virt-builder.pod:116
@@ -2311,10 +2310,10 @@ msgid ""
 msgstr ""
 "Ir daudz opciju, kas ļauj pielāgot instalāciju.  Tostarp: I<--run>/I<--run-"
 "command>, kas izpilda čaulas skriptu vai komandu diska attēla ģenerēšanas "
-"laikā un ļauj pievienot vai rediģēt failus, kas nonāk diska attēlā.  I<--"
+"laikā un ļauj pievienot vai rediģēt datnes, kas nonāk diska attēlā.  I<--"
 "firstboot>/I<--firstboot-command>, kas ļauj pievienot skriptus/komandas, kas "
-"tiek izpildītas viesa pirmajā sāknēšanā.  I<--edit> failu rediģēšanai.  I<--"
-"upload> failu augšupielādei."
+"tiek izpildītas viesa pirmajā sāknēšanā.  I<--edit> datņu rediģēšanai.  I<--"
+"upload> datņu augšupielādei."
 
 #. type: verbatim
 #: builder/virt-builder.pod:146
@@ -2440,7 +2439,7 @@ msgid ""
 "label in your run-scripts:"
 msgstr ""
 "Droši vien vēlēsieties pārliecināties, ka pievienoto disku sējumiem vai "
-"failu sistēmām ir etiķetes (vai izmantot ISO sējuma nosaukumu), lai "
+"datņu sistēmām ir etiķetes (vai izmantot ISO sējuma nosaukumu), lai "
 "palaišanas skriptos tos varētu montēt pēc etiķetes:"
 
 #. type: verbatim
@@ -2504,9 +2503,9 @@ msgid ""
 "If not set, defaults to either F<$XDG_CACHE_HOME/virt-builder/> or "
 "F<$HOME/.cache/virt-builder/>."
 msgstr ""
-"I<--cache> DIR iestata direktoriju, ko izmantot/pārbaudīt kešotajiem veidņu "
-"failiem.  Ja nav iestatīts, pēc noklusējuma tā ir F<$XDG_CACHE_HOME/virt-"
-"builder/> vai F<$HOME/.cache/virt-builder/>."
+"I<--cache> DIR iestata mapi, ko izmantot/pārbaudīt kešotajām veidņu datnēm.  "
+"Ja nav iestatīts, pēc noklusējuma tā ir F<$XDG_CACHE_HOME/virt-builder/> vai "
+"F<$HOME/.cache/virt-builder/>."
 
 #. type: textblock
 #: builder/virt-builder.pod:219
@@ -2570,7 +2569,7 @@ msgid ""
 "Specify an alternate L<curl(1)> binary.  You can also use this to add curl "
 "parameters, for example to disable https certificate checks:"
 msgstr ""
-"Norādīt alternatīvu L<curl(1)> bināro failu.  To var izmantot arī curl "
+"Norādīt alternatīvu L<curl(1)> bināro datni.  To var izmantot arī curl "
 "parametru pievienošanai, piemēram, lai atspējotu https sertifikātu pārbaudes:"
 
 #. type: verbatim
@@ -2604,7 +2603,7 @@ msgid ""
 "Don’t delete the output file on failure to build.  You can use this to debug "
 "failures to run scripts.  See L</DEBUGGING BUILDS> for ways to debug images."
 msgstr ""
-"Neizdzēst izvades failu, ja būvēšana neizdodas.  To var izmantot skriptu "
+"Neizdzēst izvades datni, ja būvēšana neizdodas.  To var izmantot skriptu "
 "izpildes kļūmju atkļūdošanai.  Attēlu atkļūdošanas veidus skatiet L</"
 "ATKĻŪDOŠANAS BŪVES>."
 
@@ -2614,7 +2613,7 @@ msgid ""
 "The default is to delete the output file if virt-builder fails (or, for "
 "example, some script that it runs fails)."
 msgstr ""
-"Pēc noklusējuma izvades fails tiek izdzēsts, ja virt-builder neizdodas (vai, "
+"Pēc noklusējuma izvades datne tiek izdzēsta, ja virt-builder neizdodas (vai, "
 "piemēram, neizdodas kāds tā izpildīts skripts)."
 
 #. type: =item
@@ -2673,7 +2672,7 @@ msgid ""
 "To create an old-style qcow2 file (for compatibility with RHEL 6 or very old "
 "qemu E<lt> 1.1), after running virt-builder, use this command:"
 msgstr ""
-"Lai izveidotu vecā stila qcow2 failu (saderībai ar RHEL 6 vai ļoti veco qemu "
+"Lai izveidotu vecā stila qcow2 datni (saderībai ar RHEL 6 vai ļoti veco qemu "
 "E<lt> 1.1), pēc virt-builder izpildes izmantojiet šo komandu:"
 
 #. type: verbatim
@@ -2709,7 +2708,7 @@ msgid ""
 "get-kernel(1)>, which has more options for the file extraction."
 msgstr ""
 "Ņemiet vērā, ka šī metode ir B<novecojusi>: tam ir atsevišķs rīks L<virt-get-"
-"kernel(1)> ar vairāk opcijām failu izvilkšanai."
+"kernel(1)> ar vairāk opcijām datņu izvilkšanai."
 
 #. type: textblock
 #: builder/virt-builder.pod:301
@@ -2717,8 +2716,8 @@ msgid ""
 "The kernel and initramfs are written to the current directory, unless you "
 "also specify the I<--output> C<outputdir> B<directory> name."
 msgstr ""
-"Kodols un initramfs tiek ierakstīti pašreizējā direktorijā, ja vien "
-"nenorādāt arī I<--output> C<outputdir> B<direktorijas> nosaukumu."
+"Kodols un initramfs tiek ierakstīti pašreizējā mapē, ja vien nenorādāt arī "
+"I<--output> C<outputdir> B<mapes> nosaukumu."
 
 #. type: textblock
 #: builder/virt-builder.pod:304 get-kernel/virt-get-kernel.pod:15
@@ -2738,9 +2737,8 @@ msgid ""
 "of a guest, see L<virt-copy-out(1)>."
 msgstr ""
 "Ja viesī ir vairāki kodoli, tiek izvēlēts tas, kuram ir lielākais versijas "
-"numurs.  Patvaļīgu kodolu izvilkšanai no diska attēla skatiet "
-"L<guestfish(1)>.  Visas viesa direktorijas F</boot> izvilkšanai skatiet "
-"L<virt-copy-out(1)>."
+"numurs.  Patvaļīgu kodolu izvilkšanai no diska attēla skatiet L<guestfish(1)>"
+".  Visas viesa mapes F</boot> izvilkšanai skatiet L<virt-copy-out(1)>."
 
 #. type: textblock
 #: builder/virt-builder.pod:314
@@ -2748,7 +2746,7 @@ msgid ""
 "Specify an alternate L<gpg(1)> (GNU Privacy Guard) binary.  By default virt-"
 "builder looks for either C<gpg2> or C<gpg> in the C<$PATH>."
 msgstr ""
-"Norādīt alternatīvu L<gpg(1)> (GNU Privacy Guard) bināro failu.  Pēc "
+"Norādīt alternatīvu L<gpg(1)> (GNU Privacy Guard) bināro datni.  Pēc "
 "noklusējuma virt-builder meklē C<gpg2> vai C<gpg> mainīgajā C<$PATH>."
 
 #. type: textblock
@@ -2758,7 +2756,7 @@ msgid ""
 "alternate home directory:"
 msgstr ""
 "To var izmantot arī gpg parametru pievienošanai, piemēram, lai norādītu "
-"alternatīvu mājas direktoriju:"
+"alternatīvu mājas mapi:"
 
 #. type: verbatim
 #: builder/virt-builder.pod:320
@@ -2886,7 +2884,7 @@ msgid ""
 "memory."
 msgstr ""
 "Mainīt I<--run> skriptiem piešķirtās atmiņas apjomu.  Palieliniet to, ja "
-"konstatējat, ka I<--run> skriptiem vai opcijai I<--install> pietrūkst "
+"konstatējat, ka I<--run> skriptiem vai opcijai I<--install> nepietiek "
 "atmiņas."
 
 #. type: textblock
@@ -3038,13 +3036,13 @@ msgstr "B<--no-sync>"
 #. type: textblock
 #: builder/virt-builder.pod:432
 msgid "Do not sync the output file on exit."
-msgstr "Nesinhronizēt izvades failu, izejot."
+msgstr "Nesinhronizēt izvades datni, izejot."
 
 #. type: textblock
 #: builder/virt-builder.pod:434
 msgid "Virt-builder C<fsync>s the output file or disk image when it exits."
 msgstr ""
-"Virt-builder, izejot, izpilda C<fsync> izvades failam vai diska attēlam."
+"Virt-builder, izejot, izpilda C<fsync> izvades datnei vai diska attēlam."
 
 #. type: textblock
 #: builder/virt-builder.pod:436
@@ -3059,7 +3057,7 @@ msgstr ""
 "Iemesls ir tas, ka qemu/KVM noklusējuma kešošanas režīms ir C<none> vai "
 "C<directsync>, un abi apiet resursdatora lappušu kešatmiņu.  Tāpēc tie "
 "nedarbotos pareizi, ja viesi palaistu uzreiz pēc virt-builder izpildes — tie "
-"neredzētu pilnu izvades failu.  (Ņemiet vērā, ka šos kešošanas režīmus "
+"neredzētu pilnu izvades datni.  (Ņemiet vērā, ka šos kešošanas režīmus "
 "nevajadzētu izmantot — šī un citu iemeslu dēļ tie ir principiāli bojāti.)"
 
 #. type: textblock
@@ -3103,7 +3101,7 @@ msgid ""
 "output filename is generated by taking the C<os-version> string and adding "
 "C<.img> (for raw format) or C<.qcow2> (for qcow2 format)."
 msgstr ""
-"Rakstīt izvadi failā F<filename>.  Ja šo opciju nenorādāt, izvades faila "
+"Rakstīt izvadi datnē F<filename>.  Ja šo opciju nenorādāt, izvades datnes "
 "nosaukums tiek ģenerēts no virknes C<os-version>, pievienojot C<.img> (raw "
 "formātam) vai C<.qcow2> (qcow2 formātam)."
 
@@ -3112,14 +3110,14 @@ msgstr ""
 msgid ""
 "Note that the output filename could be a device, partition or logical volume."
 msgstr ""
-"Ņemiet vērā, ka izvades faila nosaukums var būt ierīce, nodalījums vai "
+"Ņemiet vērā, ka izvades datnes nosaukums var būt ierīce, nodalījums vai "
 "loģiskais sējums."
 
 #. type: textblock
 #: builder/virt-builder.pod:464
 msgid ""
 "When used with I<--get-kernel>, this option specifies the output directory."
-msgstr "Kopā ar I<--get-kernel> šī opcija norāda izvades direktoriju."
+msgstr "Kopā ar I<--get-kernel> šī opcija norāda izvades mapi."
 
 #. type: =item
 #: builder/virt-builder.pod:467
@@ -3149,7 +3147,7 @@ msgstr ""
 #: builder/virt-builder.pod:482
 msgid ""
 "Virt-builder will resize filesystems inside the disk image automatically."
-msgstr "Virt-builder automātiski mainīs failu sistēmu izmēru diska attēlā."
+msgstr "Virt-builder automātiski mainīs datņu sistēmu izmēru diska attēlā."
 
 #. type: textblock
 #: builder/virt-builder.pod:485
@@ -3158,7 +3156,7 @@ msgid ""
 "is a file, then the size is the same as the template.  If the output is a "
 "device, partition, etc then the size of that device is used."
 msgstr ""
-"Ja izmērs nav norādīts, notiek viena no divām lietām.  Ja izvade ir fails, "
+"Ja izmērs nav norādīts, notiek viena no divām lietām.  Ja izvade ir datne, "
 "izmērs ir tāds pats kā veidnei.  Ja izvade ir ierīce, nodalījums u. c., tiek "
 "izmantots šīs ierīces izmērs."
 
@@ -3379,8 +3377,8 @@ msgid ""
 "is presented as an ISO (CD disk image) file containing extra packages."
 msgstr ""
 "Ja instalējamā programmatūra nav pieejama viesa galvenajā pakotņu "
-"repozitorijā, varat pievienot papildu repozitoriju.  Parasti tas ir ISO (CD "
-"diska attēla) fails ar papildu pakotnēm."
+"repozitorijā, varat pievienot papildu repozitoriju.  Parasti tā ir ISO (CD "
+"diska attēla) datne ar papildu pakotnēm."
 
 #. type: textblock
 #: builder/virt-builder.pod:600
@@ -3520,8 +3518,8 @@ msgid ""
 "is the replacement password.  Any other lines are ignored.  You should "
 "create the file with mode 0600 to ensure no one else can read it."
 msgstr ""
-"Nolasīt root paroli no C<FILENAME>.  Visa šī faila pirmā rinda ir "
-"aizstājējparole.  Pārējās rindas tiek ignorētas.  Failu vajadzētu izveidot "
+"Nolasīt root paroli no C<FILENAME>.  Visa šīs datnes pirmā rinda ir "
+"aizstājējparole.  Pārējās rindas tiek ignorētas.  Datni vajadzētu izveidot "
 "ar režīmu 0600, lai neviens cits to nevarētu nolasīt."
 
 #. type: =item
@@ -3715,7 +3713,7 @@ msgid ""
 "For example:"
 msgstr ""
 "RHEL E<le> 6, Fedora E<le> 18 un līdzīgās augšupielādējiet vai mainiet "
-"tastatūras konfigurācijas failu ar opcijām I<--upload>, I<--write> vai I<--"
+"tastatūras konfigurācijas datni ar opcijām I<--upload>, I<--write> vai I<--"
 "edit>.  Piemēram:"
 
 #. type: verbatim
@@ -3733,7 +3731,7 @@ msgstr ""
 #. type: textblock
 #: builder/virt-builder.pod:726
 msgid "The format of this file can be found documented in many places online."
-msgstr "Šī faila formāts ir dokumentēts daudzās vietās tiešsaistē."
+msgstr "Šīs datnes formāts ir dokumentēts daudzās vietās tiešsaistē."
 
 #. type: =head3
 #: builder/virt-builder.pod:728
@@ -3748,7 +3746,7 @@ msgid ""
 "For example:"
 msgstr ""
 "No Debian atvasinātām distribūcijām, kas izmanto F</etc/default/keyboard>, "
-"augšupielādējiet vai mainiet tastatūras failu ar opcijām I<--upload>, I<--"
+"augšupielādējiet vai mainiet tastatūras datni ar opcijām I<--upload>, I<--"
 "write> vai I<--edit>.  Piemēram:"
 
 #. type: verbatim
@@ -3892,7 +3890,7 @@ msgstr ""
 #. type: =head2
 #: builder/virt-builder.pod:785
 msgid "LOG FILE"
-msgstr "ŽURNĀLA FAILS"
+msgstr "ŽURNĀLA DATNE"
 
 #. type: textblock
 #: builder/virt-builder.pod:787
@@ -3941,7 +3939,7 @@ msgid ""
 "If you don’t want the log file to appear in the final image, then use the "
 "I<--no-logfile> command line option."
 msgstr ""
-"Ja nevēlaties, lai žurnāla fails parādītos galīgajā attēlā, izmantojiet "
+"Ja nevēlaties, lai žurnāla datne parādītos galīgajā attēlā, izmantojiet "
 "komandrindas opciju I<--no-logfile>."
 
 #. type: =head2
@@ -3968,9 +3966,9 @@ msgid ""
 "id(1)>."
 msgstr ""
 "Opcijas vērtības daļa C<SELECTOR> nav obligāta; šajā gadījumā I<--ssh-"
-"inject> C<USER> nozīmē, ka noklusējuma publiskās ID faila meklēšanai tiek "
-"izmantota I<pašreizējā> lietotāja direktorija F<~/.ssh>.  Šī atslēga tiek "
-"augšupielādēta.  „Noklusējuma publiskais ID” ir fails I<default_ID_file>, "
+"inject> C<USER> nozīmē, ka noklusējuma publiskās ID datnes meklēšanai tiek "
+"izmantota I<pašreizējā> lietotāja mape F<~/.ssh>.  Šī atslēga tiek "
+"augšupielādēta.  „Noklusējuma publiskais ID” ir datne I<default_ID_file>, "
 "kas aprakstīts L<ssh-copy-id(1)>."
 
 #. type: textblock
@@ -3988,7 +3986,7 @@ msgstr "B<--ssh-inject> USER:file:FILENAME"
 msgid ""
 "Read the ssh key from F<FILENAME>.  F<FILENAME> is usually a I<.pub> file."
 msgstr ""
-"Nolasīt ssh atslēgu no F<FILENAME>.  F<FILENAME> parasti ir I<.pub> fails."
+"Nolasīt ssh atslēgu no F<FILENAME>.  F<FILENAME> parasti ir I<.pub> datne."
 
 #. type: =item
 #: builder/virt-builder.pod:830
@@ -4010,8 +4008,8 @@ msgid ""
 "In any case, the F<~USER/.ssh> directory and the F<~USER/.ssh/"
 "authorized_keys> file will be created if not existing already."
 msgstr ""
-"Jebkurā gadījumā direktorija F<~USER/.ssh> un fails F<~USER/.ssh/"
-"authorized_keys> tiks izveidoti, ja tie vēl neeksistē."
+"Jebkurā gadījumā mape F<~USER/.ssh> un datne F<~USER/.ssh/authorized_keys> "
+"tiks izveidoti, ja tie vēl neeksistē."
 
 #. type: =head2
 #: builder/virt-builder.pod:841
@@ -4045,7 +4043,7 @@ msgstr "Tiek pārbaudīts veidnes paraksts."
 #. type: textblock
 #: builder/virt-builder.pod:860
 msgid "The template is uncompressed to a tmp file."
-msgstr "Veidne tiek atspiesta pagaidu failā."
+msgstr "Veidne tiek atspiesta pagaidu datnē."
 
 #. type: textblock
 #: builder/virt-builder.pod:864
@@ -4063,7 +4061,7 @@ msgstr "Tiek pievienoti papildu diski (I<--attach>)."
 #. type: textblock
 #: builder/virt-builder.pod:873
 msgid "A new random seed is generated for the guest."
-msgstr "Viesim tiek ģenerēts jauns nejaušības sēklas fails."
+msgstr "Viesim tiek ģenerēta jauna nejaušības sēklas datne."
 
 #. type: textblock
 #: builder/virt-builder.pod:877
@@ -4363,7 +4361,7 @@ msgid ""
 msgstr ""
 "Ja virt-builder neizdodas tāpēc, ka neizdodas kāds tā instalētais skripts "
 "vai pakotne, mēģiniet izmantot I<--no-delete-on-failure>, lai saglabātu "
-"izvades failu, un lasiet šo sadaļu tālāk."
+"izvades datni, un lasiet šo sadaļu tālāk."
 
 #. type: textblock
 #: builder/virt-builder.pod:997
@@ -4402,7 +4400,7 @@ msgid ""
 "can also chroot into the guest to reinstall the bootloader.  The virt-rescue "
 "man page has a lot more information and examples."
 msgstr ""
-"Tas nodrošina glābšanas čaulu.  Diska attēla failu sistēmas var montēt pie "
+"Tas nodrošina glābšanas čaulu.  Diska attēla datņu sistēmas var montēt pie "
 "F</sysroot> un pārbaudīt tās ar parastām Linux komandām.  Varat arī izpildīt "
 "chroot viesī, lai pārinstalētu sāknētāju.  Virt-rescue rokasgrāmatas lapā ir "
 "daudz vairāk informācijas un piemēru."
@@ -4433,7 +4431,7 @@ msgid ""
 "Use guestfish commands like C<ll /directory> and C<cat /file> to examine "
 "directories and files."
 msgstr ""
-"Direktoriju un failu pārbaudei izmantojiet tādas guestfish komandas kā C<ll /"
+"Mapju un datņu pārbaudei izmantojiet tādas guestfish komandas kā C<ll /"
 "directory> un C<cat /file>."
 
 #. type: =item
@@ -4518,7 +4516,7 @@ msgid ""
 "virt-builder reads the available sources from configuration files, with the "
 "I<.conf> extension and located in the following paths:"
 msgstr ""
-"virt-builder nolasa pieejamos avotus no konfigurācijas failiem ar "
+"virt-builder nolasa pieejamos avotus no konfigurācijas datnēm ar "
 "paplašinājumu I<.conf>, kas atrodas šajos ceļos:"
 
 #. type: textblock
@@ -4538,8 +4536,8 @@ msgid ""
 "set)."
 msgstr ""
 "$VIRT_BUILDER_DIRS/virt-builder/repos.d/ (kur C<$VIRT_BUILDER_DIRS> nozīmē "
-"jebkuru no šajā vides mainīgajā norādītajām direktorijām vai tikai F</etc>, "
-"ja nav iestatīts)."
+"jebkuru no šajā vides mainīgajā norādītajām mapēm vai tikai F</etc>, ja nav "
+"iestatīts)."
 
 #. type: textblock
 #: builder/virt-builder.pod:1067
@@ -4547,7 +4545,7 @@ msgid ""
 "Each I<.conf> file in those paths has a simple text format like the "
 "following:"
 msgstr ""
-"Katram I<.conf> failam šajos ceļos ir vienkāršs teksta formāts, piemēram:"
+"Katrai I<.conf> datnei šajos ceļos ir vienkāršs teksta formāts, piemēram:"
 
 #. type: verbatim
 #: builder/virt-builder.pod:1070
@@ -4585,7 +4583,7 @@ msgstr "C<uri=URI>"
 #. type: textblock
 #: builder/virt-builder.pod:1083
 msgid "The URI of the index file which this repository refers to."
-msgstr "Indeksa faila URI, uz kuru atsaucas šis repozitorijs."
+msgstr "Indeksa datnes URI, uz kuru atsaucas šis repozitorijs."
 
 #. type: textblock
 #: builder/virt-builder.pod:1085 builder/virt-builder.pod:1342
@@ -4604,9 +4602,9 @@ msgid ""
 "accepted) of the key used to sign the index file.  If not present, the index "
 "file referred by I<uri=..> is not signed."
 msgstr ""
-"Šis neobligātais lauks ir indeksa faila parakstīšanai izmantotās atslēgas "
+"Šis neobligātais lauks ir indeksa datnes parakstīšanai izmantotās atslēgas "
 "URI (lai gan tiek pieņemti tikai I<file://> URI).  Ja tā nav, ar I<uri=..> "
-"norādītais indeksa fails nav parakstīts."
+"norādītā indeksa datne nav parakstīta."
 
 #. type: =item
 #: builder/virt-builder.pod:1093
@@ -4619,8 +4617,8 @@ msgid ""
 "This optional field specifies the proxy mode, to be used when downloading "
 "the index file of this repository.  The possible values are:"
 msgstr ""
-"Šis neobligātais lauks norāda starpniekservera režīmu, ko izmantot šī "
-"repozitorija indeksa faila lejupielādei.  Iespējamās vērtības ir:"
+"Šis neobligātais lauks norāda starpniekservera režīmu, ko izmantot šīs "
+"repozitorija indeksa datnes lejupielādei.  Iespējamās vērtības ir:"
 
 #. type: =item
 #: builder/virt-builder.pod:1100
@@ -4693,7 +4691,7 @@ msgid ""
 "and signing the index file> below."
 msgstr ""
 "C<virt-builder> repozitorija vietējais formāts.  Skatiet arī L</Indeksa "
-"faila izveide un parakstīšana> tālāk."
+"datnes izveide un parakstīšana> tālāk."
 
 #. type: =item
 #: builder/virt-builder.pod:1130
@@ -4741,10 +4739,10 @@ msgid ""
 "some information about each one, wrapped up in a digital signature.  The "
 "command C<virt-builder --list> lists out the information in this index file."
 msgstr ""
-"Bez papildu konfigurācijas virt-builder lejupielādē failu L<http://"
+"Bez papildu konfigurācijas virt-builder lejupielādē datni L<http://"
 "libguestfs.org/download/builder/index.asc>, kas ir pieejamo veidņu indekss "
 "ar nelielu informāciju par katru, ietīts digitālā parakstā.  Komanda C<virt-"
-"builder --list> uzskaita šī indeksa faila informāciju."
+"builder --list> uzskaita šīs indeksa datnes informāciju."
 
 #. type: textblock
 #: builder/virt-builder.pod:1154
@@ -4754,7 +4752,7 @@ msgid ""
 "source tree, in C<builder/templates>."
 msgstr ""
 "Libguestfs.org izvietotās veidnes tika izveidotas ar čaulas skriptiem, "
-"kickstart failiem un preseed failiem, kas atrodami libguestfs pirmkoda kokā, "
+"kickstart datnēm un preseed datnēm, kas atrodamas libguestfs pirmkoda kokā, "
 "C<builder/templates>."
 
 #. type: =head3
@@ -4769,8 +4767,8 @@ msgid ""
 "and then point virt-builder at the site by creating a I<.conf> file pointing "
 "to it."
 msgstr ""
-"Varat iestatīt savu vietni ar indeksa failu un dažām veidnēm un tad norādīt "
-"virt-builder uz šo vietni, izveidojot I<.conf> failu, kas uz to norāda."
+"Varat iestatīt savu vietni ar indeksa datni un dažām veidnēm un tad norādīt "
+"virt-builder uz šo vietni, izveidojot I<.conf> datni, kas uz to norāda."
 
 #. type: textblock
 #: builder/virt-builder.pod:1164
@@ -4779,8 +4777,8 @@ msgid ""
 "I<gpgkey=..> in your I<.conf> file, making sure to deploy also the GPG key "
 "file."
 msgstr ""
-"Ņemiet vērā: ja jūsu indekss ir parakstīts, I<.conf> failā pareizi "
-"jāaizpilda I<gpgkey=..>, noteikti izvietojot arī GPG atslēgas failu."
+"Ņemiet vērā: ja jūsu indekss ir parakstīts, I<.conf> datnē pareizi "
+"jāaizpilda I<gpgkey=..>, noteikti izvietojot arī GPG atslēgas datni."
 
 #. type: verbatim
 #: builder/virt-builder.pod:1168
@@ -4801,7 +4799,7 @@ msgstr ""
 msgid ""
 "You can host this on any web or FTP server, or a local or network filesystem."
 msgstr ""
-"To var izvietot jebkurā tīmekļa vai FTP serverī vai lokālā vai tīkla failu "
+"To var izvietot jebkurā tīmekļa vai FTP serverī vai lokālā vai tīkla datņu "
 "sistēmā."
 
 #. type: =head3
@@ -4818,8 +4816,9 @@ msgid ""
 "flag every time they use virt-builder.)"
 msgstr ""
 "Ja jums nav GnuPG atslēgas, tā būs jāiestata.  (Stingri ņemot, tas nav "
-"obligāti, taču, ja jūsu indeksa un veidņu faili nav parakstīti, virt-builder "
-"lietotājiem katru reizi būs jāizmanto karogs I<--no-check-signature>.)"
+"obligāti, taču, ja jūsu indeksa un veidņu datnes nav parakstītas, virt-"
+"builder lietotājiem katru reizi būs jāizmanto karogs I<--no-check-signature>"
+".)"
 
 #. type: textblock
 #: builder/virt-builder.pod:1182
@@ -4896,7 +4895,7 @@ msgstr ""
 #. type: =head3
 #: builder/virt-builder.pod:1205
 msgid "Creating and signing the index file"
-msgstr "Indeksa faila izveide un parakstīšana"
+msgstr "Indeksa datnes izveide un parakstīšana"
 
 #. type: textblock
 #: builder/virt-builder.pod:1207
@@ -4904,7 +4903,7 @@ msgid ""
 "The index file has a simple text format (shown here without the digital "
 "signature):"
 msgstr ""
-"Indeksa failam ir vienkāršs teksta formāts (šeit parādīts bez digitālā "
+"Indeksa datnei ir vienkāršs teksta formāts (šeit parādīts bez digitālā "
 "paraksta):"
 
 #. type: verbatim
@@ -4981,7 +4980,7 @@ msgid ""
 "between sections are optional and are only included for readability.  You "
 "may use any number of blank lines (or none at all) to separate sections."
 msgstr ""
-"Ņemiet vērā, ka jaunās rindas indeksa failā nav nozīmīgas.  Tukšas rindas "
+"Ņemiet vērā, ka jaunās rindas indeksa datnē nav nozīmīgas.  Tukšas rindas "
 "starp sadaļām nav obligātas un ir iekļautas tikai lasāmības labad.  Sadaļu "
 "atdalīšanai varat izmantot jebkādu tukšo rindu skaitu (vai nevienu)."
 
@@ -4991,7 +4990,7 @@ msgid ""
 "The index file creation and signature can be eased with the L<virt-builder-"
 "repository(1)> tool."
 msgstr ""
-"Indeksa faila izveidi un parakstīšanu var atvieglot ar rīku L<virt-builder-"
+"Indeksa datnes izveidi un parakstīšanu var atvieglot ar rīku L<virt-builder-"
 "repository(1)>."
 
 #. type: textblock
@@ -5000,7 +4999,7 @@ msgid ""
 "After preparing the C<index> file in the correct format, clearsign it using "
 "the following command:"
 msgstr ""
-"Pēc C<index> faila sagatavošanas pareizā formātā parakstiet to ar atklāta "
+"Pēc C<index> datnes sagatavošanas pareizā formātā parakstiet to ar atklāta "
 "teksta parakstu, izmantojot šo komandu:"
 
 #. type: verbatim
@@ -5020,8 +5019,8 @@ msgid ""
 "the server (and is the I<uri=..> URL).  As noted above, signing the index "
 "file is optional, but recommended."
 msgstr ""
-"Tas izveidos galīgo failu F<index.asc>, ko var augšupielādēt serverī (un tas "
-"ir I<uri=..> URL).  Kā minēts iepriekš, indeksa faila parakstīšana nav "
+"Tas izveidos galīgo datni F<index.asc>, ko var augšupielādēt serverī (un tas "
+"ir I<uri=..> URL).  Kā minēts iepriekš, indeksa datnes parakstīšana nav "
 "obligāta, bet ieteicama."
 
 #. type: =item
@@ -5100,12 +5099,12 @@ msgstr "B<Šī opcija ir novecojusi>.  Tā vietā izmantojiet lauku checksum."
 msgid ""
 "The path (relative to the index) of the GPG detached signature of the xz "
 "file."
-msgstr "Xz faila atdalītā GPG paraksta ceļš (relatīvi pret indeksu)."
+msgstr "Xz datnes atdalītā GPG paraksta ceļš (relatīvi pret indeksu)."
 
 #. type: textblock
 #: builder/virt-builder.pod:1291
 msgid "The file can be created as follows:"
-msgstr "Failu var izveidot šādi:"
+msgstr "Datni var izveidot šādi:"
 
 #. type: verbatim
 #: builder/virt-builder.pod:1293
@@ -5128,7 +5127,7 @@ msgid ""
 "The SHA-512 checksum of the file specified in I<file=..> is checked after it "
 "is downloaded.  To work out the signature, do:"
 msgstr ""
-"Pēc lejupielādes tiek pārbaudīta I<file=..> norādītā faila SHA-512 "
+"Pēc lejupielādes tiek pārbaudīta I<file=..> norādītās datnes SHA-512 "
 "kontrolsumma.  Lai to aprēķinātu, izpildiet:"
 
 #. type: verbatim
@@ -5147,7 +5146,7 @@ msgid ""
 "Note if you use this, you don’t need to sign the file, ie. don’t use "
 "C<sig>.  This option overrides C<sig>."
 msgstr ""
-"Ņemiet vērā: ja izmantojat šo, fails nav jāparaksta, t. i., neizmantojiet "
+"Ņemiet vērā: ja izmantojat šo, datne nav jāparaksta, t. i., neizmantojiet "
 "C<sig>.  Šī opcija pārdefinē C<sig>."
 
 #. type: =item
@@ -5239,7 +5238,7 @@ msgid ""
 msgstr ""
 "Attēla virtuālais izmērs baitos.  Tas ir attēla izmērs, kad tas nav "
 "saspiests.  Ja tiek izmantots formāts, kas nav raw, piemēram, qcow2, tas "
-"nozīmē virtuālā diska izmēru, nevis qcow2 faila izmēru."
+"nozīmē virtuālā diska izmēru, nevis qcow2 datnes izmēru."
 
 #. type: textblock
 #: builder/virt-builder.pod:1344
@@ -5287,7 +5286,7 @@ msgstr ""
 #: builder/virt-builder.pod:1360
 msgid ""
 "You should usually put the device name of the guest’s root filesystem here."
-msgstr "Šeit parasti jānorāda viesa saknes failu sistēmas ierīces nosaukums."
+msgstr "Šeit parasti jānorāda viesa saknes datņu sistēmas ierīces nosaukums."
 
 #. type: textblock
 #: builder/virt-builder.pod:1362
@@ -5323,8 +5322,8 @@ msgid ""
 "filesystem here.  If the guest does not use LVM2 or its root filesystem is "
 "not on an LV, don't use this option."
 msgstr ""
-"Ja viesis izmanto LVM2, šeit parasti jānorāda viesa saknes failu sistēmas "
-"LV.  Ja viesis neizmanto LVM2 vai tā saknes failu sistēma nav LV, "
+"Ja viesis izmanto LVM2, šeit parasti jānorāda viesa saknes datņu sistēmas "
+"LV.  Ja viesis neizmanto LVM2 vai tā saknes datņu sistēma nav LV, "
 "neizmantojiet šo opciju."
 
 #. type: =item
@@ -5422,7 +5421,7 @@ msgid ""
 "options:"
 msgstr ""
 "Virt-builder var izmantot vairākus avotus.  Ieteicamais veids ir izvietot "
-"I<.conf> failus, kas norāda uz indeksa failiem. Cits veids ir norādīt avotus "
+"I<.conf> datnes, kas norāda uz indeksa datnēm. Cits veids ir norādīt avotus "
 "ar vairākām opcijām I<--source> un/vai I<--fingerprint>:"
 
 #. type: verbatim
@@ -5495,7 +5494,7 @@ msgstr ""
 #. type: =head3
 #: builder/virt-builder.pod:1440
 msgid "Formal specification of the index file"
-msgstr "Indeksa faila formālā specifikācija"
+msgstr "Indeksa datnes formālā specifikācija"
 
 #. type: textblock
 #: builder/virt-builder.pod:1442
@@ -5504,9 +5503,9 @@ msgid ""
 "and bison parser used to parse the file.  This can be found in the following "
 "files in the libguestfs source tree:"
 msgstr ""
-"Indeksa faila formātam ir formāla specifikācija, ko definē faila parsēšanai "
-"izmantotais flex skeneris un bison parsētājs.  To var atrast šajos "
-"libguestfs pirmkoda koka failos:"
+"Indeksa datnes formātam ir formāla specifikācija, ko definē datnes "
+"parsēšanai izmantotais flex skeneris un bison parsētājs.  To var atrast "
+"šajos libguestfs pirmkoda koka datnēs:"
 
 #. type: verbatim
 #: builder/virt-builder.pod:1446
@@ -5526,8 +5525,8 @@ msgid ""
 "A tool called L<virt-index-validate(1)> is available to validate the index "
 "file to ensure it is correct."
 msgstr ""
-"Indeksa faila pareizības validēšanai ir pieejams rīks L<virt-index-"
-"validate(1)>."
+"Indeksa datnes pareizības validēšanai ir pieejams rīks L<virt-index-validate"
+"(1)>."
 
 #. type: textblock
 #: builder/virt-builder.pod:1452
@@ -5536,7 +5535,7 @@ msgid ""
 "index file (ie. F<index> or F<index.asc>)."
 msgstr ""
 "Ņemiet vērā, ka parsētājs un rīks var strādāt gan ar parakstītu, gan "
-"neparakstītu indeksa failu (t. i., F<index> vai F<index.asc>)."
+"neparakstītu indeksa datni (t. i., F<index> vai F<index.asc>)."
 
 #. type: textblock
 #: builder/virt-builder.pod:1455
@@ -5560,7 +5559,7 @@ msgid ""
 "in the user’s home directory."
 msgstr ""
 "Tā kā veidnes parasti ir ļoti lielas, lejupielādētās veidnes tiek kešotas "
-"lietotāja mājas direktorijā."
+"lietotāja mājas mapē."
 
 #. type: textblock
 #: builder/virt-builder.pod:1464
@@ -5577,8 +5576,8 @@ msgid ""
 "You can print out information about the cache directory, including which "
 "guests are currently cached, by doing:"
 msgstr ""
-"Informāciju par kešatmiņas direktoriju, ieskaitot to, kuri viesi pašlaik ir "
-"kešoti, var izdrukāt šādi:"
+"Informāciju par kešatmiņas mapi, ieskaitot to, kuri viesi pašlaik ir kešoti, "
+"var izdrukāt šādi:"
 
 #. type: textblock
 #: builder/virt-builder.pod:1472
@@ -5616,7 +5615,7 @@ msgid ""
 "C<http_proxy> (etc) settings when installing packages (I<--install>, I<--"
 "update>)."
 msgstr ""
-"Virt-builder failu lejupielādei izmanto L<curl(1)>, un, instalējot pakotnes "
+"Virt-builder datņu lejupielādei izmanto L<curl(1)>, un, instalējot pakotnes "
 "(I<--install>, I<--update>), tas izmanto arī pašreizējos C<http_proxy> (u. "
 "c.) iestatījumus."
 
@@ -5699,7 +5698,7 @@ msgid ""
 "L<https://help.ubuntu.com/community/AptProxy>) and then do:"
 msgstr ""
 "Pieņemot, ka repozitorija spoguļošanai izmantojat C<apt-proxy>, izveidojiet "
-"jaunu failu F<sources.list>, kas norāda uz jūsu starpniekserveri (skatiet "
+"jaunu datni F<sources.list>, kas norāda uz jūsu starpniekserveri (skatiet "
 "L<https://help.ubuntu.com/community/AptProxy>), un tad izpildiet:"
 
 #. type: verbatim
@@ -5735,7 +5734,7 @@ msgstr ""
 #. type: textblock
 #: builder/virt-builder.pod:1533
 msgid "The source points to an index file, which is optionally signed."
-msgstr "Avots norāda uz indeksa failu, kas pēc izvēles ir parakstīts."
+msgstr "Avots norāda uz indeksa datni, kas pēc izvēles ir parakstīta."
 
 #. type: textblock
 #: builder/virt-builder.pod:1535
@@ -5747,7 +5746,7 @@ msgid ""
 msgstr ""
 "Virt-builder lejupielādē indeksu un pārbauda, vai paraksts ir derīgs un "
 "parakstītāja nospiedums atbilst norādītajam nospiedumam (t. i., tam, kas "
-"norādīts I<gpgkey=..> failā I<.conf> vai ar I<--fingerprint>, šādā secībā)."
+"norādīts I<gpgkey=..> datnē I<.conf> vai ar I<--fingerprint>, šādā secībā)."
 
 #. type: textblock
 #: builder/virt-builder.pod:1540
@@ -5778,7 +5777,7 @@ msgid ""
 msgstr ""
 "Lai gan paraksti nav obligāti, ja to nav, virt-builder lietotājiem "
 "komandrindā būs jāizmanto I<--no-check-signature>.  Tas neļauj uzbrucējam "
-"aizstāt parakstīto indeksa failu ar neparakstītu un panākt, ka virt-builder "
+"aizstāt parakstīto indeksa datni ar neparakstītu un panākt, ka virt-builder "
 "klusi strādā, nepārbaudot parakstu.  Jebkurā gadījumā ļoti ieteicams vienmēr "
 "veidot parakstītu indeksu un veidnes."
 
@@ -5897,7 +5896,7 @@ msgid ""
 "this.  You should run virt-builder once for each new guest you need."
 msgstr ""
 "Ja vēlaties izveidot daudz jaunu viena tipa viesu, ir kārdinājums palaist "
-"virt-builder vienreiz un tad kopēt izvades failu.  To B<nevajadzētu> darīt.  "
+"virt-builder vienreiz un tad kopēt izvades datni.  To B<nevajadzētu> darīt.  "
 "Katram vajadzīgajam jaunajam viesim virt-builder jāpalaiž vienreiz."
 
 #. type: textblock
@@ -5908,7 +5907,7 @@ msgid ""
 "future versions of virt-builder."
 msgstr ""
 "Iemesls ir tāds, ka katram klonam jābūt (vismaz) atsevišķai nejaušības "
-"sēklai un, iespējams, citām unikālām iezīmēm (piemēram, failu sistēmu UUID) "
+"sēklai un, iespējams, citām unikālām iezīmēm (piemēram, datņu sistēmu UUID) "
 "nākamajās virt-builder versijās."
 
 #. type: textblock
@@ -5995,7 +5994,7 @@ msgstr ""
 #. type: textblock
 #: builder/virt-builder.pod:1639
 msgid "the output must be a regular file (not a block device), B<and>"
-msgstr "izvadei jābūt parastam failam (nevis bloku ierīcei), B<un>"
+msgstr "izvadei jābūt parastai datnei (nevis bloku ierīcei), B<un>"
 
 #. type: textblock
 #: builder/virt-builder.pod:1643
@@ -6035,7 +6034,7 @@ msgid ""
 "require that each file has a correct SELinux label."
 msgstr ""
 "Viesiem, kas izmanto SELinux (piemēram, Fedora un Red Hat Enterprise Linux), "
-"katram failam jābūt pareizai SELinux etiķetei."
+"katrai datnei jābūt pareizai SELinux etiķetei."
 
 #. type: textblock
 #: builder/virt-builder.pod:1662
@@ -6043,7 +6042,7 @@ msgid ""
 "Virt-builder does not know how to give new files a label, so there are two "
 "possible strategies it can use to ensure correct labelling:"
 msgstr ""
-"Virt-builder neprot piešķirt jauniem failiem etiķeti, tāpēc pareizas etiķešu "
+"Virt-builder neprot piešķirt jaunām datnēm etiķeti, tāpēc pareizas etiķešu "
 "piešķiršanas nodrošināšanai tas var izmantot divas stratēģijas:"
 
 #. type: =item
@@ -6076,7 +6075,7 @@ msgid ""
 "Guest templates may already contain a file called F</.autorelabel> or you "
 "may touch it."
 msgstr ""
-"Viesu veidnēs jau var būt fails F</.autorelabel>, vai arī varat to izveidot "
+"Viesu veidnēs jau var būt datne F</.autorelabel>, vai arī varat to izveidot "
 "ar touch."
 
 #. type: textblock
@@ -6165,7 +6164,7 @@ msgid ""
 "Use the option on its own to query the capabilities of the virt-builder "
 "binary.  Typical output looks like this:"
 msgstr ""
-"Izmantojiet opciju vienu pašu, lai noskaidrotu virt-builder binārā faila "
+"Izmantojiet opciju vienu pašu, lai noskaidrotu virt-builder binārās datnes "
 "spējas.  Tipiska izvade izskatās šādi:"
 
 #. type: verbatim
@@ -6259,7 +6258,7 @@ msgid ""
 "This can point to the directory containing data files used for Windows "
 "firstboot installation."
 msgstr ""
-"Tas var norādīt uz direktoriju ar datu failiem, ko izmanto Windows firstboot "
+"Tas var norādīt uz mapi ar datu datnēm, ko izmanto Windows firstboot "
 "instalēšanai."
 
 #. type: textblock
@@ -6276,7 +6275,7 @@ msgstr ""
 #: builder/virt-builder.pod:1763 customize/virt-customize.pod:363
 #: sysprep/virt-sysprep.pod:382
 msgid "This directory may contain the following files:"
-msgstr "Šajā direktorijā var būt šādi faili:"
+msgstr "Šajā mapē var būt šādas datnes:"
 
 #. type: =item
 #: builder/virt-builder.pod:1767 customize/virt-customize.pod:367
@@ -6292,7 +6291,7 @@ msgid ""
 "in Windows guests.  It is required if you intend to use the I<--firstboot> "
 "or I<--firstboot-command> options with Windows guests."
 msgstr ""
-"Šis ir RHSrvAny Windows binārais fails, ko izmanto „firstboot” skripta "
+"Šis ir RHSrvAny Windows binārā datne, ko izmanto „firstboot” skripta "
 "instalēšanai Windows viesos.  Tas ir vajadzīgs, ja plānojat izmantot opcijas "
 "I<--firstboot> vai I<--firstboot-command> ar Windows viesiem."
 
@@ -6316,7 +6315,7 @@ msgid ""
 "\"firstboot\" script in Windows guests.  It is required if you intend to use "
 "the I<--firstboot> or I<--firstboot-command> options with Windows guests."
 msgstr ""
-"Šis ir ar SUSE VMDP piegādāts Windows binārais fails, ko izmanto „firstboot” "
+"Šis ir ar SUSE VMDP piegādāts Windows binārā datne, ko izmanto „firstboot” "
 "skripta instalēšanai Windows viesos.  Tas ir vajadzīgs, ja plānojat izmantot "
 "opcijas I<--firstboot> vai I<--firstboot-command> ar Windows viesiem."
 
@@ -6383,7 +6382,7 @@ msgstr "Copyright (C) 2013 Red Hat Inc."
 #. type: textblock
 #: builder/virt-index-validate.pod:3
 msgid "virt-index-validate - Validate virt-builder index file"
-msgstr "virt-index-validate - validēt virt-builder indeksa failu"
+msgstr "virt-index-validate - validēt virt-builder indeksa datni"
 
 #. type: verbatim
 #: builder/virt-index-validate.pod:7
@@ -6402,8 +6401,8 @@ msgid ""
 "it knows how to use.  This index file has a specific format which virt-index-"
 "validate knows how to validate."
 msgstr ""
-"L<virt-builder(1)> izmanto indeksa failu, lai glabātu metadatus par veidnēm, "
-"kuras tas prot izmantot.  Šim indeksa failam ir noteikts formāts, ko virt-"
+"L<virt-builder(1)> izmanto indeksa datni, lai glabātu metadatus par veidnēm, "
+"kuras tas prot izmantot.  Šai indeksa datnei ir noteikts formāts, ko virt-"
 "index-validate prot validēt."
 
 #. type: textblock
@@ -6414,8 +6413,8 @@ msgid ""
 "local file, not a URL."
 msgstr ""
 "Ņemiet vērā, ka virt-index-validate var validēt gan parakstītu, gan "
-"neparakstītu indeksa failu (t. i., F<index> vai F<index.asc>).  Tas var "
-"validēt tikai lokālu failu, nevis URL."
+"neparakstītu indeksa datni (t. i., F<index> vai F<index.asc>).  Tas var "
+"validēt tikai lokālu datni, nevis URL."
 
 #. type: =item
 #: builder/virt-index-validate.pod:23
@@ -6472,7 +6471,7 @@ msgstr ""
 #. type: textblock
 #: builder/virt-index-validate.pod:58
 msgid "It could not handle comments appearing in the file."
-msgstr "Tā nespēja apstrādāt failā esošus komentārus."
+msgstr "Tā nespēja apstrādāt datnē esošus komentārus."
 
 #. type: textblock
 #: builder/virt-index-validate.pod:76
@@ -6480,7 +6479,7 @@ msgid ""
 "This program returns 0 if the index file validates, or non-zero if there was "
 "an error."
 msgstr ""
-"Šī programma atgriež 0, ja indeksa fails ir validēts, vai vērtību, kas nav "
+"Šī programma atgriež 0, ja indeksa datne ir validēta, vai vērtību, kas nav "
 "nulle, ja radās kļūda."
 
 #. type: textblock
@@ -6491,7 +6490,7 @@ msgstr "L<virt-builder(1)>, L<http://libguestfs.org/>."
 #. type: textblock
 #: cat/virt-cat.pod:3
 msgid "virt-cat - Display files in a virtual machine"
-msgstr "virt-cat - parādīt failus virtuālajā mašīnā"
+msgstr "virt-cat - parādīt datnes virtuālajā mašīnā"
 
 #. type: verbatim
 #: cat/virt-cat.pod:7
@@ -6544,7 +6543,7 @@ msgid ""
 "C<virt-cat> is a command line tool to display the contents of C<file> where "
 "C<file> exists in the named virtual machine (or disk image)."
 msgstr ""
-"C<virt-cat> ir komandrindas rīks, kas parāda faila C<file> saturu, ja "
+"C<virt-cat> ir komandrindas rīks, kas parāda datnes C<file> saturu, ja "
 "C<file> eksistē nosauktajā virtuālajā mašīnā (vai diska attēlā)."
 
 #. type: textblock
@@ -6554,9 +6553,9 @@ msgid ""
 "together.  Each filename must be a full path, starting at the root directory "
 "(starting with '/')."
 msgstr ""
-"Var norādīt vairākus failu nosaukumus — tādā gadījumā tie tiek savienoti.  "
-"Katram faila nosaukumam jābūt pilnam ceļam, sākot ar saknes direktoriju "
-"(sākot ar '/')."
+"Var norādīt vairākus datņu nosaukumus — tādā gadījumā tie tiek savienoti.  "
+"Katram datnes nosaukumam jābūt pilnam ceļam, sākot ar saknes mapi (sākot ar "
+"'/')."
 
 #. type: textblock
 #: cat/virt-cat.pod:26
@@ -6565,15 +6564,15 @@ msgid ""
 "edit>.  For more complex cases you should look at the L<guestfish(1)> tool "
 "(see L</USING GUESTFISH> below)."
 msgstr ""
-"C<virt-cat> var izmantot ātrai faila apskatei.  Faila rediģēšanai "
-"izmantojiet C<virt-edit>.  Sarežģītākos gadījumos apskatiet rīku "
-"L<guestfish(1)> (skatiet L</GUESTFISH IZMANTOŠANA> tālāk)."
+"C<virt-cat> var izmantot ātrai datnes apskatei.  Datnes rediģēšanai "
+"izmantojiet C<virt-edit>.  Sarežģītākos gadījumos apskatiet rīku L<guestfish"
+"(1)> (skatiet L</GUESTFISH IZMANTOŠANA> tālāk)."
 
 #. type: textblock
 #: cat/virt-cat.pod:32
 msgid ""
 "Display F</etc/fstab> file from inside the libvirt VM called C<mydomain>:"
-msgstr "Parādīt failu F</etc/fstab> no libvirt VM ar nosaukumu C<mydomain>:"
+msgstr "Parādīt datni F</etc/fstab> no libvirt VM ar nosaukumu C<mydomain>:"
 
 #. type: verbatim
 #: cat/virt-cat.pod:35
@@ -6743,7 +6742,7 @@ msgid ""
 msgstr ""
 "Jebkura montēšanas punkta norādīšana atspējo viesa inspicēšanu un tā saknes "
 "un visu montēšanas punktu montēšanu, tāpēc noteikti montējiet visus "
-"montēšanas punktus, kas vajadzīgi darbam ar argumentos norādītajiem failu "
+"montēšanas punktus, kas vajadzīgi darbam ar argumentos norādītajiem datņu "
 "nosaukumiem."
 
 #. type: textblock
@@ -6755,8 +6754,8 @@ msgid ""
 "available (see L</list-partitions>, L</list-filesystems> and L</lvs> "
 "commands), or you can use the L<virt-filesystems(1)> program."
 msgstr ""
-"Ja nezināt, kādas failu sistēmas ir diska attēlā, varat palaist guestfish "
-"bez šīs opcijas un tad uzskaitīt pieejamos nodalījumus, failu sistēmas un LV "
+"Ja nezināt, kādas datņu sistēmas ir diska attēlā, varat palaist guestfish "
+"bez šīs opcijas un tad uzskaitīt pieejamos nodalījumus, datņu sistēmas un LV "
 "(skatiet komandas L</list-partitions>, L</list-filesystems> un L</lvs>), vai "
 "izmantot programmu L<virt-filesystems(1)>."
 
@@ -6772,11 +6771,11 @@ msgid ""
 "and/or extended attributes if the filesystem can support them:"
 msgstr ""
 "Montēšanas parametra trešā (un reti izmantotā) daļa ir montēšanas opciju "
-"saraksts, ar ko montēt pamatā esošo failu sistēmu.  Ja tā nav norādīta, "
+"saraksts, ar ko montēt pamatā esošo datņu sistēmu.  Ja tā nav norādīta, "
 "montēšanas opcijas ir vai nu tukša virkne, vai C<ro> (pēdējā, ja izmantots "
 "karogs I<--ro>).  Norādot montēšanas opcijas, jūs pārdefinējat šo "
 "noklusējuma izvēli.  Droši vien vienīgais gadījums, kad to izmantotu, ir ACL "
-"un/vai paplašināto atribūtu iespējošana, ja failu sistēma tos atbalsta:"
+"un/vai paplašināto atribūtu iespējošana, ja datņu sistēma tos atbalsta:"
 
 #. type: verbatim
 #: cat/virt-cat.pod:157 edit/virt-edit.pod:189 ls/virt-ls.pod:388
@@ -6805,10 +6804,10 @@ msgid ""
 "drivers are valid for a filesystem (eg: C<ext2> and C<ext3>), or if "
 "libguestfs misidentifies a filesystem."
 msgstr ""
-"Parametra ceturtā daļa ir izmantojamais failu sistēmas draiveris, piemēram, "
-"C<ext3> vai C<ntfs>. Tas vajadzīgs reti, taču var noderēt, ja failu sistēmai "
+"Parametra ceturtā daļa ir izmantojamais datņu sistēmas draiveris, piemēram, "
+"C<ext3> vai C<ntfs>. Tas vajadzīgs reti, taču var noderēt, ja datņu sistēmai "
 "der vairāki draiveri (piem., C<ext2> un C<ext3>) vai ja libguestfs nepareizi "
-"identificē failu sistēmu."
+"identificē datņu sistēmu."
 
 #. type: =head1
 #: cat/virt-cat.pod:184 edit/virt-edit.pod:216 inspector/virt-inspector.pod:165
@@ -6867,7 +6866,7 @@ msgstr "Saderības labad vecais stils joprojām tiek atbalstīts."
 #. type: =head1
 #: cat/virt-cat.pod:200 tail/virt-tail.pod:186
 msgid "LOG FILES"
-msgstr "ŽURNĀLU FAILI"
+msgstr "ŽURNĀLU DATNES"
 
 #. type: textblock
 #: cat/virt-cat.pod:202 tail/virt-tail.pod:188
@@ -6875,13 +6874,13 @@ msgid ""
 "To list out the log files from guests, see the related tool L<virt-log(1)>.  "
 "It understands binary log formats such as the systemd journal."
 msgstr ""
-"Viesu žurnālu failu uzskaitīšanai skatiet saistīto rīku L<virt-log(1)>.  Tas "
+"Viesu žurnālu datņu uzskaitīšanai skatiet saistīto rīku L<virt-log(1)>.  Tas "
 "saprot bināros žurnālu formātus, piemēram, systemd žurnālu."
 
 #. type: textblock
 #: cat/virt-cat.pod:206
 msgid "To follow (tail) text log files, use L<virt-tail(1)>."
-msgstr "Teksta žurnālu failu sekošanai (tail) izmantojiet L<virt-tail(1)>."
+msgstr "Teksta žurnālu datņu sekošanai (tail) izmantojiet L<virt-tail(1)>."
 
 #. type: =head1
 #: cat/virt-cat.pod:208 edit/virt-edit.pod:294 tail/virt-tail.pod:192
@@ -6909,7 +6908,7 @@ msgid ""
 "to the correct filesystem."
 msgstr ""
 "Disku burtu priedēkļi, piemēram, C<C:>, tiek atrisināti pret Windows "
-"reģistru uz pareizo failu sistēmu."
+"reģistru uz pareizo datņu sistēmu."
 
 #. type: textblock
 #: cat/virt-cat.pod:224 edit/virt-edit.pod:310 tail/virt-tail.pod:208
@@ -6925,7 +6924,7 @@ msgstr ""
 msgid ""
 "The path is resolved case insensitively to locate the file that should be "
 "displayed."
-msgstr "Ceļš tiek atrisināts reģistrnejutīgi, lai atrastu parādāmo failu."
+msgstr "Ceļš tiek atrisināts reģistrnejutīgi, lai atrastu parādāmo datni."
 
 #. type: textblock
 #: cat/virt-cat.pod:234 edit/virt-edit.pod:320 tail/virt-tail.pod:218
@@ -6940,7 +6939,7 @@ msgstr "Dažām NTFS simboliskajām saitēm var netikt pareizi sekots."
 #. type: textblock
 #: cat/virt-cat.pod:244 edit/virt-edit.pod:330 tail/virt-tail.pod:228
 msgid "NTFS junction points that cross filesystems are not followed."
-msgstr "NTFS savienojuma punktiem, kas šķērso failu sistēmas, netiek sekots."
+msgstr "NTFS savienojuma punktiem, kas šķērso datņu sistēmas, netiek sekots."
 
 #. type: =head1
 #: cat/virt-cat.pod:248 edit/virt-edit.pod:334
@@ -6978,7 +6977,7 @@ msgid ""
 "path to the file.  Note the final C<-> (meaning \"output to stdout\")."
 msgstr ""
 "kur C<domname> ir libvirt viesa nosaukums un C<file> ir pilns ceļš uz "
-"failu.  Ievērojiet beigu C<-> (nozīmē „izvadīt standartizvadē”)."
+"datni.  Ievērojiet beigu C<-> (nozīmē „izvadīt standartizvadē”)."
 
 #. type: textblock
 #: cat/virt-cat.pod:261
@@ -6990,7 +6989,7 @@ msgid ""
 msgstr ""
 "Iepriekšējā komanda izmanto libguestfs viesu inspicēšanas līdzekli, tāpēc tā "
 "nedarbojas ar viesiem, kurus libguestfs nevar inspicēt, vai ar patvaļīgiem "
-"diska attēliem, kuros nav viesu.  Lai parādītu failu tieši no diska attēla, "
+"diska attēliem, kuros nav viesu.  Lai parādītu datni tieši no diska attēla, "
 "izmantojiet:"
 
 #. type: verbatim
@@ -7009,8 +7008,8 @@ msgid ""
 "where F<disk.img> is the disk image, F</dev/sda1> is the filesystem within "
 "the disk image, and C<file> is the full path to the file."
 msgstr ""
-"kur F<disk.img> ir diska attēls, F</dev/sda1> ir failu sistēma diska attēlā "
-"un C<file> ir pilns ceļš uz failu."
+"kur F<disk.img> ir diska attēls, F</dev/sda1> ir datņu sistēma diska attēlā "
+"un C<file> ir pilns ceļš uz datni."
 
 #. type: textblock
 #: cat/virt-cat.pod:278
@@ -7156,7 +7155,7 @@ msgid ""
 "end with a newline, then one is added before the appended line.  Also a "
 "newline is added to the end of the C<LINE> string automatically."
 msgstr ""
-"Pievienot vienu teksta rindu failam C<FILE>.  Ja fails vēl nebeidzas ar "
+"Pievienot vienu teksta rindu datnei C<FILE>.  Ja datne vēl nebeidzas ar "
 "jaunu rindu, tā tiek pievienota pirms pievienojamās rindas.  Turklāt virknes "
 "C<LINE> beigās automātiski tiek pievienota jauna rinda."
 
@@ -7187,8 +7186,8 @@ msgid ""
 "will add either C<10.0.0.1 foo⏎> or C<⏎10.0.0.1 foo⏎> to the file, the "
 "latter only if the existing file does not already end with a newline."
 msgstr ""
-"failam pievienos vai nu C<10.0.0.1 foo⏎>, vai C<⏎10.0.0.1 foo⏎> — pēdējo "
-"tikai tad, ja esošais fails vēl nebeidzas ar jaunu rindu."
+"datnei pievienos vai nu C<10.0.0.1 foo⏎>, vai C<⏎10.0.0.1 foo⏎> — pēdējo "
+"tikai tad, ja esošā datne vēl nebeidzas ar jaunu rindu."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:44
@@ -7200,9 +7199,9 @@ msgid ""
 "using Unix or Windows line endings.  It also works for empty or non-existent "
 "files."
 msgstr ""
-"C<⏎> apzīmē jaunas rindas rakstzīmi, ko nosaka pēc esošā faila satura, tāpēc "
-"šī komanda darbojas pareizi failiem ar Unix vai Windows rindu beigām.  Tā "
-"darbojas arī ar tukšiem vai neeksistējošiem failiem."
+"C<⏎> apzīmē jaunas rindas rakstzīmi, ko nosaka pēc esošās datnes satura, "
+"tāpēc šī komanda darbojas pareizi datnēm ar Unix vai Windows rindu beigām.  "
+"Tā darbojas arī ar tukšām vai neeksistējošām datnēm."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:49
@@ -7257,7 +7256,7 @@ msgstr "B<--chmod> PERMISSIONS:FILE"
 #: common/mlcustomize/v2v-customize-options.pod:61
 #: sysprep/sysprep-extra-options.pod:35
 msgid "Change the permissions of C<FILE> to C<PERMISSIONS>."
-msgstr "Mainīt faila C<FILE> atļaujas uz C<PERMISSIONS>."
+msgstr "Mainīt datnes C<FILE> atļaujas uz C<PERMISSIONS>."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:63
@@ -7285,8 +7284,7 @@ msgid ""
 "Change the owner user and group ID of a file or directory in the guest.  "
 "Note:"
 msgstr ""
-"Mainīt viesī faila vai direktorijas īpašnieka lietotāja un grupas ID.  "
-"Piezīme:"
+"Mainīt viesī datnes vai mapes īpašnieka lietotāja un grupas ID.  Piezīme:"
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:75
@@ -7322,10 +7320,8 @@ msgstr ""
 #: common/mlcustomize/customize-options.pod:88
 #: common/mlcustomize/v2v-customize-options.pod:88
 #: sysprep/sysprep-extra-options.pod:63
-#, fuzzy
-#| msgid "See also I<--install>, I<--update>."
 msgid "See also: I<--setxattr>, I<--upload>."
-msgstr "Skatīt arī I<--install>, I<--update>."
+msgstr "Skatīt arī: I<--setxattr>, I<--upload>."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:90
@@ -7340,7 +7336,7 @@ msgstr "B<--commands-from-file> FILENAME"
 msgid ""
 "Read the customize commands from a file, one (and its arguments)  each line."
 msgstr ""
-"Nolasīt pielāgošanas komandas no faila, pa vienai (ar argumentiem) katrā "
+"Nolasīt pielāgošanas komandas no datnes, pa vienai (ar argumentiem) katrā "
 "rindā."
 
 #. type: textblock
@@ -7404,7 +7400,7 @@ msgid ""
 "The commands are handled in the same order as they are in the file, as if "
 "they were specified as I<--delete /some/file> on the command line."
 msgstr ""
-"Komandas tiek apstrādātas tādā pašā secībā, kādā tās ir failā, it kā tās "
+"Komandas tiek apstrādātas tādā pašā secībā, kādā tās ir datnē, it kā tās "
 "būtu norādītas komandrindā kā I<--delete /some/file>."
 
 #. type: =item
@@ -7418,7 +7414,7 @@ msgstr "B<--copy> SOURCE:DEST"
 #: common/mlcustomize/v2v-customize-options.pod:116
 #: sysprep/sysprep-extra-options.pod:93
 msgid "Copy files or directories recursively inside the guest."
-msgstr "Rekursīvi kopēt failus vai direktorijas viesī."
+msgstr "Rekursīvi kopēt datnes vai mapes viesī."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:118
@@ -7446,8 +7442,8 @@ msgid ""
 "Copy local files or directories recursively into the disk image, placing "
 "them in the directory C<REMOTEDIR> (which must exist)."
 msgstr ""
-"Rekursīvi kopēt lokālus failus vai direktorijas diska attēlā, ievietojot tos "
-"direktorijā C<REMOTEDIR> (kurai jāeksistē)."
+"Rekursīvi kopēt lokālas datnes vai mapes diska attēlā, ievietojot tās mapē "
+"C<REMOTEDIR> (kurai jāeksistē)."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:127
@@ -7463,8 +7459,7 @@ msgid ""
 "Delete a file from the guest.  Or delete a directory (and all its contents, "
 "recursively)."
 msgstr ""
-"Izdzēst failu no viesa.  Vai izdzēst direktoriju (un visu tās saturu "
-"rekursīvi)."
+"Izdzēst datni no viesa.  Vai izdzēst mapi (un visu tās saturu rekursīvi)."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:132
@@ -7771,8 +7766,7 @@ msgid ""
 "The directory containing the unpacked virtio-win drivers (eg. F</usr/share/"
 "virtio-win>)."
 msgstr ""
-"Direktorija ar izpakotiem virtio-win draiveriem (piem., F</usr/share/virtio-"
-"win>)."
+"Mape ar izpakotiem virtio-win draiveriem (piem., F</usr/share/virtio-win>)."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:244
@@ -7828,7 +7822,7 @@ msgstr "B<--mkdir> DIR"
 #: common/mlcustomize/v2v-customize-options.pod:208
 #: sysprep/sysprep-extra-options.pod:266
 msgid "Create a directory in the guest."
-msgstr "Izveidot direktoriju viesī."
+msgstr "Izveidot mapi viesī."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:264
@@ -7838,8 +7832,8 @@ msgid ""
 "This uses S<C<mkdir -p>> so any intermediate directories are created, and it "
 "also works if the directory already exists."
 msgstr ""
-"Tas izmanto S<C<mkdir -p>>, tāpēc tiek izveidotas visas starpdirektorijas, "
-"un tas darbojas arī tad, ja direktorija jau eksistē."
+"Tas izmanto S<C<mkdir -p>>, tāpēc tiek izveidotas visas starpmapes, un tas "
+"darbojas arī tad, ja mape jau eksistē."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:267
@@ -7852,7 +7846,7 @@ msgstr "B<--move> SOURCE:DEST"
 #: common/mlcustomize/v2v-customize-options.pod:215
 #: sysprep/sysprep-extra-options.pod:274
 msgid "Move files or directories inside the guest."
-msgstr "Pārvietot failus vai direktorijas viesī."
+msgstr "Pārvietot datnes vai mapes viesī."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:273
@@ -7870,7 +7864,7 @@ msgid ""
 "was built, use this option."
 msgstr ""
 "Pēc būvēšanas pabeigšanas attīrīt no attēla C<builder.log> (būvēšanas "
-"komandu žurnāla failu).  Ja nevēlaties atklāt, kā tieši attēls tika "
+"komandu žurnāla datni).  Ja nevēlaties atklāt, kā tieši attēls tika "
 "uzbūvēts, izmantojiet šo opciju."
 
 #. type: textblock
@@ -7878,7 +7872,7 @@ msgstr ""
 #: common/mlcustomize/v2v-customize-options.pod:225
 #: sysprep/sysprep-extra-options.pod:285
 msgid "See also: L</LOG FILE>."
-msgstr "Skatīt arī: L</ŽURNĀLA FAILS>."
+msgstr "Skatīt arī: L</ŽURNĀLA DATNE>."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:281
@@ -7891,7 +7885,7 @@ msgstr "B<--no-selinux-relabel>"
 #: common/mlcustomize/v2v-customize-options.pod:229
 #: sysprep/sysprep-extra-options.pod:290
 msgid "Do not attempt to correct the SELinux labels of files in the guest."
-msgstr "Nemēģināt labot viesa failu SELinux etiķetes."
+msgstr "Nemēģināt labot viesa datņu SELinux etiķetes."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:285
@@ -7906,7 +7900,7 @@ msgid ""
 "relabeling."
 msgstr ""
 "Viesos, kas atbalsta SELinux, pielāgošana automātiski atkārtoti piešķir "
-"failiem etiķetes, lai tiem būtu pareiza SELinux etiķete.  (Atkārtotā etiķešu "
+"datnēm etiķetes, lai tām būtu pareiza SELinux etiķete.  (Atkārtotā etiķešu "
 "piešķiršana tiek veikta nekavējoties, taču, ja darbība neizdodas, "
 "pielāgošana tā vietā attēlā izpildīs touch F</.autorelabel>, lai ieplānotu "
 "atkārtotu etiķešu piešķiršanu nākamajā attēla sāknēšanā.)  Šī opcija atspējo "
@@ -8056,7 +8050,7 @@ msgid ""
 msgstr ""
 "Izpildīt diska attēlā čaulas skriptu (vai jebkuru programmu) ar nosaukumu "
 "C<SCRIPT>.  Skripts tiek izpildīts virtualizēts nelielā palīgsistēmā, ar "
-"chroot viesa failu sistēmā."
+"chroot viesa datņu sistēmā."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:340
@@ -8080,9 +8074,9 @@ msgid ""
 msgstr ""
 "Ja libguestfs to atbalsta, ir pieejams ierobežots tīkla savienojums, taču "
 "tas atļauj tikai izejošus tīkla savienojumus.  Varat arī pievienot datu "
-"diskus (piem., ISO failus) kā vēl vienu veidu, kā nodrošināt skriptam datus "
+"diskus (piem., ISO datnes) kā vēl vienu veidu, kā nodrošināt skriptam datus "
 "(piem., programmatūras pakotnes) bez tīkla savienojuma (I<--attach>).  Varat "
-"arī augšupielādēt datu failus (I<--upload>)."
+"arī augšupielādēt datu datnes (I<--upload>)."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:348
@@ -8119,7 +8113,7 @@ msgid ""
 "virtualized inside a small appliance, chrooted into the guest filesystem."
 msgstr ""
 "Izpildīt komandu un argumentus diska attēlā.  Komanda tiek izpildīta "
-"virtualizēta nelielā palīgsistēmā, ar chroot viesa failu sistēmā."
+"virtualizēta nelielā palīgsistēmā, ar chroot viesa datņu sistēmā."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:364
@@ -8143,7 +8137,7 @@ msgstr "B<--scrub> FILE"
 #: common/mlcustomize/v2v-customize-options.pod:317
 #: sysprep/sysprep-extra-options.pod:420
 msgid "Scrub a file from the guest.  This is like I<--delete> except that:"
-msgstr "Attīrīt failu no viesa.  Tas ir kā I<--delete>, izņemot to, ka:"
+msgstr "Attīrīt datni no viesa.  Tas ir kā I<--delete>, izņemot to, ka:"
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:377
@@ -8157,7 +8151,7 @@ msgstr "Tas attīra datus, lai viesis tos nevarētu atgūt."
 #: common/mlcustomize/v2v-customize-options.pod:327
 #: sysprep/sysprep-extra-options.pod:430
 msgid "It cannot delete directories, only regular files."
-msgstr "Tas nevar dzēst direktorijas, tikai parastus failus."
+msgstr "Tas nevar dzēst mapes, tikai parastas datnes."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:385
@@ -8186,7 +8180,7 @@ msgid ""
 "This advanced option lets you defer SELinux relabelling until the first time "
 "the guest boots after conversion."
 msgstr ""
-"Šī paplašinātā opcija ļauj atlikt SELinux atkārtotu etiķešu piešķiršanu līdz "
+"Šī papildu opcija ļauj atlikt SELinux atkārtotu etiķešu piešķiršanu līdz "
 "pirmajai viesa sāknēšanai pēc pārveidošanas."
 
 #. type: textblock
@@ -8267,7 +8261,7 @@ msgstr "B<--selinux-relabel-exclude> DIR"
 #: common/mlcustomize/v2v-customize-options.pod:375
 #: sysprep/sysprep-extra-options.pod:481
 msgid "Exclude directories from being relabelled."
-msgstr "Izslēgt direktorijas no atkārtotas etiķešu piešķiršanas."
+msgstr "Izslēgt mapes no atkārtotas etiķešu piešķiršanas."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:431
@@ -8281,12 +8275,12 @@ msgid ""
 "failures later, so you must be sure that the directories do not need "
 "relabelling."
 msgstr ""
-"Šī paplašinātā opcija ļauj uzskaitīt viesa direktorijas, kurām nedrīkst "
-"atkārtoti piešķirt etiķetes, pat ja SELinux atkārtota etiķešu piešķiršana ir "
-"iespējota.  Izmantojiet to uzmanīgi, jo jebkurām izmaiņām šajās direktorijās "
+"Šī papildu opcija ļauj uzskaitīt viesa mapes, kurām nedrīkst atkārtoti "
+"piešķirt etiķetes, pat ja SELinux atkārtota etiķešu piešķiršana ir "
+"iespējota.  Izmantojiet to uzmanīgi, jo jebkurām izmaiņām šajās mapēs "
 "pielāgošanas laikā būs nepareizas SELinux etiķetes, kas vēlāk var izraisīt "
-"kļūmes, tāpēc jums jābūt pārliecībai, ka direktorijām nav atkārtoti "
-"jāpiešķir etiķetes."
+"kļūmes, tāpēc jums jābūt pārliecībai, ka mapēm nav atkārtoti jāpiešķir "
+"etiķetes."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:440
@@ -8314,7 +8308,7 @@ msgid ""
 "(FHS) mountpoints (L<https://en.wikipedia.org/wiki/"
 "Filesystem_Hierarchy_Standard>)."
 msgstr ""
-"Šī opcija ļauj atkārtoti piešķirt etiķetes tikai Linux failu sistēmas "
+"Šī opcija ļauj atkārtoti piešķirt etiķetes tikai Linux datņu sistēmas "
 "hierarhijas standarta (FHS) montēšanas punktos (L<https://en.wikipedia.org/"
 "wiki/Filesystem_Hierarchy_Standard>)."
 
@@ -8327,7 +8321,7 @@ msgid ""
 "directory from the FHS is ignored.  For example if F</etc/fstab> contained:"
 msgstr ""
 "Konkrēti tas nozīmē, ka atsevišķs montēšanas punkts, kas neatbilst FHS "
-"direktorijai, tiek ignorēts.  Piemēram, ja F</etc/fstab> saturētu:"
+"mapei, tiek ignorēts.  Piemēram, ja F</etc/fstab> saturētu:"
 
 #. type: verbatim
 #: common/mlcustomize/customize-options.pod:453
@@ -8349,8 +8343,8 @@ msgid ""
 "then F</database> would not be relabelled since that directory is not one "
 "listed in the FHS."
 msgstr ""
-"tad F</database> netiktu atkārtoti piešķirtas etiķetes, jo šī direktorija "
-"nav uzskaitīta FHS."
+"tad F</database> netiktu atkārtoti piešķirtas etiķetes, jo šī mape nav "
+"uzskaitīta FHS."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:458
@@ -8363,7 +8357,7 @@ msgid ""
 msgstr ""
 "Šī opcija darbojas tikai fstab montēšanas punktu līmenī.  Ja F</> būtu "
 "vienīgais montēšanas punkts, visam zem tā joprojām tiktu atkārtoti "
-"piešķirtas etiķetes, pat ja tā nav FHS direktorija."
+"piešķirtas etiķetes, pat ja tā nav FHS mape."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:462
@@ -8373,7 +8367,7 @@ msgid ""
 "Use this option with care, since incorrectly labelled files even outside the "
 "FHS may cause the guest to fail to boot."
 msgstr ""
-"Izmantojiet šo opciju uzmanīgi, jo faili ar nepareizām etiķetēm, pat ārpus "
+"Izmantojiet šo opciju uzmanīgi, jo datnes ar nepareizām etiķetēm, pat ārpus "
 "FHS, var izraisīt viesa sāknēšanas kļūmi."
 
 #. type: textblock
@@ -8382,27 +8376,27 @@ msgstr ""
 #: sysprep/sysprep-extra-options.pod:518
 msgid "The default is to relabel the whole filesystem."
 msgstr ""
-"Pēc noklusējuma etiķetes atkārtoti tiek piešķirtas visai failu sistēmai."
+"Pēc noklusējuma etiķetes atkārtoti tiek piešķirtas visai datņu sistēmai."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:467
 #: common/mlcustomize/v2v-customize-options.pod:413
 msgid "B<--setxattr> FILE:NAME:VALUE"
-msgstr ""
+msgstr "B<--setxattr> FILE:NAME:VALUE"
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:469
 #: common/mlcustomize/v2v-customize-options.pod:415
 #: sysprep/sysprep-extra-options.pod:523
 msgid "Set an extended attribute on a single file or directory."
-msgstr ""
+msgstr "Iestatīt paplašināto atribūtu vienai datnei vai mapei."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:472
 #: common/mlcustomize/v2v-customize-options.pod:418
 #: sysprep/sysprep-extra-options.pod:526
 msgid "The most common use is to set the SELinux label of a file:"
-msgstr ""
+msgstr "Visbiežāk to izmanto, lai iestatītu datnes SELinux etiķeti:"
 
 #. type: verbatim
 #: common/mlcustomize/customize-options.pod:474
@@ -8413,13 +8407,16 @@ msgid ""
 " virt-customize --setxattr /etc/passwd:security.selinux:system_u:object_r:passwd_file_t:s0\n"
 "\n"
 msgstr ""
+" virt-customize --setxattr /etc/"
+"passwd:security.selinux:system_u:object_r:passwd_file_t:s0\n"
+"\n"
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:476
 #: common/mlcustomize/v2v-customize-options.pod:422
 #: sysprep/sysprep-extra-options.pod:530
 msgid "But other attributes can be set too, eg:"
-msgstr ""
+msgstr "Taču var iestatīt arī citus atribūtus, piem.:"
 
 #. type: verbatim
 #: common/mlcustomize/customize-options.pod:478
@@ -8430,6 +8427,8 @@ msgid ""
 " virt-customize --setxattr /home/user/file:user.md5:a1514c9bd...\n"
 "\n"
 msgstr ""
+" virt-customize --setxattr /home/user/file:user.md5:a1514c9bd...\n"
+"\n"
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:480
@@ -8440,15 +8439,16 @@ msgid ""
 "extended attribute name, and the extended attribute value.  The filename and "
 "attribute name cannot contain C<:> but the value can."
 msgstr ""
+"Ņemiet vērā, ka parametram ir trīs ar kolu atdalīti lauki: datnes nosaukums, "
+"paplašinātā atribūta nosaukums un paplašinātā atribūta vērtība.  Datnes "
+"nosaukumā un atribūta nosaukumā nedrīkst būt C<:>, bet vērtībā drīkst."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:485
 #: common/mlcustomize/v2v-customize-options.pod:431
 #: sysprep/sysprep-extra-options.pod:539
-#, fuzzy
-#| msgid "See also: I<--upload>."
 msgid "See also: I<--chown>, I<--upload>."
-msgstr "Skatīt arī: I<--upload>."
+msgstr "Skatīt arī: I<--chown>, I<--upload>."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:487
@@ -8502,9 +8502,9 @@ msgid ""
 "exist).  Note that the tar file must be uncompressed (F<.tar.gz> files will "
 "not work here)"
 msgstr ""
-"Kopēt lokālus failus vai direktorijas no lokāla tar faila C<TARFILE> diska "
-"attēlā, ievietojot tos direktorijā C<REMOTEDIR> (kurai jāeksistē).  Ņemiet "
-"vērā, ka tar failam jābūt nesaspiestam (faili F<.tar.gz> šeit nedarbosies)"
+"Kopēt lokālas datnes vai mapes no lokāla tar datnes C<TARFILE> diska attēlā, "
+"ievietojot tās mapē C<REMOTEDIR> (kurai jāeksistē).  Ņemiet vērā, ka tar "
+"datnei jābūt nesaspiestam (datnes F<.tar.gz> šeit nedarbosies)"
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:507
@@ -8534,7 +8534,7 @@ msgstr "B<--touch> FILE"
 #: common/mlcustomize/v2v-customize-options.pod:460
 #: sysprep/sysprep-extra-options.pod:572
 msgid "This command performs a L<touch(1)>-like operation on C<FILE>."
-msgstr "Šī komanda veic failam C<FILE> L<touch(1)> līdzīgu darbību."
+msgstr "Šī komanda veic datnei C<FILE> L<touch(1)> līdzīgu darbību."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:516
@@ -8550,7 +8550,7 @@ msgid ""
 "This command truncates C<FILE> to a zero-length file. The file must exist "
 "already."
 msgstr ""
-"Šī komanda saīsina C<FILE> līdz nulles garuma failam. Failam jau jāeksistē."
+"Šī komanda saīsina C<FILE> līdz nulles garuma datnei. Datnei jau jāeksistē."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:521
@@ -8565,7 +8565,7 @@ msgstr "B<--truncate-recursive> PATH"
 msgid ""
 "This command recursively truncates all files under C<PATH> to zero-length."
 msgstr ""
-"Šī komanda rekursīvi saīsina visus failus zem C<PATH> līdz nulles garumam."
+"Šī komanda rekursīvi saīsina visas datnes zem C<PATH> līdz nulles garumam."
 
 #. type: =item
 #: common/mlcustomize/customize-options.pod:525
@@ -8636,7 +8636,7 @@ msgid ""
 "owner and permissions from the original are preserved, so you should set "
 "them to what you want them to be in the disk image."
 msgstr ""
-"Augšupielādēt lokālo failu C<FILE> diska attēla mērķī C<DEST>.  Oriģināla "
+"Augšupielādēt lokālo datni C<FILE> diska attēla mērķī C<DEST>.  Oriģināla "
 "īpašnieks un atļaujas tiek saglabātas, tāpēc iestatiet tās tādas, kādas "
 "vēlaties diska attēlā."
 
@@ -8648,7 +8648,7 @@ msgid ""
 "C<DEST> could be the final filename.  This can be used to rename the file on "
 "upload."
 msgstr ""
-"C<DEST> var būt galīgais faila nosaukums.  To var izmantot faila "
+"C<DEST> var būt galīgais datnes nosaukums.  To var izmantot datnes "
 "pārdēvēšanai augšupielādes laikā."
 
 #. type: textblock
@@ -8660,9 +8660,9 @@ msgid ""
 "the file is uploaded into that directory, and it keeps the same name as on "
 "the local filesystem."
 msgstr ""
-"Ja C<DEST> ir direktorijas nosaukums (kurai viesī jau jāeksistē), fails tiek "
-"augšupielādēts šajā direktorijā un saglabā tādu pašu nosaukumu kā lokālajā "
-"failu sistēmā."
+"Ja C<DEST> ir mapes nosaukums (kurai viesī jau jāeksistē), datne tiek "
+"augšupielādēta šajā mapē un saglabā tādu pašu nosaukumu kā lokālajā datņu "
+"sistēmā."
 
 #. type: textblock
 #: common/mlcustomize/customize-options.pod:555
@@ -8682,7 +8682,7 @@ msgstr "B<--write> FILE:CONTENT"
 #: common/mlcustomize/v2v-customize-options.pod:505
 #: sysprep/sysprep-extra-options.pod:623
 msgid "Write C<CONTENT> to C<FILE>."
-msgstr "Ierakstīt C<CONTENT> failā C<FILE>."
+msgstr "Ierakstīt C<CONTENT> datnē C<FILE>."
 
 #. type: =item
 #: common/options/blocksize-option.pod:1 make-fs/virt-make-fs.pod:125
@@ -8905,7 +8905,7 @@ msgid ""
 "packages, editing configuration files, and so on."
 msgstr ""
 "Virt-customize var pielāgot virtuālo mašīnu (diska attēlu), instalējot "
-"pakotnes, rediģējot konfigurācijas failus u. tml."
+"pakotnes, rediģējot konfigurācijas datnes u. tml."
 
 #. type: textblock
 #: customize/virt-customize.pod:23
@@ -9087,7 +9087,7 @@ msgstr "Nedrukāt žurnāla ziņojumus."
 #: customize/virt-customize.pod:209 sysprep/virt-sysprep.pod:247
 msgid "To enable detailed logging of individual file operations, use I<-x>."
 msgstr ""
-"Lai iespējotu atsevišķu failu darbību detalizētu žurnalēšanu, izmantojiet I<-"
+"Lai iespējotu atsevišķu datņu darbību detalizētu žurnalēšanu, izmantojiet I<-"
 "x>."
 
 #. type: =head1
@@ -9110,7 +9110,7 @@ msgstr ""
 #. type: =head2
 #: customize/virt-customize.pod:250
 msgid "Log file"
-msgstr "Žurnāla fails"
+msgstr "Žurnāla datne"
 
 #. type: textblock
 #: customize/virt-customize.pod:252
@@ -9118,7 +9118,7 @@ msgid ""
 "On Linux, output from the scripts is written to S<F<~root/virt-sysprep-"
 "firstboot.log>> inside the guest."
 msgstr ""
-"Linux skriptu izvade tiek rakstīta viesī failā S<F<~root/virt-sysprep-"
+"Linux skriptu izvade tiek rakstīta viesī datnē S<F<~root/virt-sysprep-"
 "firstboot.log>>."
 
 #. type: textblock
@@ -9127,13 +9127,13 @@ msgid ""
 "On Windows, output is written to S<F<C:\\Program "
 "Files\\Guestfs\\Firstboot\\log.txt>> inside the guest."
 msgstr ""
-"Windows izvade tiek rakstīta viesī failā S<F<C:\\Program "
-"Files\\Guestfs\\Firstboot\\log.txt>>."
+"Windows izvade tiek rakstīta viesī datnē S<F<C:\\Program Files\\Guestfs\\F"
+"irstboot\\log.txt>>."
 
 #. type: =head2
 #: customize/virt-customize.pod:258
 msgid "Windows firstboot batch file exit codes"
-msgstr "Windows firstboot pakešfailu izejas kodi"
+msgstr "Windows firstboot pakešdatni izejas kodi"
 
 #. type: textblock
 #: customize/virt-customize.pod:260
@@ -9141,7 +9141,7 @@ msgid ""
 "On Windows guests (only) the exit code of batch files controls the execution "
 "flow and whether Windows will reboot between each script:"
 msgstr ""
-"(Tikai) Windows viesos pakešfailu izejas kods nosaka izpildes plūsmu un to, "
+"(Tikai) Windows viesos pakešdatni izejas kods nosaka izpildes plūsmu un to, "
 "vai Windows starp katru skriptu pārstartēsies:"
 
 #. type: =item
@@ -9155,7 +9155,7 @@ msgid ""
 "The batch file is treated as a failure.  The batch file will be run again on "
 "next reboot (up to 3 times)."
 msgstr ""
-"Pakešfails tiek uzskatīts par neizdevušos.  Pakešfails tiks izpildīts "
+"Pakešdatne tiek uzskatīta par neizdevušos.  Pakešdatne tiks izpildīta "
 "vēlreiz nākamajā pārstartēšanā (līdz 3 reizēm)."
 
 #. type: =item
@@ -9189,7 +9189,7 @@ msgstr ""
 #. type: =head2
 #: customize/virt-customize.pod:283
 msgid "Windows sentinel file"
-msgstr "Windows signālfails"
+msgstr "Windows signāldatne"
 
 #. type: textblock
 #: customize/virt-customize.pod:285
@@ -9200,8 +9200,8 @@ msgid ""
 "default location for this file is:"
 msgstr ""
 "(Tikai) Windows viesos, kad visi firstboot skripti ir izpildīti, viesī tiek "
-"ierakstīts signālfails.  To var izmantot, lai noteiktu, vai Windows viesis "
-"ir gatavs (piem., pabeidzis L<virt-v2v(1)> pārveidošanu).  Šī faila "
+"ierakstīta signāldatne.  To var izmantot, lai noteiktu, vai Windows viesis "
+"ir gatavs (piem., pabeidzis L<virt-v2v(1)> pārveidošanu).  Šīs datnes "
 "noklusējuma atrašanās vieta ir:"
 
 #. type: verbatim
@@ -9266,7 +9266,7 @@ msgid ""
 "I<--firstboot script> uploads the file C<script> into the guest and arranges "
 "that it will run, in the guest, when the guest is next booted."
 msgstr ""
-"I<--firstboot script> augšupielādē failu C<script> viesī un nodrošina, ka "
+"I<--firstboot script> augšupielādē datni C<script> viesī un nodrošina, ka "
 "tas tiks izpildīts viesī nākamajā viesa sāknēšanā."
 
 #. type: textblock
@@ -9275,8 +9275,8 @@ msgid ""
 "I<--script> runs the shell script I<on the host>, with its current directory "
 "inside the guest filesystem."
 msgstr ""
-"I<--script> izpilda čaulas skriptu I<resursdatorā>, ar pašreizējo "
-"direktoriju viesa failu sistēmā."
+"I<--script> izpilda čaulas skriptu I<resursdatorā>, ar pašreizējo mapi viesa "
+"datņu sistēmā."
 
 #. type: textblock
 #: customize/virt-customize.pod:318
@@ -9300,9 +9300,9 @@ msgid ""
 "(eg. copying in files), then I<--script> is ideal since (a)  it has access "
 "to the host filesystem and (b) you will get immediate feedback on errors."
 msgstr ""
-"Savukārt, ja jāveic pielāgojumi viesa failu sistēmā (piem., jāiekopē faili), "
-"I<--script> ir ideāls, jo (a) tam ir piekļuve resursdatora failu sistēmai un "
-"(b) par kļūdām saņemsiet tūlītēju atgriezenisko saiti."
+"Savukārt, ja jāveic pielāgojumi viesa datņu sistēmā (piem., jāiekopē datnes)"
+", I<--script> ir ideāls, jo (a) tam ir piekļuve resursdatora datņu sistēmai "
+"un (b) par kļūdām saņemsiet tūlītēju atgriezenisko saiti."
 
 #. type: textblock
 #: customize/virt-customize.pod:329
@@ -9316,7 +9316,7 @@ msgid ""
 "needed when using operations which create new files or alter existing ones."
 msgstr ""
 "Viesiem, kas izmanto SELinux, var būt vajadzīga īpaša apstrāde, izmantojot "
-"darbības, kas veido jaunus failus vai maina esošos."
+"darbības, kas veido jaunas datnes vai maina esošās."
 
 #. type: textblock
 #: customize/virt-customize.pod:337 sysprep/virt-sysprep.pod:359
@@ -9384,7 +9384,7 @@ msgstr "Copyright (C) 2011-2025 Red Hat Inc."
 #. type: textblock
 #: df/virt-df.pod:3
 msgid "virt-df - Display free space on virtual filesystems"
-msgstr "virt-df - parādīt brīvo vietu virtuālajās failu sistēmās"
+msgstr "virt-df - parādīt brīvo vietu virtuālajās datņu sistēmās"
 
 #. type: textblock
 #: df/virt-df.pod:7
@@ -9460,7 +9460,7 @@ msgid ""
 "much space is really being used."
 msgstr ""
 "C<virt-df> ir komandrindas rīks, kas parāda brīvo vietu virtuālo mašīnu "
-"failu sistēmās.  Atšķirībā no citiem rīkiem tas nerāda tikai virtuālajai "
+"datņu sistēmās.  Atšķirībā no citiem rīkiem tas nerāda tikai virtuālajai "
 "mašīnai piešķirtā diska izmēru, bet var ieskatīties disku attēlos, lai "
 "redzētu, cik daudz vietas patiesībā tiek izmantots."
 
@@ -9528,7 +9528,7 @@ msgstr ""
 #. type: textblock
 #: df/virt-df.pod:55
 msgid "Show disk usage for a disk image file called F<test.img>:"
-msgstr "Parādīt diska lietojumu diska attēla failam F<test.img>:"
+msgstr "Parādīt diska lietojumu diska attēla datnei F<test.img>:"
 
 #. type: verbatim
 #: df/virt-df.pod:57
@@ -9741,7 +9741,7 @@ msgstr ""
 #. type: textblock
 #: df/virt-df.pod:217 df/virt-df.pod:225
 msgid "(change F</> to see stats for other filesystems)."
-msgstr "(mainiet F</>, lai redzētu citu failu sistēmu statistiku)."
+msgstr "(mainiet F</>, lai redzētu citu datņu sistēmu statistiku)."
 
 #. type: =item
 #: df/virt-df.pod:219
@@ -9802,7 +9802,7 @@ msgid ""
 "Myth: Read the file one line at a time.  Reality: This does I<not> work "
 "reliably.  This example has one row:"
 msgstr ""
-"Mīts: lasiet failu pa vienai rindai.  Realitāte: tas I<nedarbojas> "
+"Mīts: lasiet datni pa vienai rindai.  Realitāte: tas I<nedarbojas> "
 "uzticami.  Šim piemēram ir viena rinda:"
 
 #. type: verbatim
@@ -9866,7 +9866,7 @@ msgstr "Copyright (C) 2009-2025 Red Hat Inc."
 #. type: textblock
 #: diff/virt-diff.pod:3
 msgid "virt-diff - Differences between files in two virtual machines"
-msgstr "virt-diff - atšķirības starp failiem divās virtuālajās mašīnās"
+msgstr "virt-diff - atšķirības starp datnēm divās virtuālajās mašīnās"
 
 #. type: verbatim
 #: diff/virt-diff.pod:7
@@ -9897,7 +9897,7 @@ msgid ""
 "using this tool to show what changed between the new VM state and the old "
 "snapshot."
 msgstr ""
-"C<virt-diff> uzskaita atšķirības starp failiem divās virtuālajās mašīnās vai "
+"C<virt-diff> uzskaita atšķirības starp datnēm divās virtuālajās mašīnās vai "
 "diska attēlos.  Parasti to izmanto, lai parādītu izmaiņas VM pēc tam, kad tā "
 "kādu laiku darbojusies: izveido momentuzņēmumu, palaiž VM un pēc tam ar šo "
 "rīku parāda, kas mainījies starp jauno VM stāvokli un veco momentuzņēmumu."
@@ -9911,10 +9911,10 @@ msgid ""
 "partitions or within filesystems, \"hidden\" sectors and so on.  In other "
 "words, it is not a security or forensics tool."
 msgstr ""
-"Šis rīks atradīs atšķirības failu nosaukumos, izmēros, kontrolsummās, "
-"paplašinātajos atribūtos, failu saturā u. c. virtuālajā mašīnā vai diska "
+"Šis rīks atradīs atšķirības datņu nosaukumos, izmēros, kontrolsummās, "
+"paplašinātajos atribūtos, datņu saturā u. c. virtuālajā mašīnā vai diska "
 "attēlā.  Tomēr tas B<neskatās> sāknētāju, neizmantoto vietu starp "
-"nodalījumiem vai failu sistēmās, „slēptos” sektorus u. tml.  Citiem vārdiem, "
+"nodalījumiem vai datņu sistēmās, „slēptos” sektorus u. tml.  Citiem vārdiem, "
 "tas nav drošības vai kriminālistikas rīks."
 
 #. type: textblock
@@ -9984,7 +9984,7 @@ msgid ""
 "The default is to ignore changes in file access times, since those are "
 "unlikely to be interesting.  Using this flag shows atime differences as well."
 msgstr ""
-"Pēc noklusējuma failu piekļuves laiku izmaiņas tiek ignorētas, jo maz "
+"Pēc noklusējuma datņu piekļuves laiku izmaiņas tiek ignorētas, jo maz "
 "ticams, ka tās būs interesantas.  Šis karogs parāda arī atime atšķirības."
 
 #. type: =item
@@ -10018,7 +10018,7 @@ msgid ""
 "Use a checksum over file contents to detect when regular files have changed "
 "content."
 msgstr ""
-"Izmantot kontrolsummu pār failu saturu, lai noteiktu, kad parastu failu "
+"Izmantot kontrolsummu pār datņu saturu, lai noteiktu, kad parastu datņu "
 "saturs ir mainījies."
 
 #. type: textblock
@@ -10029,8 +10029,8 @@ msgid ""
 "size are used to determine if a file has changed."
 msgstr ""
 "Bez argumenta pēc noklusējuma tiek izmantots I<md5>.  Ar argumentu var "
-"izvēlēties izmantojamo kontrolsummas tipu.  Ja karogs ir izlaists, faila "
-"maiņas noteikšanai tiek izmantoti failu laiki un izmērs."
+"izvēlēties izmantojamo kontrolsummas tipu.  Ja karogs ir izlaists, datnes "
+"maiņas noteikšanai tiek izmantoti datņu laiki un izmērs."
 
 #. type: =item
 #: diff/virt-diff.pod:105
@@ -10044,9 +10044,9 @@ msgid ""
 "entries, since those are unlikely to be interesting.  Using this flag shows "
 "changes to the nlink field of directories."
 msgstr ""
-"Pēc noklusējuma saišu skaita izmaiņas direktoriju ierakstos tiek ignorētas, "
-"jo maz ticams, ka tās būs interesantas.  Šis karogs parāda direktoriju lauka "
-"nlink izmaiņas."
+"Pēc noklusējuma saišu skaita izmaiņas mapju ierakstos tiek ignorētas, jo maz "
+"ticams, ka tās būs interesantas.  Šis karogs parāda mapju lauka nlink "
+"izmaiņas."
 
 #. type: =item
 #: diff/virt-diff.pod:111
@@ -10060,9 +10060,8 @@ msgid ""
 "unlikely to be interesting.  Using this flag shows changes to the time "
 "fields of directories."
 msgstr ""
-"Pēc noklusējuma mainītie laiki direktoriju ierakstos tiek ignorēti, jo maz "
-"ticams, ka tie būs interesanti.  Šis karogs parāda direktoriju laika lauku "
-"izmaiņas."
+"Pēc noklusējuma mainītie laiki mapju ierakstos tiek ignorēti, jo maz ticams, "
+"ka tie būs interesanti.  Šis karogs parāda mapju laika lauku izmaiņas."
 
 #. type: textblock
 #: diff/virt-diff.pod:121
@@ -10145,7 +10144,7 @@ msgstr ""
 #. type: textblock
 #: diff/virt-diff.pod:169 ls/virt-ls.pod:352
 msgid "Display file sizes in human-readable format."
-msgstr "Parādīt failu izmērus cilvēkam lasāmā formātā."
+msgstr "Parādīt datņu izmērus cilvēkam lasāmā formātā."
 
 #. type: =item
 #: diff/virt-diff.pod:175 ls/virt-ls.pod:418
@@ -10174,7 +10173,7 @@ msgid ""
 "of the file is between 0 and 86399 seconds."
 msgstr ""
 "Ņemiet vērā, ka C<0> izvadē nozīmē „līdz 1 dienai pirms tagadnes”, t. i., "
-"faila vecums ir no 0 līdz 86399 sekundēm."
+"datnes vecums ir no 0 līdz 86399 sekundēm."
 
 #. type: =item
 #: diff/virt-diff.pod:186 ls/virt-ls.pod:435
@@ -10313,7 +10312,7 @@ msgid ""
 "Inspection of LUKS encrypted filesystems placed directly on logical volumes "
 "is now supported, but you will need libguestfs E<ge> 1.48 (Laszlo Ersek)."
 msgstr ""
-"Tagad tiek atbalstīta tieši loģiskajos sējumos izvietotu LUKS šifrētu failu "
+"Tagad tiek atbalstīta tieši loģiskajos sējumos izvietotu LUKS šifrētu datņu "
 "sistēmu inspicēšana, taču būs vajadzīga libguestfs E<ge> 1.48 (Laszlo Ersek)."
 
 #. type: =head2
@@ -10364,9 +10363,9 @@ msgid ""
 "if needed (Laszlo Ersek)."
 msgstr ""
 "Visi OCaml rīki tagad nomāc rindu aplaušanu, kad izvade ir pāradresēta uz "
-"failu (lai būtu vieglāk parsēt žurnālus ar ārējām programmām).  Ir jauna "
+"datni (lai būtu vieglāk parsēt žurnālus ar ārējām programmām).  Ir jauna "
 "opcija I<--wrap>, ar kuru vajadzības gadījumā var atkal iespējot rindu "
-"aplaušanu failos (Laszlo Ersek)."
+"aplaušanu datnēs (Laszlo Ersek)."
 
 #. type: =head2
 #: docs/guestfs-tools-release-notes-1.48.pod:52
@@ -10467,7 +10466,7 @@ msgstr "L<https://bugzilla.redhat.com/1980922>"
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.48.pod:82
 msgid "virt-sysprep doesn't cleanup NetworkManager connection files"
-msgstr "virt-sysprep neiztīra NetworkManager savienojumu failus"
+msgstr "virt-sysprep neiztīra NetworkManager savienojumu datnes"
 
 #. type: =item
 #: docs/guestfs-tools-release-notes-1.48.pod:84
@@ -10686,7 +10685,7 @@ msgid ""
 "New C<lvm-system-devices> operation for removing LVM2's F<system.devices> "
 "file.  This avoids certain problems when cloning a VM (Laszlo Ersek)."
 msgstr ""
-"Jauna darbība C<lvm-system-devices> LVM2 faila F<system.devices> "
+"Jauna darbība C<lvm-system-devices> LVM2 datnes F<system.devices> "
 "noņemšanai.  Tas novērš noteiktas problēmas, klonējot VM (Laszlo Ersek)."
 
 #. type: textblock
@@ -10748,8 +10747,8 @@ msgid ""
 "F<I<test-name>.log> file."
 msgstr ""
 "Izpildot C<make check-valgrind>, Valgrind žurnāli vairs netiek rakstīti "
-"atsevišķos failos zem F<tmp/>.  Tā vietā izvade tiek rakstīta parastajā "
-"failā F<I<test-name>.log>."
+"atsevišķās datnēs zem F<tmp/>.  Tā vietā izvade tiek rakstīta parastajā "
+"datnē F<I<test-name>.log>."
 
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.50.pod:116
@@ -10941,8 +10940,8 @@ msgid ""
 "otherwise identical (size, path, etc) will not show up as a difference."
 msgstr ""
 "L<virt-diff(1)> vairs neņem vērā laukus C<st_dev> un C<st_ino>, kas nozīmē, "
-"ka viesi, kuros fails pārvietots pāri montēšanas punktam, bet citādi ir "
-"identisks (izmērs, ceļš u. c.), netiks parādīti kā atšķirība."
+"ka viesi, kuros datne pārvietota pāri montēšanas punktam, bet citādi ir "
+"identiska (izmērs, ceļš u. c.), netiks parādīti kā atšķirība."
 
 #. type: =head2
 #: docs/guestfs-tools-release-notes-1.52.pod:46
@@ -11109,8 +11108,7 @@ msgstr ""
 "I<--inject-virtio-win> vairs neatbalsta metodi C<osinfo> (libosinfo "
 "izmantošana virtio-win draiveru informācijai), jo tā vairs netiek uzturēta "
 "un bija ievērojami novecojusi.  Noklusējuma metode, kas izmanto virtio-win "
-"direktoriju nosaukumus, ir uzticamāka un vēlamāka visos gadījumos (Cole "
-"Robinson)."
+"mapju nosaukumus, ir uzticamāka un vēlamāka visos gadījumos (Cole Robinson)."
 
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.54.pod:36
@@ -11186,7 +11184,7 @@ msgid ""
 "parsing JSON input files."
 msgstr ""
 "Tagad nepieciešams json-c.  Tas aizstāj Jansson, ko iepriekš izmantoja JSON "
-"ievades failu parsēšanai."
+"ievades datņu parsēšanai."
 
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.54.pod:68
@@ -11434,8 +11432,8 @@ msgid ""
 "On Windows, a sentinel file is created after all firstboot scripts have run, "
 "which may be used to indicate that firstboot has completed."
 msgstr ""
-"Windows sistēmā pēc visu firstboot skriptu izpildes tiek izveidots "
-"signālfails, ko var izmantot, lai norādītu, ka firstboot ir pabeigts."
+"Windows sistēmā pēc visu firstboot skriptu izpildes tiek izveidota "
+"signāldatne, ko var izmantot, lai norādītu, ka firstboot ir pabeigts."
 
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.56.pod:52
@@ -11461,7 +11459,7 @@ msgid ""
 "For XFS filesystems, new C<E<lt>type version=\"4|5\"E<gt>> to indicate XFSv4 "
 "or XFSv5.  (This is also displayed in L<virt-filesystems(1)> output.)"
 msgstr ""
-"XFS failu sistēmām jauns C<E<lt>type version=\"4|5\"E<gt>>, kas norāda XFSv4 "
+"XFS datņu sistēmām jauns C<E<lt>type version=\"4|5\"E<gt>>, kas norāda XFSv4 "
 "vai XFSv5.  (Tas tiek rādīts arī L<virt-filesystems(1)> izvadē.)"
 
 #. type: textblock
@@ -11472,7 +11470,7 @@ msgstr "Pievienots Kylin, NeoKylin un Anolis Linux atbalsts (grass lu)."
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.56.pod:66
 msgid "Add a new operation to clean zsh history files (Fazle Arefin)."
-msgstr "Pievienota jauna darbība zsh vēstures failu tīrīšanai (Fazle Arefin)."
+msgstr "Pievienota jauna darbība zsh vēstures datņu tīrīšanai (Fazle Arefin)."
 
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.56.pod:70
@@ -11489,7 +11487,7 @@ msgstr ""
 #: docs/guestfs-tools-release-notes-1.56.pod:75
 msgid "All tools taking a LUKS key file now allow a binary file to be used."
 msgstr ""
-"Visi rīki, kas pieņem LUKS atslēgas failu, tagad ļauj izmantot bināru failu."
+"Visi rīki, kas pieņem LUKS atslēgas datni, tagad ļauj izmantot bināru datni."
 
 #. type: =head2
 #: docs/guestfs-tools-release-notes-1.56.pod:77
@@ -11595,7 +11593,7 @@ msgid ""
 msgstr ""
 "L<virt-cat(1)>, L<virt-filesystems(1)>, L<virt-log(1)>, L<virt-ls(1)> un "
 "L<virt-tail(1)> pirmkods iepriekš bez īpaša iemesla izmantoja vienu pirmkoda "
-"direktoriju (F<cat/>).  Tie tika pārvietoti uz atsevišķām direktorijām."
+"mapi (F<cat/>).  Tie tika pārvietoti uz atsevišķām mapēm."
 
 #. type: textblock
 #: docs/guestfs-tools-release-notes-1.56.pod:124
@@ -11627,7 +11625,7 @@ msgid ""
 "selinux-relabel doesn't work across filesystem boundaries (because setfiles "
 "doesn't) [rhel-9.7]"
 msgstr ""
-"selinux-relabel nedarbojas pāri failu sistēmu robežām (jo setfiles "
+"selinux-relabel nedarbojas pāri datņu sistēmu robežām (jo setfiles "
 "nedarbojas) [rhel-9.7]"
 
 #. type: =item
@@ -11697,7 +11695,7 @@ msgid ""
 "Need to update uri to https:// for conf file in /etc/virt-builder/repos.d "
 "[rhel-10.1]"
 msgstr ""
-"Konfigurācijas failam /etc/virt-builder/repos.d jāatjaunina uri uz https:// "
+"Konfigurācijas datnei /etc/virt-builder/repos.d jāatjaunina uri uz https:// "
 "[rhel-10.1]"
 
 #. type: textblock
@@ -12027,7 +12025,7 @@ msgid ""
 "matching devices which would cause this driver to load at boot."
 msgstr ""
 "Draivera nosaukums (piem., C<scsidev>) atbilst Windows draivera F<.INF> "
-"failam (piem., F<scsidev.inf>).  PCI, USB u. c. ierīču saraksts ir "
+"datnei (piem., F<scsidev.inf>).  PCI, USB u. c. ierīču saraksts ir "
 "atbilstošās ierīces, kuru dēļ šis draiveris tiktu ielādēts sāknēšanas laikā."
 
 #. type: =item
@@ -12086,7 +12084,7 @@ msgstr ""
 #. type: textblock
 #: edit/virt-edit.pod:3
 msgid "virt-edit - Edit a file in a virtual machine"
-msgstr "virt-edit - rediģēt failu virtuālajā mašīnā"
+msgstr "virt-edit - rediģēt datni virtuālajā mašīnā"
 
 #. type: verbatim
 #: edit/virt-edit.pod:7
@@ -12154,14 +12152,14 @@ msgid ""
 "turn.  Each filename must be a full path, starting at the root directory "
 "(starting with '/')."
 msgstr ""
-"Var norādīt vairākus failu nosaukumus — tādā gadījumā katrs tiek rediģēts "
-"pēc kārtas.  Katram faila nosaukumam jābūt pilnam ceļam, sākot ar saknes "
-"direktoriju (sākot ar '/')."
+"Var norādīt vairākus datņu nosaukumus — tādā gadījumā katrs tiek rediģēts "
+"pēc kārtas.  Katram datnes nosaukumam jābūt pilnam ceļam, sākot ar saknes "
+"mapi (sākot ar '/')."
 
 #. type: textblock
 #: edit/virt-edit.pod:28
 msgid "If you want to just view a file, use L<virt-cat(1)>."
-msgstr "Ja vēlaties failu tikai apskatīt, izmantojiet L<virt-cat(1)>."
+msgstr "Ja vēlaties datni tikai apskatīt, izmantojiet L<virt-cat(1)>."
 
 #. type: textblock
 #: edit/virt-edit.pod:30
@@ -12178,13 +12176,13 @@ msgid ""
 "C<virt-edit> cannot be used to create a new file.  L<guestfish(1)> can do "
 "that and much more."
 msgstr ""
-"C<virt-edit> nevar izmantot jauna faila izveidei.  L<guestfish(1)> to var un "
-"vēl daudz ko citu."
+"C<virt-edit> nevar izmantot jaunas datnes izveidei.  L<guestfish(1)> to var "
+"un vēl daudz ko citu."
 
 #. type: textblock
 #: edit/virt-edit.pod:38
 msgid "Edit the named files interactively:"
-msgstr "Rediģēt nosauktos failus interaktīvi:"
+msgstr "Rediģēt nosauktās datnes interaktīvi:"
 
 #. type: verbatim
 #: edit/virt-edit.pod:40
@@ -12227,7 +12225,7 @@ msgid ""
 "If Perl is installed, you can also edit files non-interactively (see L</NON-"
 "INTERACTIVE EDITING> below).  To change the init default level to 5:"
 msgstr ""
-"Ja ir instalēts Perl, failus var rediģēt arī neinteraktīvi (skatiet L</"
+"Ja ir instalēts Perl, datnes var rediģēt arī neinteraktīvi (skatiet L</"
 "NEINTERAKTĪVA REDIĢĒŠANA> tālāk).  Lai mainītu noklusējuma init līmeni uz 5:"
 
 #. type: verbatim
@@ -12256,8 +12254,8 @@ msgid ""
 "Create a backup of the original file I<in the guest disk image>.  The backup "
 "has the original filename with C<extension> added."
 msgstr ""
-"Izveidot oriģinālā faila dublējumu I<viesa diska attēlā>.  Dublējumam ir "
-"oriģinālā faila nosaukums ar pievienotu C<extension>."
+"Izveidot oriģinālās datnes dublējumu I<viesa diska attēlā>.  Dublējumam ir "
+"oriģinālās datnes nosaukums ar pievienotu C<extension>."
 
 #. type: textblock
 #: edit/virt-edit.pod:86
@@ -12280,7 +12278,7 @@ msgstr ""
 #. type: textblock
 #: edit/virt-edit.pod:91
 msgid "By default, no backup file is made."
-msgstr "Pēc noklusējuma dublējuma fails netiek veidots."
+msgstr "Pēc noklusējuma dublējuma datne netiek veidota."
 
 #. type: textblock
 #: edit/virt-edit.pod:102 win-reg/virt-win-reg.in:132
@@ -12333,7 +12331,7 @@ msgid ""
 "EDITING> below."
 msgstr ""
 "Ārējā redaktora palaišanas vietā neinteraktīvi lietot Perl izteiksmi C<EXPR> "
-"katrai faila rindai.  Skatiet L</NEINTERAKTĪVA REDIĢĒŠANA> tālāk."
+"katrai datnes rindai.  Skatiet L</NEINTERAKTĪVA REDIĢĒŠANA> tālāk."
 
 #. type: verbatim
 #: edit/virt-edit.pod:145
@@ -12382,7 +12380,7 @@ msgid ""
 "administrator can interactively edit the file."
 msgstr ""
 "C<virt-edit> parasti izsauc C<$EDITOR> (vai vi), lai sistēmas administrators "
-"varētu failu rediģēt interaktīvi."
+"varētu datni rediģēt interaktīvi."
 
 #. type: textblock
 #: edit/virt-edit.pod:237
@@ -12392,10 +12390,10 @@ msgid ""
 "like this, it’s less error-prone to write scripts directly using the "
 "libguestfs API and Augeas for configuration file editing.)"
 msgstr ""
-"C<virt-edit> var izmantot skriptos automatizētai failu rediģēšanai arī divos "
+"C<virt-edit> var izmantot skriptos automatizētai datņu rediģēšanai arī divos "
 "veidos.  (Ņemiet vērā: lai gan C<virt-edit> I<var> tā izmantot, mazāk kļūdu "
 "rada skriptu rakstīšana tieši ar libguestfs API un Augeas konfigurācijas "
-"failu rediģēšanai.)"
+"datņu rediģēšanai.)"
 
 #. type: textblock
 #: edit/virt-edit.pod:243
@@ -12416,7 +12414,7 @@ msgid ""
 "instances of C<foo> with C<bar> in a file:"
 msgstr ""
 "Otrā metode ir izmantot C<virt-edit> parametru I<-e>, lai izpildītu īsu Perl "
-"fragmentu L<sed(1)> stilā.  Piemēram, lai failā aizstātu visus C<foo> ar "
+"fragmentu L<sed(1)> stilā.  Piemēram, lai datnē aizstātu visus C<foo> ar "
 "C<bar>:"
 
 #. type: verbatim
@@ -12455,7 +12453,7 @@ msgid ""
 "for each line of the file.  The line, including the final C<\\n>, is passed "
 "in C<$_> and the expression should update C<$_> or leave it unchanged."
 msgstr ""
-"Patiesībā fragments tiek novērtēts kā Perl izteiksme katrai faila rindai.  "
+"Patiesībā fragments tiek novērtēts kā Perl izteiksme katrai datnes rindai.  "
 "Rinda, ieskaitot beigu C<\\n>, tiek nodota C<$_>, un izteiksmei jāatjaunina "
 "C<$_> vai jāatstāj tas nemainīts."
 
@@ -12466,7 +12464,7 @@ msgid ""
 "C<apache> user account from the password file you can do:"
 msgstr ""
 "Lai izdzēstu rindu, iestatiet C<$_> uz tukšu virkni.  Piemēram, lai no "
-"paroļu faila izdzēstu lietotāja kontu C<apache>, varat izpildīt:"
+"paroļu datnes izdzēstu lietotāja kontu C<apache>, varat izpildīt:"
 
 #. type: verbatim
 #: edit/virt-edit.pod:266
@@ -12488,8 +12486,8 @@ msgid ""
 "want to do this."
 msgstr ""
 "Lai ievietotu rindu, pievienojiet to C<$_> sākumā vai beigās.  Tomēr rindu "
-"pievienošana faila beigās šādā veidā ir diezgan sarežģīta, jo nav jēdziena "
-"„faila pēdējā rinda” — jūsu izteiksme vienkārši vairs netiek izsaukta.  Ja "
+"pievienošana datnes beigās šādā veidā ir diezgan sarežģīta, jo nav jēdziena „"
+"datnes pēdējā rinda” — jūsu izteiksme vienkārši vairs netiek izsaukta.  Ja "
 "vēlaties to darīt, varat izmantot pirmo metodi (C<$EDITOR> iestatīšanu)."
 
 #. type: textblock
@@ -12498,7 +12496,7 @@ msgid ""
 "The variable C<$lineno> contains the current line number.  As is "
 "traditional, the first line in the file is number C<1>."
 msgstr ""
-"Mainīgais C<$lineno> satur pašreizējās rindas numuru.  Kā ierasts, faila "
+"Mainīgais C<$lineno> satur pašreizējās rindas numuru.  Kā ierasts, datnes "
 "pirmās rindas numurs ir C<1>."
 
 #. type: textblock
@@ -12508,8 +12506,8 @@ msgid ""
 "C<die> in order to abort the whole program, leaving the original file "
 "untouched."
 msgstr ""
-"Izteiksmes atgrieztā vērtība tiek ignorēta, taču izteiksme var izsaukt "
-"C<die>, lai pārtrauktu visu programmu, atstājot oriģinālo failu neskartu."
+"Izteiksmes atgrieztā vērtība tiek ignorēta, taču izteiksme var izsaukt C<die>"
+", lai pārtrauktu visu programmu, atstājot oriģinālo datni neskartu."
 
 #. type: textblock
 #: edit/virt-edit.pod:281
@@ -12520,7 +12518,7 @@ msgid ""
 "end of a line, use this regular expression:"
 msgstr ""
 "Atrodot rindas beigas, atcerieties, ka C<$_> var saturēt beigu C<\\n> vai "
-"(DOS failiem) C<\\r\\n>, vai, ja fails nebeidzas ar jaunu rindu, nevienu no "
+"(DOS datnēm) C<\\r\\n>, vai, ja datne nebeidzas ar jaunu rindu, nevienu no "
 "tiem.  Tāpēc, lai atrastu vai aizstātu tekstu rindas beigās, izmantojiet šo "
 "regulāro izteiksmi:"
 
@@ -12541,7 +12539,7 @@ msgid ""
 "C<$_> itself (since that would remove all newlines from the file):"
 msgstr ""
 "Vai arī izmantojiet perl funkciju C<chomp>, uzmanoties neizpildīt chomp "
-"pašam C<$_> (jo tas noņemtu visas jaunās rindas no faila):"
+"pašam C<$_> (jo tas noņemtu visas jaunās rindas no datnes):"
 
 #. type: verbatim
 #: edit/virt-edit.pod:292
@@ -12567,7 +12565,7 @@ msgstr ""
 msgid ""
 "The path is resolved case insensitively to locate the file that should be "
 "edited."
-msgstr "Ceļš tiek atrisināts reģistrnejutīgi, lai atrastu rediģējamo failu."
+msgstr "Ceļš tiek atrisināts reģistrnejutīgi, lai atrastu rediģējamo datni."
 
 #. type: textblock
 #: edit/virt-edit.pod:336
@@ -12599,7 +12597,7 @@ msgid ""
 "where C<domname> is the name of the libvirt guest, and F</file> is the full "
 "path to the file."
 msgstr ""
-"kur C<domname> ir libvirt viesa nosaukums un F</file> ir pilns ceļš uz failu."
+"kur C<domname> ir libvirt viesa nosaukums un F</file> ir pilns ceļš uz datni."
 
 #. type: textblock
 #: edit/virt-edit.pod:346
@@ -12611,7 +12609,7 @@ msgid ""
 msgstr ""
 "Iepriekšējā komanda izmanto libguestfs viesu inspicēšanas līdzekli, tāpēc tā "
 "nedarbojas ar viesiem, kurus libguestfs nevar inspicēt, vai ar patvaļīgiem "
-"diska attēliem, kuros nav viesu.  Lai rediģētu failu tieši diska attēlā, "
+"diska attēliem, kuros nav viesu.  Lai rediģētu datni tieši diska attēlā, "
 "izmantojiet:"
 
 #. type: verbatim
@@ -12630,8 +12628,8 @@ msgid ""
 "where F<disk.img> is the disk image, F</dev/sda1> is the filesystem within "
 "the disk image to edit, and F</file> is the full path to the file."
 msgstr ""
-"kur F<disk.img> ir diska attēls, F</dev/sda1> ir rediģējamā failu sistēma "
-"diska attēlā un F</file> ir pilns ceļš uz failu."
+"kur F<disk.img> ir diska attēls, F</dev/sda1> ir rediģējamā datņu sistēma "
+"diska attēlā un F</file> ir pilns ceļš uz datni."
 
 #. type: textblock
 #: edit/virt-edit.pod:357
@@ -12639,7 +12637,7 @@ msgid ""
 "C<virt-edit> cannot create new files.  Use the guestfish commands C<touch>, "
 "C<write> or C<upload> instead:"
 msgstr ""
-"C<virt-edit> nevar izveidot jaunus failus.  Tā vietā izmantojiet guestfish "
+"C<virt-edit> nevar izveidot jaunas datnes.  Tā vietā izmantojiet guestfish "
 "komandas C<touch>, C<write> vai C<upload>:"
 
 #. type: verbatim
@@ -12706,7 +12704,7 @@ msgid ""
 "virt-filesystems - List filesystems, partitions, block devices, LVM in a "
 "virtual machine or disk image"
 msgstr ""
-"virt-filesystems - uzskaitīt failu sistēmas, nodalījumus, bloku ierīces, LVM "
+"virt-filesystems - uzskaitīt datņu sistēmas, nodalījumus, bloku ierīces, LVM "
 "virtuālajā mašīnā vai diska attēlā"
 
 #. type: verbatim
@@ -12736,7 +12734,7 @@ msgid ""
 "and their sizes in a disk image or virtual machine.  It is a replacement for "
 "L<virt-list-filesystems(1)> and L<virt-list-partitions(1)>."
 msgstr ""
-"Šis rīks ļauj atklāt failu sistēmas, nodalījumus, loģiskos sējumus un to "
+"Šis rīks ļauj atklāt datņu sistēmas, nodalījumus, loģiskos sējumus un to "
 "izmērus diska attēlā vai virtuālajā mašīnā.  Tas aizstāj L<virt-list-"
 "filesystems(1)> un L<virt-list-partitions(1)>."
 
@@ -12747,7 +12745,7 @@ msgid ""
 "from a disk image:"
 msgstr ""
 "Viens šī rīka lietojums ir čaulas skriptos, lai izietu cauri visām diska "
-"attēla failu sistēmām:"
+"attēla datņu sistēmām:"
 
 #. type: verbatim
 #: filesystems/virt-filesystems.pod:21
@@ -12784,7 +12782,7 @@ msgid ""
 msgstr ""
 "Dažādas komandrindas opcijas nosaka, ko šī programma parāda.  Jānorāda vai "
 "nu opcija I<-a>, vai I<-d>, lai attiecīgi norādītu diska attēlu vai libvirt "
-"viesi.  Ja norādāt tikai to, programma parāda atrastās failu sistēmas, pa "
+"viesi.  Ja norādāt tikai to, programma parāda atrastās datņu sistēmas, pa "
 "vienai rindā, šādi:"
 
 #. type: verbatim
@@ -12830,7 +12828,7 @@ msgid ""
 "shown as well:"
 msgstr ""
 "Ja pievienojat I<--extra>, tiek parādītas arī nemontējamas (swap, nezināmas) "
-"failu sistēmas:"
+"datņu sistēmas:"
 
 #. type: verbatim
 #: filesystems/virt-filesystems.pod:50
@@ -12855,7 +12853,7 @@ msgstr ""
 msgid ""
 "If you add I<--partitions> then partitions are shown instead of filesystems:"
 msgstr ""
-"Ja pievienojat I<--partitions>, failu sistēmu vietā tiek parādīti nodalījumi:"
+"Ja pievienojat I<--partitions>, datņu sistēmu vietā tiek parādīti nodalījumi:"
 
 #. type: verbatim
 #: filesystems/virt-filesystems.pod:58
@@ -12890,10 +12888,10 @@ msgid ""
 "a list which includes absolutely everything that virt-filesystems knows "
 "about, use the I<--all> option."
 msgstr ""
-"Šīs opcijas var izmantot arī kombinācijā (ja vēlaties kombināciju ar failu "
+"Šīs opcijas var izmantot arī kombinācijā (ja vēlaties kombināciju ar datņu "
 "sistēmām, jāpievieno I<--filesystems>).  Ievērojiet, ka daži vienumi "
 "ietilpst vairākās kategorijās (piem., F</dev/sda1> var būt gan nodalījums, "
-"gan failu sistēma).  Šādi vienumi tiek uzskaitīti vairākkārt.  Lai iegūtu "
+"gan datņu sistēma).  Šādi vienumi tiek uzskaitīti vairākkārt.  Lai iegūtu "
 "sarakstu, kas ietver pilnīgi visu, ko virt-filesystems zina, izmantojiet "
 "opciju I<--all>."
 
@@ -12904,7 +12902,7 @@ msgid ""
 "uuid> option to display device and filesystem UUIDs in the long output."
 msgstr ""
 "UUID (tā kā tie ir diezgan gari) pēc noklusējuma netiek rādīti.  "
-"Pievienojiet opciju I<--uuid>, lai garajā izvadē parādītu ierīču un failu "
+"Pievienojiet opciju I<--uuid>, lai garajā izvadē parādītu ierīču un datņu "
 "sistēmu UUID."
 
 #. type: textblock
@@ -13004,8 +13002,8 @@ msgid ""
 "displayed.  This category includes swapspace, and filesystems that are empty "
 "or contain unknown data."
 msgstr ""
-"Liek parādīt failu sistēmas, kas nav parastas, montējamas failu sistēmas.  "
-"Šajā kategorijā ietilpst maiņatmiņa un failu sistēmas, kas ir tukšas vai "
+"Liek parādīt datņu sistēmas, kas nav parastas, montējamas datņu sistēmas.  "
+"Šajā kategorijā ietilpst maiņatmiņa un datņu sistēmas, kas ir tukšas vai "
 "satur nezināmus datus."
 
 #. type: textblock
@@ -13024,13 +13022,13 @@ msgid ""
 "Display mountable filesystems.  If no display option was selected then this "
 "option is implied."
 msgstr ""
-"Parādīt montējamās failu sistēmas.  Ja nav izvēlēta neviena attēlošanas "
+"Parādīt montējamās datņu sistēmas.  Ja nav izvēlēta neviena attēlošanas "
 "opcija, šī opcija tiek pieņemta."
 
 #. type: textblock
 #: filesystems/virt-filesystems.pod:174
 msgid "With I<--extra>, non-mountable filesystems are shown too."
-msgstr "Ar I<--extra> tiek parādītas arī nemontējamās failu sistēmas."
+msgstr "Ar I<--extra> tiek parādītas arī nemontējamās datņu sistēmas."
 
 #. type: verbatim
 #: filesystems/virt-filesystems.pod:187
@@ -13069,7 +13067,7 @@ msgid ""
 "any effect for XFS, displaying either C<4> (for XFS v4) or C<5> (for XFS "
 "v5).  XFS v4 support will be removed from Linux in 2030."
 msgstr ""
-"Režīmā I<--long> parādīt failu sistēmas versiju.  Pašlaik tas ietekmē tikai "
+"Režīmā I<--long> parādīt datņu sistēmas versiju.  Pašlaik tas ietekmē tikai "
 "XFS, parādot C<4> (XFS v4) vai C<5> (XFS v5).  XFS v4 atbalsts no Linux tiks "
 "noņemts 2030. gadā."
 
@@ -13123,7 +13121,7 @@ msgstr ""
 #. type: textblock
 #: filesystems/virt-filesystems.pod:232
 msgid "Use I<--fs-version> to display filesystem versions."
-msgstr "Izmantojiet I<--fs-version>, lai parādītu failu sistēmu versijas."
+msgstr "Izmantojiet I<--fs-version>, lai parādītu datņu sistēmu versijas."
 
 #. type: textblock
 #: filesystems/virt-filesystems.pod:234
@@ -13152,7 +13150,7 @@ msgid ""
 "of whether the LVs contain filesystems."
 msgstr ""
 "Parādīt LVM loģiskos sējumus.  Šajā režīmā tie tiek parādīti neatkarīgi no "
-"tā, vai LV satur failu sistēmas."
+"tā, vai LV satur datņu sistēmas."
 
 #. type: =item
 #: filesystems/virt-filesystems.pod:245
@@ -13192,7 +13190,7 @@ msgid ""
 "whether the partitions contain filesystems."
 msgstr ""
 "Parādīt nodalījumus.  Šajā režīmā tie tiek parādīti neatkarīgi no tā, vai "
-"nodalījumi satur failu sistēmas."
+"nodalījumi satur datņu sistēmas."
 
 #. type: =item
 #: filesystems/virt-filesystems.pod:260
@@ -13266,7 +13264,7 @@ msgstr "B<Name>"
 #. type: textblock
 #: filesystems/virt-filesystems.pod:309
 msgid "The filesystem, partition, block device or LVM name."
-msgstr "Failu sistēmas, nodalījuma, bloku ierīces vai LVM nosaukums."
+msgstr "Datņu sistēmas, nodalījuma, bloku ierīces vai LVM nosaukums."
 
 #. type: textblock
 #: filesystems/virt-filesystems.pod:311
@@ -13308,7 +13306,7 @@ msgid ""
 "If there is a filesystem, then this column displays the filesystem type if "
 "one could be detected, eg. C<ext4>."
 msgstr ""
-"Ja ir failu sistēma, šajā kolonnā tiek parādīts failu sistēmas tips, ja to "
+"Ja ir datņu sistēma, šajā kolonnā tiek parādīts datņu sistēmas tips, ja to "
 "izdevās noteikt, piem., C<ext4>."
 
 #. type: =item
@@ -13322,7 +13320,7 @@ msgid ""
 "If the object has a label (used for identifying and mounting filesystems) "
 "then this column contains the label."
 msgstr ""
-"Ja objektam ir etiķete (ko izmanto failu sistēmu identificēšanai un "
+"Ja objektam ir etiķete (ko izmanto datņu sistēmu identificēšanai un "
 "montēšanai), šajā kolonnā ir etiķete."
 
 #. type: =item
@@ -13401,7 +13399,7 @@ msgid ""
 "If the object has a UUID (used for identifying and mounting filesystems and "
 "block devices) then this column contains the UUID as a string."
 msgstr ""
-"Ja objektam ir UUID (ko izmanto failu sistēmu un bloku ierīču "
+"Ja objektam ir UUID (ko izmanto datņu sistēmu un bloku ierīču "
 "identificēšanai un montēšanai), šajā kolonnā ir UUID kā virkne."
 
 #. type: textblock
@@ -13443,9 +13441,9 @@ msgid ""
 "optionally create partition tables, empty filesystems, logical volumes and "
 "more."
 msgstr ""
-"Virt-format ņem esošu diska failu (vai tas var būt resursdatora nodalījums, "
+"Virt-format ņem esošu diska datni (vai tā var būt resursdatora nodalījums, "
 "LV u. c.), B<izdzēš visus tajā esošos datus> un formatē to kā tukšu disku.  "
-"Pēc izvēles tas var izveidot nodalījumu tabulas, tukšas failu sistēmas, "
+"Pēc izvēles tas var izveidot nodalījumu tabulas, tukšas datņu sistēmas, "
 "loģiskos sējumus u. c."
 
 #. type: textblock
@@ -13498,7 +13496,7 @@ msgid ""
 msgstr ""
 "F<disk.qcow> vai F</dev/VG/LV> jau jāeksistē.  B<Šīs komandas izdzēsīs visus "
 "datus šajos diskos>.  Šīs komandas izveidos vienu tukšu nodalījumu visa "
-"diska apjomā, bez failu sistēmas tajā."
+"diska apjomā, bez datņu sistēmas tajā."
 
 #. type: textblock
 #: format/virt-format.pod:33
@@ -13506,7 +13504,7 @@ msgid ""
 "Additional parameters can be used to control the creation of partitions, "
 "filesystems, etc.  The most commonly used options are:"
 msgstr ""
-"Nodalījumu, failu sistēmu u. c. izveides vadībai var izmantot papildu "
+"Nodalījumu, datņu sistēmu u. c. izveides vadībai var izmantot papildu "
 "parametrus.  Visbiežāk izmantotās opcijas ir:"
 
 #. type: =item
@@ -13517,7 +13515,7 @@ msgstr "B<--filesystem=[ext3|ntfs|vfat|...]>"
 #. type: textblock
 #: format/virt-format.pod:40
 msgid "Create an empty filesystem (C<ext3>, C<ntfs> etc) inside the partition."
-msgstr "Izveidot tukšu failu sistēmu (C<ext3>, C<ntfs> u. c.) nodalījumā."
+msgstr "Izveidot tukšu datņu sistēmu (C<ext3>, C<ntfs> u. c.) nodalījumā."
 
 #. type: =item
 #: format/virt-format.pod:42
@@ -13530,7 +13528,7 @@ msgid ""
 "Create a Linux LVM2 logical volume on the disk.  When used with I<--"
 "filesystem>, the filesystem is created inside the LV."
 msgstr ""
-"Izveidot diskā Linux LVM2 loģisko sējumu.  Kopā ar I<--filesystem> failu "
+"Izveidot diskā Linux LVM2 loģisko sējumu.  Kopā ar I<--filesystem> datņu "
 "sistēma tiek izveidota LV iekšpusē."
 
 #. type: textblock
@@ -13576,8 +13574,8 @@ msgid ""
 "Create an empty filesystem of the specified type.  Many filesystem types are "
 "supported by libguestfs."
 msgstr ""
-"Izveidot norādītā tipa tukšu failu sistēmu.  Libguestfs atbalsta daudzus "
-"failu sistēmu tipus."
+"Izveidot norādītā tipa tukšu datņu sistēmu.  Libguestfs atbalsta daudzus "
+"datņu sistēmu tipus."
 
 #. type: =item
 #: format/virt-format.pod:89
@@ -13587,7 +13585,7 @@ msgstr "B<--filesystem=none>"
 #. type: textblock
 #: format/virt-format.pod:91
 msgid "Create no filesystem.  This is the default."
-msgstr "Neveidot failu sistēmu.  Tas ir noklusējums."
+msgstr "Neveidot datņu sistēmu.  Tas ir noklusējums."
 
 #. type: verbatim
 #: format/virt-format.pod:104
@@ -13617,7 +13615,7 @@ msgstr "B<--label=>LABEL"
 #. type: textblock
 #: format/virt-format.pod:119 make-fs/virt-make-fs.pod:193
 msgid "Set the filesystem label."
-msgstr "Iestatīt failu sistēmas etiķeti."
+msgstr "Iestatīt datņu sistēmas etiķeti."
 
 #. type: =item
 #: format/virt-format.pod:121
@@ -13786,9 +13784,8 @@ msgid ""
 "of a guest, see L<virt-copy-out(1)>."
 msgstr ""
 "Ja viesī ir vairāki kodoli, tiek izvēlēts tas, kuram ir lielākais versijas "
-"numurs.  Patvaļīgu kodolu izvilkšanai no diska attēla skatiet "
-"L<guestfish(1)>.  Visas viesa direktorijas C</boot> izvilkšanai skatiet "
-"L<virt-copy-out(1)>."
+"numurs.  Patvaļīgu kodolu izvilkšanai no diska attēla skatiet L<guestfish(1)>"
+".  Visas viesa mapes C</boot> izvilkšanai skatiet L<virt-copy-out(1)>."
 
 #. type: =item
 #: get-kernel/virt-get-kernel.pod:112
@@ -13806,13 +13803,13 @@ msgid ""
 "This option specifies the output directory where kernel and initramfs from "
 "the guest are written."
 msgstr ""
-"Šī opcija norāda izvades direktoriju, kurā tiek ierakstīts viesa kodols un "
+"Šī opcija norāda izvades mapi, kurā tiek ierakstīts viesa kodols un "
 "initramfs."
 
 #. type: textblock
 #: get-kernel/virt-get-kernel.pod:119
 msgid "If not specified, the default output is the current directory."
-msgstr "Ja nav norādīta, noklusējuma izvade ir pašreizējā direktorija."
+msgstr "Ja nav norādīta, noklusējuma izvade ir pašreizējā mape."
 
 #. type: =item
 #: get-kernel/virt-get-kernel.pod:121
@@ -13822,7 +13819,7 @@ msgstr "B<--prefix> prefix"
 #. type: textblock
 #: get-kernel/virt-get-kernel.pod:123
 msgid "This option specifies a prefix for the extracted files."
-msgstr "Šī opcija norāda izvilkto failu priedēkli."
+msgstr "Šī opcija norāda izvilkto datņu priedēkli."
 
 #. type: textblock
 #: get-kernel/virt-get-kernel.pod:125
@@ -13832,7 +13829,7 @@ msgid ""
 "like C<vmlinuz-3.19.0-20-generic> is saved as C<mydistro-vmlinuz-3.19.0-20-"
 "generic> when the prefix is C<mydistro>."
 msgstr ""
-"Ja norādīts priedēklis, pēc priedēkļa un pirms pārējā faila nosaukuma būs "
+"Ja norādīts priedēklis, pēc priedēkļa un pirms pārējās datnes nosaukuma būs "
 "defise (C<->); piemēram, viesa kodols C<vmlinuz-3.19.0-20-generic> tiek "
 "saglabāts kā C<mydistro-vmlinuz-3.19.0-20-generic>, ja priedēklis ir "
 "C<mydistro>."
@@ -13850,7 +13847,7 @@ msgstr "B<--unversioned-names>"
 #. type: textblock
 #: get-kernel/virt-get-kernel.pod:140
 msgid "This option affects the destination file name of extracted files."
-msgstr "Šī opcija ietekmē izvilkto failu mērķa faila nosaukumu."
+msgstr "Šī opcija ietekmē izvilkto datņu mērķa datnes nosaukumu."
 
 #. type: textblock
 #: get-kernel/virt-get-kernel.pod:142
@@ -13860,7 +13857,7 @@ msgid ""
 "and C<initrd.img-3.19.0-20-generic> are saved respectively as C<vmlinuz> and "
 "C<initrd.img>."
 msgstr ""
-"Ja iespējota, faili tiks saglabāti lokāli tikai ar bāzes nosaukumu; "
+"Ja iespējota, datnes tiks saglabātas lokāli tikai ar bāzes nosaukumu; "
 "piemēram, viesa kodols un ramdisk C<vmlinuz-3.19.0-20-generic> un "
 "C<initrd.img-3.19.0-20-generic> tiek saglabāti attiecīgi kā C<vmlinuz> un "
 "C<initrd.img>."
@@ -13887,8 +13884,8 @@ msgid ""
 "Use the option on its own to query the capabilities of the virt-get-kernel "
 "binary.  Typical output looks like this:"
 msgstr ""
-"Izmantojiet opciju vienu pašu, lai noskaidrotu virt-get-kernel binārā faila "
-"spējas.  Tipiska izvade izskatās šādi:"
+"Izmantojiet opciju vienu pašu, lai noskaidrotu virt-get-kernel binārās "
+"datnes spējas.  Tipiska izvade izskatās šādi:"
 
 #. type: verbatim
 #: get-kernel/virt-get-kernel.pod:182
@@ -14182,7 +14179,7 @@ msgid ""
 "F<virt-inspector.rng> which is supplied with libguestfs.  This section is "
 "just an overview."
 msgstr ""
-"Virt-inspector XML ir precīzi aprakstīts RELAX NG shēmas failā F<virt-"
+"Virt-inspector XML ir precīzi aprakstīts RELAX NG shēmas datnē F<virt-"
 "inspector.rng>, kas tiek piegādāts kopā ar libguestfs.  Šī sadaļa ir tikai "
 "pārskats."
 
@@ -14269,7 +14266,7 @@ msgid ""
 "of view of libguestfs (block devices may have completely different names "
 "inside the VM itself)."
 msgstr ""
-"Elements E<lt>rootE<gt> ir saknes failu sistēmas ierīce, taču no libguestfs "
+"Elements E<lt>rootE<gt> ir saknes datņu sistēmas ierīce, taču no libguestfs "
 "skatpunkta (pašā VM bloku ierīcēm var būt pavisam citi nosaukumi)."
 
 #. type: =head2
@@ -14284,9 +14281,9 @@ msgid ""
 "various mountpoints, and these are described in the E<lt>mountpointsE<gt> "
 "element which looks like this:"
 msgstr ""
-"Un*x līdzīgiem viesiem parasti ir vairākas failu sistēmas, kas montētas "
-"dažādos montēšanas punktos, un tās aprakstītas elementā "
-"E<lt>mountpointsE<gt>, kas izskatās šādi:"
+"Un*x līdzīgiem viesiem parasti ir vairākas datņu sistēmas, kas montētas "
+"dažādos montēšanas punktos, un tās aprakstītas elementā E<lt>mountpointsE<gt>"
+", kas izskatās šādi:"
 
 #. type: verbatim
 #: inspector/virt-inspector.pod:228
@@ -14319,7 +14316,7 @@ msgid ""
 msgstr ""
 "Tāpat kā ar E<lt>rootE<gt>, ierīces ir no libguestfs skatpunkta, un viesī "
 "tām var būt pavisam citi nosaukumi.  Šajā sarakstā parādās tikai montējamas "
-"failu sistēmas, nevis, piemēram, maiņatmiņas ierīces."
+"datņu sistēmas, nevis, piemēram, maiņatmiņas ierīces."
 
 #. type: =head2
 #: inspector/virt-inspector.pod:241
@@ -14335,9 +14332,9 @@ msgid ""
 "this OS or shared with this OS and other OSes)."
 msgstr ""
 "E<lt>filesystemsE<gt> ir līdzīgs E<lt>mountpointsE<gt>, taču aptver I<visas> "
-"viesim piederošās failu sistēmas, ieskaitot maiņatmiņu un tukšus "
+"viesim piederošās datņu sistēmas, ieskaitot maiņatmiņu un tukšus "
 "nodalījumus.  (Retajā vairāku OS sāknēšanas viesa gadījumā tas aptver šai OS "
-"piederošas vai ar šo un citām OS kopīgas failu sistēmas.)"
+"piederošas vai ar šo un citām OS kopīgas datņu sistēmas.)"
 
 #. type: textblock
 #: inspector/virt-inspector.pod:249
@@ -14376,7 +14373,7 @@ msgid ""
 "The optional elements within E<lt>filesystemE<gt> are the filesystem type, "
 "the label, and the UUID."
 msgstr ""
-"Neobligātie elementi E<lt>filesystemE<gt> iekšpusē ir failu sistēmas tips, "
+"Neobligātie elementi E<lt>filesystemE<gt> iekšpusē ir datņu sistēmas tips, "
 "etiķete un UUID."
 
 #. type: =head2
@@ -14465,7 +14462,7 @@ msgid ""
 "is able to find out how drive letters map to filesystems."
 msgstr ""
 "Operētājsistēmām, piemēram, Windows, kas izmanto disku burtus, virt-"
-"inspector spēj noskaidrot, kā disku burti atbilst failu sistēmām."
+"inspector spēj noskaidrot, kā disku burti atbilst datņu sistēmām."
 
 #. type: verbatim
 #: inspector/virt-inspector.pod:299
@@ -14496,8 +14493,8 @@ msgid ""
 "on the first disk, and drive E maps to the filesystem on the first partition "
 "on the second disk."
 msgstr ""
-"Iepriekšējā piemērā disks C atbilst failu sistēmai pirmā diska otrajā "
-"nodalījumā, bet disks E — failu sistēmai otrā diska pirmajā nodalījumā."
+"Iepriekšējā piemērā disks C atbilst datņu sistēmai pirmā diska otrajā "
+"nodalījumā, bet disks E — datņu sistēmai otrā diska pirmajā nodalījumā."
 
 #. type: textblock
 #: inspector/virt-inspector.pod:311
@@ -14506,7 +14503,7 @@ msgid ""
 "like network shares.  Furthermore NTFS volume mount points may not be listed "
 "here."
 msgstr ""
-"Ņemiet vērā, ka tas aptver tikai pastāvīgos lokālos failu sistēmu "
+"Ņemiet vērā, ka tas aptver tikai pastāvīgos lokālos datņu sistēmu "
 "kartējumus, nevis, piemēram, tīkla koplietojumus.  Turklāt NTFS sējumu "
 "montēšanas punkti šeit var nebūt uzskaitīti."
 
@@ -14557,9 +14554,9 @@ msgid ""
 "to a PNG file:"
 msgstr ""
 "Lai parādītu ikonu, tā jāizvelk un base64 dati jāpārveido atpakaļ binārā "
-"failā.  Datu izvilkšanai izmantojiet XPath vaicājumu vai vienkārši "
+"datnē.  Datu izvilkšanai izmantojiet XPath vaicājumu vai vienkārši "
 "redaktoru, pēc tam ar coreutils programmu L<base64(1)> pārveidojiet atpakaļ "
-"PNG failā:"
+"PNG datnē:"
 
 #. type: verbatim
 #: inspector/virt-inspector.pod:334
@@ -14695,7 +14692,7 @@ msgid ""
 "For example code using the C inspection API, look for F<inspect-vm.c> which "
 "ships with libguestfs."
 msgstr ""
-"Koda piemēru ar C inspicēšanas API meklējiet failā F<inspect-vm.c>, kas tiek "
+"Koda piemēru ar C inspicēšanas API meklējiet datnē F<inspect-vm.c>, kas tiek "
 "piegādāts ar libguestfs."
 
 #. type: textblock
@@ -14740,7 +14737,7 @@ msgid ""
 "attached to the guest."
 msgstr ""
 "C<inspect-os> veic pašreizējā diska attēla inspicēšanu, atgriežot atrasto "
-"operētājsistēmu sarakstu.  Katru OS attēlo tās saknes failu sistēmas "
+"operētājsistēmu sarakstu.  Katru OS attēlo tās saknes datņu sistēmas "
 "ierīce.  Vairumā gadījumu šī komanda neizdrukā neko (OS nav atrastas) vai "
 "vienu saknes ierīci, taču ņemiet vērā, ka tā var izdrukāt vairākas rindas, "
 "ja ir vairākas OS vai ja viesim ir pievienots instalēšanas CD."
@@ -14903,7 +14900,7 @@ msgid ""
 "To display an icon for the guest, note that filesystems must also be mounted "
 "as above.  You can then do:"
 msgstr ""
-"Lai parādītu viesa ikonu, ņemiet vērā, ka arī failu sistēmām jābūt montētām, "
+"Lai parādītu viesa ikonu, ņemiet vērā, ka arī datņu sistēmām jābūt montētām, "
 "kā iepriekš.  Tad varat izpildīt:"
 
 #. type: verbatim
@@ -14981,7 +14978,7 @@ msgstr "Matthew Booth L<mbooth@redhat.com>"
 #. type: textblock
 #: log/virt-log.pod:3
 msgid "virt-log - Display log files from a virtual machine"
-msgstr "virt-log - parādīt žurnālu failus no virtuālās mašīnas"
+msgstr "virt-log - parādīt žurnālu datnes no virtuālās mašīnas"
 
 #. type: verbatim
 #: log/virt-log.pod:7
@@ -15010,7 +15007,7 @@ msgid ""
 "virtual machine (or disk image)."
 msgstr ""
 "C<virt-log> ir komandrindas rīks, kas parāda nosauktās virtuālās mašīnas "
-"(vai diska attēla) žurnālu failus."
+"(vai diska attēla) žurnālu datnes."
 
 #. type: textblock
 #: log/virt-log.pod:16
@@ -15018,7 +15015,7 @@ msgid ""
 "This tool understands and displays both plain text log files (eg. F</var/log/"
 "messages>) and binary formats such as the systemd journal."
 msgstr ""
-"Šis rīks saprot un parāda gan vienkārša teksta žurnālu failus (piem., F</var/"
+"Šis rīks saprot un parāda gan vienkārša teksta žurnālu datnes (piem., F</var/"
 "log/messages>), gan bināros formātus, piemēram, systemd žurnālu."
 
 #. type: textblock
@@ -15029,8 +15026,8 @@ msgid ""
 "L<virt-copy-out(1)>.  To display the contents of the Windows Registry, use "
 "L<virt-win-reg(1)>."
 msgstr ""
-"Citu tipu failu parādīšanai izmantojiet L<virt-cat(1)>.  Teksta žurnālu "
-"failu sekošanai (tail) izmantojiet L<virt-tail(1)>.  Failu kopēšanai no "
+"Citu tipu datņu parādīšanai izmantojiet L<virt-cat(1)>.  Teksta žurnālu "
+"datņu sekošanai (tail) izmantojiet L<virt-tail(1)>.  Datņu kopēšanai no "
 "virtuālās mašīnas izmantojiet L<virt-copy-out(1)>.  Windows reģistra satura "
 "parādīšanai izmantojiet L<virt-win-reg(1)>."
 
@@ -15108,7 +15105,7 @@ msgstr ""
 #. type: textblock
 #: ls/virt-ls.pod:3
 msgid "virt-ls - List files in a virtual machine"
-msgstr "virt-ls - uzskaitīt failus virtuālajā mašīnā"
+msgstr "virt-ls - uzskaitīt datnes virtuālajā mašīnā"
 
 #. type: verbatim
 #: ls/virt-ls.pod:7
@@ -15156,7 +15153,7 @@ msgid ""
 "C<virt-ls> lists filenames, file sizes, checksums, extended attributes and "
 "more from a virtual machine or disk image."
 msgstr ""
-"C<virt-ls> uzskaita failu nosaukumus, izmērus, kontrolsummas, paplašinātos "
+"C<virt-ls> uzskaita datņu nosaukumus, izmērus, kontrolsummas, paplašinātos "
 "atribūtus u. c. no virtuālās mašīnas vai diska attēla."
 
 #. type: textblock
@@ -15165,8 +15162,8 @@ msgid ""
 "Multiple directory names can be given, in which case the output from each is "
 "concatenated."
 msgstr ""
-"Var norādīt vairākus direktoriju nosaukumus — tādā gadījumā katras izvade "
-"tiek savienota."
+"Var norādīt vairākus mapju nosaukumus — tādā gadījumā katras izvade tiek "
+"savienota."
 
 #. type: textblock
 #: ls/virt-ls.pod:25
@@ -15174,8 +15171,8 @@ msgid ""
 "To list directories from a libvirt guest use the I<-d> option to specify the "
 "name of the guest.  For a disk image, use the I<-a> option."
 msgstr ""
-"Lai uzskaitītu libvirt viesa direktorijas, izmantojiet opciju I<-d>, norādot "
-"viesa nosaukumu.  Diska attēlam izmantojiet opciju I<-a>."
+"Lai uzskaitītu libvirt viesa mapes, izmantojiet opciju I<-d>, norādot viesa "
+"nosaukumu.  Diska attēlam izmantojiet opciju I<-a>."
 
 #. type: textblock
 #: ls/virt-ls.pod:29
@@ -15184,14 +15181,14 @@ msgid ""
 "may need to use L<guestfish(1)>, or write a program directly to the "
 "L<guestfs(3)> API."
 msgstr ""
-"C<virt-ls> var veikt daudzas vienkāršas failu uzskaitīšanas.  Sarežģītākos "
+"C<virt-ls> var veikt daudzas vienkāršas datņu uzskaitīšanas.  Sarežģītākos "
 "gadījumos, iespējams, jāizmanto L<guestfish(1)> vai jāraksta programma tieši "
 "ar L<guestfs(3)> API."
 
 #. type: textblock
 #: ls/virt-ls.pod:35
 msgid "Get a list of all files and directories in a virtual machine:"
-msgstr "Iegūt visu failu un direktoriju sarakstu virtuālajā mašīnā:"
+msgstr "Iegūt visu datņu un mapju sarakstu virtuālajā mašīnā:"
 
 #. type: verbatim
 #: ls/virt-ls.pod:37
@@ -15221,8 +15218,7 @@ msgstr ""
 #. type: textblock
 #: ls/virt-ls.pod:43
 msgid "List all public-writable directories in a Linux virtual machine:"
-msgstr ""
-"Uzskaitīt visas publiski rakstāmās direktorijas Linux virtuālajā mašīnā:"
+msgstr "Uzskaitīt visas publiski rakstāmās mapes Linux virtuālajā mašīnā:"
 
 #. type: verbatim
 #: ls/virt-ls.pod:45
@@ -15252,7 +15248,7 @@ msgstr ""
 #. type: textblock
 #: ls/virt-ls.pod:51
 msgid "List all regular files with filenames ending in ‘.png’:"
-msgstr "Uzskaitīt visus parastos failus, kuru nosaukumi beidzas ar ‘.png’:"
+msgstr "Uzskaitīt visas parastās datnes, kuru nosaukumi beidzas ar ‘.png’:"
 
 #. type: verbatim
 #: ls/virt-ls.pod:53
@@ -15267,7 +15263,7 @@ msgstr ""
 #. type: textblock
 #: ls/virt-ls.pod:55
 msgid "To display files larger than 10MB in home directories:"
-msgstr "Lai parādītu par 10MB lielākus failus mājas direktorijās:"
+msgstr "Lai parādītu par 10MB lielākas datnes mājas mapēs:"
 
 #. type: verbatim
 #: ls/virt-ls.pod:57
@@ -15297,7 +15293,7 @@ msgstr ""
 #. type: textblock
 #: ls/virt-ls.pod:63
 msgid "Find regular files modified in the last 24 hours:"
-msgstr "Atrast parastos failus, kas mainīti pēdējo 24 stundu laikā:"
+msgstr "Atrast parastās datnes, kas mainītas pēdējo 24 stundu laikā:"
 
 #. type: verbatim
 #: ls/virt-ls.pod:65
@@ -15312,7 +15308,7 @@ msgstr ""
 #. type: =head2
 #: ls/virt-ls.pod:67
 msgid "DIFFERENCES IN SNAPSHOTS AND BACKING FILES"
-msgstr "ATŠĶIRĪBAS MOMENTUZŅĒMUMOS UN PAMATFAILOS"
+msgstr "ATŠĶIRĪBAS MOMENTUZŅĒMUMOS UN PAMATDATNĒS"
 
 #. type: textblock
 #: ls/virt-ls.pod:69
@@ -15402,9 +15398,8 @@ msgid ""
 "parsing this output in another program.  Use L</RECURSIVE LONG LISTING> "
 "instead."
 msgstr ""
-"Ņemiet vērā: lai gan tas noder direktorijas parādīšanai, nemēģiniet šo "
-"izvadi parsēt citā programmā.  Tā vietā izmantojiet L</REKURSĪVS GARAIS "
-"SARAKSTS>."
+"Ņemiet vērā: lai gan tas noder mapes parādīšanai, nemēģiniet šo izvadi "
+"parsēt citā programmā.  Tā vietā izmantojiet L</REKURSĪVS GARAIS SARAKSTS>."
 
 #. type: =head2
 #: ls/virt-ls.pod:101
@@ -15417,8 +15412,8 @@ msgid ""
 "With the I<-R> (I<--recursive>) option, C<virt-ls> lists the names of files "
 "and directories recursively:"
 msgstr ""
-"Ar opciju I<-R> (I<--recursive>) C<virt-ls> rekursīvi uzskaita failu un "
-"direktoriju nosaukumus:"
+"Ar opciju I<-R> (I<--recursive>) C<virt-ls> rekursīvi uzskaita datņu un "
+"mapju nosaukumus:"
 
 #. type: verbatim
 #: ls/virt-ls.pod:106
@@ -15457,9 +15452,9 @@ msgid ""
 "recursively, with file stats, and optionally other features such as "
 "checksums and extended attributes."
 msgstr ""
-"Opcijas I<-lR> kopā maina izvadi, lai parādītu direktorijas rekursīvi ar "
-"failu statistiku un pēc izvēles citiem līdzekļiem, piemēram, kontrolsummām "
-"un paplašinātajiem atribūtiem."
+"Opcijas I<-lR> kopā maina izvadi, lai parādītu mapes rekursīvi ar datņu "
+"statistiku un pēc izvēles citiem līdzekļiem, piemēram, kontrolsummām un "
+"paplašinātajiem atribūtiem."
 
 #. type: textblock
 #: ls/virt-ls.pod:120
@@ -15480,11 +15475,11 @@ msgid ""
 "parse the output in another program, use the I<--csv> (Comma-Separated "
 "Values) option."
 msgstr ""
-"Lauki parasti ir atdalīti ar atstarpēm.  Failu nosaukumi B<netiek> citēti, "
-"tāpēc izvadi nevar izmantot citā programmā (jo failu nosaukumi var saturēt "
+"Lauki parasti ir atdalīti ar atstarpēm.  Datņu nosaukumi B<netiek> citēti, "
+"tāpēc izvadi nevar izmantot citā programmā (jo datņu nosaukumi var saturēt "
 "atstarpes un citas nedrošas rakstzīmes).  Ja viesis bija neuzticams un kāds "
 "zināja, ka viesa analīzei izmantojat C<virt-ls>, viņi varētu jūs piemānīt, "
-"veidojot failu nosaukumus ar iegultām jaunas rindas rakstzīmēm.  Lai "
+"veidojot datņu nosaukumus ar iegultām jaunas rindas rakstzīmēm.  Lai "
 "B<droši> parsētu izvadi citā programmā, izmantojiet opciju I<--csv> (ar "
 "komatiem atdalītas vērtības)."
 
@@ -15538,9 +15533,9 @@ msgid ""
 "(character device), C<b> (block device), C<p> (named pipe), C<l> (symbolic "
 "link), C<s> (socket) or C<u> (unknown)."
 msgstr ""
-"Faila tips, viens no: C<-> (parasts fails), C<d> (direktorija), C<c> "
-"(rakstzīmju ierīce), C<b> (bloku ierīce), C<p> (nosaukts kanāls), C<l> "
-"(simboliskā saite), C<s> (ligzda) vai C<u> (nezināms)."
+"Datnes tips, viens no: C<-> (parasta datne), C<d> (mape), C<c> (rakstzīmju "
+"ierīce), C<b> (bloku ierīce), C<p> (nosaukts kanāls), C<l> (simboliskā saite)"
+", C<s> (ligzda) vai C<u> (nezināms)."
 
 #. type: =item
 #: ls/virt-ls.pod:159
@@ -15564,8 +15559,8 @@ msgid ""
 "readable> option is given, in which case this is shown as a human-readable "
 "number."
 msgstr ""
-"Faila izmērs.  Tas tiek rādīts baitos, ja vien nav norādīta opcija I<-h> vai "
-"I<--human-readable> — tad tas tiek rādīts kā cilvēkam lasāms skaitlis."
+"Datnes izmērs.  Tas tiek rādīts baitos, ja vien nav norādīta opcija I<-h> "
+"vai I<--human-readable> — tad tas tiek rādīts kā cilvēkam lasāms skaitlis."
 
 #. type: =item
 #: ls/virt-ls.pod:169
@@ -15575,7 +15570,7 @@ msgstr "path"
 #. type: textblock
 #: ls/virt-ls.pod:171
 msgid "The full path of the file or directory."
-msgstr "Pilns faila vai direktorijas ceļš."
+msgstr "Pilns datnes vai mapes ceļš."
 
 #. type: =item
 #: ls/virt-ls.pod:173
@@ -15618,7 +15613,7 @@ msgid ""
 "The UID and GID of the owner of the file (displayed numerically).  Note "
 "these only make sense in the context of a Unix-like guest."
 msgstr ""
-"Faila īpašnieka UID un GID (parādīti skaitliski).  Ņemiet vērā, ka tiem ir "
+"Datnes īpašnieka UID un GID (parādīti skaitliski).  Ņemiet vērā, ka tiem ir "
 "jēga tikai Unix līdzīga viesa kontekstā."
 
 #. type: textblock
@@ -15681,7 +15676,7 @@ msgid ""
 "The device containing the file (displayed as major:minor).  This may not "
 "match devices as known to the guest."
 msgstr ""
-"Ierīce, kurā atrodas fails (parādīta kā major:minor).  Tā var neatbilst "
+"Ierīce, kurā atrodas datne (parādīta kā major:minor).  Tā var neatbilst "
 "viesim zināmajām ierīcēm."
 
 #. type: =item
@@ -15714,7 +15709,7 @@ msgstr "rdev"
 msgid ""
 "For block and char special files, the device (displayed as major:minor)."
 msgstr ""
-"Bloku un rakstzīmju speciālajiem failiem — ierīce (parādīta kā major:minor)."
+"Bloku un rakstzīmju speciālajām datnēm — ierīce (parādīta kā major:minor)."
 
 #. type: =item
 #: ls/virt-ls.pod:239
@@ -15724,7 +15719,7 @@ msgstr "blocks"
 #. type: textblock
 #: ls/virt-ls.pod:241
 msgid "The number of 512 byte blocks allocated to the file."
-msgstr "Failam piešķirto 512 baitu bloku skaits."
+msgstr "Datnei piešķirto 512 baitu bloku skaits."
 
 #. type: textblock
 #: ls/virt-ls.pod:245
@@ -15733,9 +15728,8 @@ msgid ""
 "(only for regular files).  Computing file checksums can take a considerable "
 "amount of time."
 msgstr ""
-"Ar karogu I<--checksum> tiek parādīta faila satura kontrolsumma (tikai "
-"parastiem failiem).  Failu kontrolsummu aprēķins var aizņemt ievērojamu "
-"laiku."
+"Ar karogu I<--checksum> tiek parādītas datnes satura kontrolsumma (tikai "
+"parastām datnēm).  Datņu kontrolsummu aprēķins var aizņemt ievērojamu laiku."
 
 #. type: textblock
 #: ls/virt-ls.pod:280
@@ -15744,7 +15738,7 @@ msgid ""
 "this defaults to using I<md5>.  Using an argument, you can select the "
 "checksum type to use."
 msgstr ""
-"Parādīt parastu failu satura kontrolsummu.  Bez argumenta pēc noklusējuma "
+"Parādīt parastu datņu satura kontrolsummu.  Bez argumenta pēc noklusējuma "
 "tiek izmantots I<md5>.  Ar argumentu var izvēlēties izmantojamo "
 "kontrolsummas tipu."
 
@@ -15808,7 +15802,7 @@ msgid ""
 "LISTING>."
 msgstr ""
 "Izvēlēties režīmu.  Bez abām šīm opcijām C<virt-ls> rada vienkāršu, plakanu "
-"nosauktās direktorijas failu sarakstu.  Skatiet L</VIENKĀRŠS SARAKSTS>."
+"nosauktās mapes datņu sarakstu.  Skatiet L</VIENKĀRŠS SARAKSTS>."
 
 #. type: textblock
 #: ls/virt-ls.pod:409
@@ -15825,7 +15819,7 @@ msgid ""
 "C<virt-ls -R> produces a recursive list of files starting at the named "
 "directory.  See L</RECURSIVE LISTING>."
 msgstr ""
-"C<virt-ls -R> rada rekursīvu failu sarakstu, sākot ar nosaukto direktoriju.  "
+"C<virt-ls -R> rada rekursīvu datņu sarakstu, sākot ar nosaukto mapi.  "
 "Skatiet L</REKURSĪVS SARAKSTS>."
 
 #. type: textblock
@@ -15874,7 +15868,7 @@ msgstr ""
 #. type: textblock
 #: make-fs/virt-make-fs.pod:3
 msgid "virt-make-fs - Make a filesystem from a tar archive or files"
-msgstr "virt-make-fs - izveidot failu sistēmu no tar arhīva vai failiem"
+msgstr "virt-make-fs - izveidot datņu sistēmu no tar arhīva vai datnēm"
 
 #. type: verbatim
 #: make-fs/virt-make-fs.pod:7
@@ -15916,12 +15910,12 @@ msgid ""
 "useful if you want to attach these filesystems to existing virtual machines "
 "(eg. to import large amounts of read-only data to a VM)."
 msgstr ""
-"Virt-make-fs ir komandrindas rīks failu sistēmas izveidei no tar arhīva vai "
-"failiem direktorijā.  Tas ir līdzīgs tādiem rīkiem kā L<mkisofs(1)>, "
-"L<genisoimage(1)> un L<mksquashfs(1)>.  Atšķirībā no tiem tas var izveidot "
-"izplatītus failu sistēmu tipus, piemēram, ext2/3 vai NTFS, kas var noderēt, "
-"ja vēlaties šīs failu sistēmas pievienot esošām virtuālajām mašīnām (piem., "
-"lai importētu VM lielu daudzumu tikai lasāmu datu)."
+"Virt-make-fs ir komandrindas rīks datņu sistēmas izveidei no tar arhīva vai "
+"datnēm mapē.  Tas ir līdzīgs tādiem rīkiem kā L<mkisofs(1)>, L<genisoimage"
+"(1)> un L<mksquashfs(1)>.  Atšķirībā no tiem tas var izveidot izplatītus "
+"datņu sistēmu tipus, piemēram, ext2/3 vai NTFS, kas var noderēt, ja vēlaties "
+"šīs datņu sistēmas pievienot esošām virtuālajām mašīnām (piem., lai "
+"importētu VM lielu daudzumu tikai lasāmu datu)."
 
 #. type: textblock
 #: make-fs/virt-make-fs.pod:23
@@ -15956,7 +15950,7 @@ msgid ""
 "The output disk image defaults to a raw ext2 sparse image unless you specify "
 "extra flags (see L</OPTIONS> below)."
 msgstr ""
-"kur C<input> ir vai nu direktorija ar pievienojamiem failiem, vai tar arhīvs "
+"kur C<input> ir vai nu mape ar pievienojamām datnēm, vai tar arhīvs "
 "(nesaspiests vai ar gzip saspiests tar), un F<output.img> ir diska attēls.  "
 "Ievades tips tiek noteikts automātiski.  Izvades diska attēls pēc "
 "noklusējuma ir raw ext2 retināts attēls, ja vien nenorādāt papildu karogus "
@@ -15965,7 +15959,7 @@ msgstr ""
 #. type: =head2
 #: make-fs/virt-make-fs.pod:36
 msgid "FILESYSTEM TYPE"
-msgstr "FAILU SISTĒMAS TIPS"
+msgstr "DATŅU SISTĒMAS TIPS"
 
 #. type: textblock
 #: make-fs/virt-make-fs.pod:38
@@ -15974,8 +15968,8 @@ msgid ""
 "libguestfs supports can be used (but I<not> read-only formats like "
 "ISO9660).  Here are some of the more common choices:"
 msgstr ""
-"Noklusējuma failu sistēmas tips ir C<ext2>.  Var izmantot gandrīz jebkuru "
-"libguestfs atbalstītu failu sistēmas tipu (bet I<ne> tikai lasāmus formātus, "
+"Noklusējuma datņu sistēmas tips ir C<ext2>.  Var izmantot gandrīz jebkuru "
+"libguestfs atbalstītu datņu sistēmas tipu (bet I<ne> tikai lasāmus formātus, "
 "piemēram, ISO9660).  Lūk, dažas no biežākajām izvēlēm:"
 
 #. type: =item
@@ -15990,8 +15984,8 @@ msgid ""
 "you are not going to use the filesystem in a way that requires the journal, "
 "then this is just wasted overhead."
 msgstr ""
-"Ņemiet vērā, ka ext3 failu sistēmās ir žurnāls, parasti 1–32 MB liels.  Ja "
-"neplānojat failu sistēmu izmantot tā, ka vajadzīgs žurnāls, tās ir tikai "
+"Ņemiet vērā, ka ext3 datņu sistēmās ir žurnāls, parasti 1–32 MB liels.  Ja "
+"neplānojat datņu sistēmu izmantot tā, ka vajadzīgs žurnāls, tās ir tikai "
 "lieki zaudējumi."
 
 #. type: =item
@@ -16015,8 +16009,8 @@ msgid ""
 "Lower overhead than C<ext2>, but certain limitations on filename length and "
 "total filesystem size."
 msgstr ""
-"Mazāki zaudējumi nekā C<ext2>, taču ir zināmi ierobežojumi failu nosaukumu "
-"garumam un kopējam failu sistēmas izmēram."
+"Mazāki zaudējumi nekā C<ext2>, taču ir zināmi ierobežojumi datņu nosaukumu "
+"garumam un kopējam datņu sistēmas izmēram."
 
 #. type: =head1
 #: make-fs/virt-make-fs.pod:61 make-fs/virt-make-fs.pod:80
@@ -16054,7 +16048,7 @@ msgid ""
 "handle both types)."
 msgstr ""
 "Nodalījuma pievienošana var padarīt diska attēlu saderīgāku ar dažām "
-"virtualizētām operētājsistēmām, kas negaida failu sistēmu tieši bloku ierīcē "
+"virtualizētām operētājsistēmām, kas negaida datņu sistēmu tieši bloku ierīcē "
 "(Linux tas neinteresē, un tas labprāt apstrādās abus tipus)."
 
 #. type: textblock
@@ -16066,9 +16060,9 @@ msgid ""
 "L<guestfish(1)> and L<virt-resize(1)> can still be used)."
 msgstr ""
 "No otras puses, ja ir nodalījumu tabula, izvades attēls vairs nav vienkārša "
-"failu sistēma.  Piemēram, ar nodalītu diska attēlu nevar tieši palaist "
-"L<fsck(8)>.  (Tomēr libguestfs rīkus, piemēram, L<guestfish(1)> un L<virt-"
-"resize(1)>, joprojām var izmantot.)"
+"datņu sistēma.  Piemēram, ar nodalītu diska attēlu nevar tieši palaist L<fsck"
+"(8)>.  (Tomēr libguestfs rīkus, piemēram, L<guestfish(1)> un L<virt-resize"
+"(1)>, joprojām var izmantot.)"
 
 #. type: textblock
 #: make-fs/virt-make-fs.pod:82
@@ -16120,12 +16114,12 @@ msgid ""
 "but you can use the I<--size> flag to leave space in the filesystem if you "
 "want it."
 msgstr ""
-"Atšķirībā no tādiem formātiem kā tar un squashfs, failu sistēma „vienkārši "
-"neietilpina” tajā esošos failus, bet tajā var būt papildu vieta.  Atkarībā "
+"Atšķirībā no tādiem formātiem kā tar un squashfs, datņu sistēma „vienkārši "
+"neietilpina” tajā esošās datnes, bet tajā var būt papildu vieta.  Atkarībā "
 "no tā, kā izmantosiet izvadi, varat uzskatīt šo papildu vietu par izšķiestu "
 "un vēlēties to samazināt, vai arī vēlēties atstāt vietu, lai vēlāk varētu "
-"pievienot vairāk failu.  Virt-make-fs pēc noklusējuma samazina papildu "
-"vietu, bet, ja vēlaties, ar karogu I<--size> failu sistēmā var atstāt vietu."
+"pievienot vairāk datņu.  Virt-make-fs pēc noklusējuma samazina papildu "
+"vietu, bet, ja vēlaties, ar karogu I<--size> datņu sistēmā var atstāt vietu."
 
 #. type: textblock
 #: make-fs/virt-make-fs.pod:101
@@ -16151,7 +16145,7 @@ msgid ""
 "and L<virt-resize(1)> to resize existing filesystems, or rerun virt-make-fs "
 "to build another image from scratch."
 msgstr ""
-"Neaizmirstiet, ka esošu failu sistēmu izmēra maiņai var izmantot arī lokālas "
+"Neaizmirstiet, ka esošu datņu sistēmu izmēra maiņai var izmantot arī lokālas "
 "komandas, tostarp L<resize2fs(8)> un L<virt-resize(1)>, vai atkārtoti "
 "palaist virt-make-fs, lai izveidotu citu attēlu no nulles."
 
@@ -16196,7 +16190,7 @@ msgid ""
 "Currently this preselects the size (1440K), partition type (MBR) and "
 "filesystem type (VFAT).  In future it may also choose the geometry."
 msgstr ""
-"Pašlaik tas iepriekš izvēlas izmēru (1440K), nodalījuma tipu (MBR) un failu "
+"Pašlaik tas iepriekš izvēlas izmēru (1440K), nodalījuma tipu (MBR) un datņu "
 "sistēmas tipu (VFAT).  Nākotnē tas var izvēlēties arī ģeometriju."
 
 #. type: =item
@@ -16234,7 +16228,7 @@ msgid ""
 "enough to contain all the files, with not much wasted space."
 msgstr ""
 "Ja šī opcija I<nav> norādīta, izvades attēls būs tieši tik liels, lai "
-"saturētu visus failus, bez daudz izšķiestas vietas."
+"saturētu visas datnes, bez daudz izšķiestas vietas."
 
 #. type: textblock
 #: make-fs/virt-make-fs.pod:156
@@ -16247,7 +16241,7 @@ msgstr ""
 "Lai izvēlētos fiksēta izmēra izvades disku, norādiet absolūtu skaitli, kam "
 "seko b/K/M/G/T/P/E, kas nozīmē baitus, kilobaitus, megabaitus, gigabaitus, "
 "terabaitus, petabaitus vai eksabaitus.  Tam jābūt pietiekami lielam, lai "
-"saturētu visus ievades failus, citādi radīsies kļūda."
+"saturētu visas ievades datnes, citādi radīsies kļūda."
 
 #. type: textblock
 #: make-fs/virt-make-fs.pod:161
@@ -16260,7 +16254,7 @@ msgstr ""
 "Lai atstātu papildu vietu, norādiet C<+> (plus zīmi) un skaitli, kam seko b/"
 "K/M/G/T/P/E, kas nozīmē baitus, kilobaitus, megabaitus, gigabaitus, "
 "terabaitus, petabaitus vai eksabaitus.  Piemēram: I<--size=+200M> nozīmē "
-"pietiekami daudz vietas ievades failiem un (aptuveni) papildu 200 MB brīvas "
+"pietiekami daudz vietas ievades datnēm un (aptuveni) papildu 200 MB brīvas "
 "vietas."
 
 #. type: textblock
@@ -16271,8 +16265,8 @@ msgid ""
 "expensive and time-consuming to produce a filesystem which has precisely the "
 "desired free space)."
 msgstr ""
-"Ņemiet vērā, ka virt-make-fs aplēš brīvo vietu, tāpēc tas neradīs failu "
-"sistēmas ar precīzi pieprasīto brīvo vietu.  (Failu sistēmas ar precīzi "
+"Ņemiet vērā, ka virt-make-fs aplēš brīvo vietu, tāpēc tas neradīs datņu "
+"sistēmas ar precīzi pieprasīto brīvo vietu.  (Datņu sistēmas ar precīzi "
 "vēlamo brīvo vietu izveide ir daudz dārgāka un laikietilpīgāka.)"
 
 #. type: =item
@@ -16308,7 +16302,7 @@ msgstr "B<-t> FS"
 #. type: textblock
 #: make-fs/virt-make-fs.pod:184
 msgid "Choose the output filesystem type."
-msgstr "Izvēlēties izvades failu sistēmas tipu."
+msgstr "Izvēlēties izvades datņu sistēmas tipu."
 
 #. type: textblock
 #: make-fs/virt-make-fs.pod:186
@@ -16320,7 +16314,7 @@ msgstr "Noklusējums ir C<ext2>."
 msgid ""
 "Any filesystem which is supported read-write by libguestfs can be used here."
 msgstr ""
-"Šeit var izmantot jebkuru failu sistēmu, ko libguestfs atbalsta lasīšanai un "
+"Šeit var izmantot jebkuru datņu sistēmu, ko libguestfs atbalsta lasīšanai un "
 "rakstīšanai."
 
 #. type: =item
@@ -16553,7 +16547,7 @@ msgid ""
 "the guest’s disk).  If the guest is managed by libvirt, you can use C<virsh "
 "dumpxml> like this to find the disk image name:"
 msgstr ""
-"Atrodiet ievades diska attēlu (t. i., resursdatora failu vai ierīci ar viesa "
+"Atrodiet ievades diska attēlu (t. i., resursdatora datni vai ierīci ar viesa "
 "disku).  Ja viesi pārvalda libvirt, diska attēla nosaukuma atrašanai var "
 "izmantot C<virsh dumpxml> šādi:"
 
@@ -16631,8 +16625,8 @@ msgstr ""
 msgid ""
 "To store the resized disk image in a file, create a file of a suitable size:"
 msgstr ""
-"Lai mainītā izmēra diska attēlu glabātu failā, izveidojiet piemērota izmēra "
-"failu:"
+"Lai mainītā izmēra diska attēlu glabātu datnē, izveidojiet piemērota izmēra "
+"datni:"
 
 #. type: verbatim
 #: resize/virt-resize.pod:111
@@ -16693,7 +16687,7 @@ msgid ""
 "output disk is the one created in the previous step."
 msgstr ""
 "virt-resize pieņem divus obligātus parametrus — ievades disku un izvades "
-"disku (abi var būt, piem., ierīce, fails vai URI uz attālu disku).  Izvades "
+"disku (abi var būt, piem., ierīce, datne vai URI uz attālu disku).  Izvades "
 "disks ir iepriekšējā solī izveidotais."
 
 #. type: verbatim
@@ -16791,12 +16785,11 @@ msgid ""
 "does not know how to resize some filesystems, so you would have to online "
 "resize them after booting the guest."
 msgstr ""
-"Ja paplašinātajā attēla nodalījumā ir failu sistēma vai LVM PV, virt-resize, "
+"Ja paplašinātajā attēla nodalījumā ir datņu sistēma vai LVM PV, virt-resize, "
 "ja prot, mainīs satura izmēru, kas līdzvērtīgi tādas komandas izsaukšanai kā "
-"L<pvresize(8)>, L<resize2fs(8)>, L<ntfsresize(8)>, L<btrfs(8)>, "
-"L<xfs_growfs(8)> vai L<resize.f2fs(8)>.  Tomēr virt-resize neprot mainīt "
-"dažu failu sistēmu izmēru, tāpēc pēc viesa sāknēšanas to izmērs būtu jāmaina "
-"tiešsaistē."
+"L<pvresize(8)>, L<resize2fs(8)>, L<ntfsresize(8)>, L<btrfs(8)>, L<xfs_growfs"
+"(8)> vai L<resize.f2fs(8)>.  Tomēr virt-resize neprot mainīt dažu datņu "
+"sistēmu izmēru, tāpēc pēc viesa sāknēšanas to izmērs būtu jāmaina tiešsaistē."
 
 #. type: verbatim
 #: resize/virt-resize.pod:164
@@ -16901,8 +16894,8 @@ msgid ""
 "virt-resize does not know how to expand."
 msgstr ""
 "Kad viesis ir sāknēts, jums vajadzētu redzēt jauno pieejamo vietu, vismaz "
-"failu sistēmām, kuru izmēru virt-resize prot mainīt, un PV.  Lietotājam, "
-"iespējams, jāmaina LV izmērs PV iekšpusē, kā arī to failu sistēmu tipu "
+"datņu sistēmām, kuru izmēru virt-resize prot mainīt, un PV.  Lietotājam, "
+"iespējams, jāmaina LV izmērs PV iekšpusē, kā arī to datņu sistēmu tipu "
 "izmērs, kurus virt-resize neprot paplašināt."
 
 #. type: =head2
@@ -16927,7 +16920,7 @@ msgid ""
 "to virt-resize, and virt-resize will check that the content has been shrunk "
 "properly."
 msgstr ""
-"Pirmkārt, virt-resize nemēģinās samazināt nodalījumu saturu (PV, failu "
+"Pirmkārt, virt-resize nemēģinās samazināt nodalījumu saturu (PV, datņu "
 "sistēmas).  Lietotājam saturs jāsamazina pirms diska attēla nodošanas virt-"
 "resize, un virt-resize pārbaudīs, vai saturs ir pareizi samazināts."
 
@@ -16942,7 +16935,7 @@ msgid ""
 "After shrinking PVs and filesystems, shut down the guest, and proceed with "
 "steps 3 and 4 above to allocate a new disk image."
 msgstr ""
-"Pēc PV un failu sistēmu samazināšanas izslēdziet viesi un turpiniet ar "
+"Pēc PV un datņu sistēmu samazināšanas izslēdziet viesi un turpiniet ar "
 "iepriekš minētajiem 3. un 4. soli, lai piešķirtu jaunu diska attēlu."
 
 #. type: textblock
@@ -17311,12 +17304,12 @@ msgstr "Pašlaik virt-resize var mainīt izmēru:"
 #. type: textblock
 #: resize/virt-resize.pod:378
 msgid "ext2, ext3 and ext4 filesystems."
-msgstr "ext2, ext3 un ext4 failu sistēmām."
+msgstr "ext2, ext3 un ext4 datņu sistēmām."
 
 #. type: textblock
 #: resize/virt-resize.pod:382
 msgid "NTFS filesystems, if libguestfs was compiled with support for NTFS."
-msgstr "NTFS failu sistēmām, ja libguestfs ir kompilēta ar NTFS atbalstu."
+msgstr "NTFS datņu sistēmām, ja libguestfs ir kompilēta ar NTFS atbalstu."
 
 #. type: textblock
 #: resize/virt-resize.pod:384
@@ -17326,8 +17319,8 @@ msgid ""
 "consistency check, so at the first boot after resizing Windows will check "
 "the disk."
 msgstr ""
-"Failu sistēmai jābūt konsekventi izslēgtai pēdējā lietošanas reizē.  Turklāt "
-"L<ntfsresize(8)> atzīmē mainīto failu sistēmu kā tādu, kurai vajadzīga "
+"Datņu sistēmai jābūt konsekventi izslēgtai pēdējā lietošanas reizē.  Turklāt "
+"L<ntfsresize(8)> atzīmē mainīto datņu sistēmu kā tādu, kurai vajadzīga "
 "konsekvences pārbaude, tāpēc pirmajā sāknēšanā pēc izmēra maiņas Windows "
 "pārbaudīs disku."
 
@@ -17345,12 +17338,12 @@ msgstr ""
 #. type: textblock
 #: resize/virt-resize.pod:397
 msgid "Btrfs filesystems, if libguestfs was compiled with support for btrfs."
-msgstr "Btrfs failu sistēmām, ja libguestfs ir kompilēta ar btrfs atbalstu."
+msgstr "Btrfs datņu sistēmām, ja libguestfs ir kompilēta ar btrfs atbalstu."
 
 #. type: textblock
 #: resize/virt-resize.pod:401
 msgid "XFS filesystems, if libguestfs was compiled with support for XFS."
-msgstr "XFS failu sistēmām, ja libguestfs ir kompilēta ar XFS atbalstu."
+msgstr "XFS datņu sistēmām, ja libguestfs ir kompilēta ar XFS atbalstu."
 
 #. type: textblock
 #: resize/virt-resize.pod:405
@@ -17371,7 +17364,7 @@ msgstr ""
 #. type: textblock
 #: resize/virt-resize.pod:413
 msgid "f2fs filesystems, if libguestfs was compiled with support for f2fs."
-msgstr "f2fs failu sistēmām, ja libguestfs ir kompilēta ar f2fs atbalstu."
+msgstr "f2fs datņu sistēmām, ja libguestfs ir kompilēta ar f2fs atbalstu."
 
 #. type: textblock
 #: resize/virt-resize.pod:417 resize/virt-resize.pod:598
@@ -17469,7 +17462,7 @@ msgstr ""
 #. type: textblock
 #: resize/virt-resize.pod:456
 msgid "Use L<virt-filesystems(1)> to list the filesystems in the guest."
-msgstr "Viesa failu sistēmu uzskaitīšanai izmantojiet L<virt-filesystems(1)>."
+msgstr "Viesa datņu sistēmu uzskaitīšanai izmantojiet L<virt-filesystems(1)>."
 
 #. type: textblock
 #: resize/virt-resize.pod:458
@@ -17733,7 +17726,7 @@ msgid ""
 "done before proceeding, or else will print an error (see also I<--resize-"
 "force>)."
 msgstr ""
-"I<Samazināt> var tikai to nodalījumu izmēru, kuros esošās failu sistēmas vai "
+"I<Samazināt> var tikai to nodalījumu izmēru, kuros esošās datņu sistēmas vai "
 "PV jau ir samazinātas.  Virt-resize pirms turpināšanas pārbaudīs, vai tas "
 "izdarīts, vai citādi izdrukās kļūdu (skatīt arī I<--resize-force>)."
 
@@ -17777,7 +17770,7 @@ msgid ""
 "been done."
 msgstr ""
 "Samazināt nosaukto nodalījumu, līdz viss diska attēls ietilpst mērķī.  "
-"Nosauktajā nodalījumā B<jābūt> failu sistēmai vai PV, kas jau samazināta ar "
+"Nosauktajā nodalījumā B<jābūt> datņu sistēmai vai PV, kas jau samazināta ar "
 "citu rīku (piem., L<guestfish(1)> vai citiem tiešsaistes rīkiem).  Virt-"
 "resize to pārbaudīs un izdos kļūdu, ja tas nav izdarīts."
 
@@ -17820,8 +17813,8 @@ msgid ""
 "and neither libguestfs has the support it, nor virt-resize knows how to "
 "expand the content of the filesystem."
 msgstr ""
-"Konfigurēt virt-resize rīcību, ja tiek prasīts paplašināt failu sistēmu, bet "
-"ne libguestfs to atbalsta, ne virt-resize prot paplašināt failu sistēmas "
+"Konfigurēt virt-resize rīcību, ja tiek prasīts paplašināt datņu sistēmu, bet "
+"ne libguestfs to atbalsta, ne virt-resize prot paplašināt datņu sistēmas "
 "saturu."
 
 #. type: textblock
@@ -17830,7 +17823,7 @@ msgid ""
 "I<--unknown-filesystems ignore> will cause virt-resize to silently ignore "
 "such filesystems, and nothing is printed about them."
 msgstr ""
-"I<--unknown-filesystems ignore> liks virt-resize šādas failu sistēmas klusi "
+"I<--unknown-filesystems ignore> liks virt-resize šādas datņu sistēmas klusi "
 "ignorēt, un par tām nekas netiek izdrukāts."
 
 #. type: textblock
@@ -17841,7 +17834,7 @@ msgid ""
 "continuing to resize the disk."
 msgstr ""
 "I<--unknown-filesystems warn> (noklusējuma rīcība) liks virt-resize brīdināt "
-"par katru failu sistēmu, kuru nevar paplašināt, bet tomēr turpināt diska "
+"par katru datņu sistēmu, kuru nevar paplašināt, bet tomēr turpināt diska "
 "izmēra maiņu."
 
 #. type: textblock
@@ -17850,7 +17843,7 @@ msgid ""
 "I<--unknown-filesystems error> will cause virt-resize to error out at the "
 "first filesystem that cannot be expanded."
 msgstr ""
-"I<--unknown-filesystems error> liks virt-resize izdot kļūdu pie pirmās failu "
+"I<--unknown-filesystems error> liks virt-resize izdot kļūdu pie pirmās datņu "
 "sistēmas, kuru nevar paplašināt."
 
 #. type: textblock
@@ -17884,8 +17877,8 @@ msgid ""
 "Firstly use the option on its own to query the capabilities of the virt-"
 "resize binary.  Typical output looks like this:"
 msgstr ""
-"Pirmkārt, izmantojiet opciju vienu pašu, lai noskaidrotu virt-resize binārā "
-"faila spējas.  Tipiska izvade izskatās šādi:"
+"Pirmkārt, izmantojiet opciju vienu pašu, lai noskaidrotu virt-resize binārās "
+"datnes spējas.  Tipiska izvade izskatās šādi:"
 
 #. type: verbatim
 #: resize/virt-resize.pod:657
@@ -18107,7 +18100,7 @@ msgid ""
 msgstr ""
 "Pēc Windows viesa sysprep un tā izmēra maiņas ar virt-resize var gadīties, "
 "ka viesis netiek sāknēts ar BSOD C<UNMOUNTABLE_BOOT_VOLUME>.  Šo kļūdu "
-"izraisa C<ExtendOemPartition=1> failā sysprep.inf.  Šīs rindas noņemšanai "
+"izraisa C<ExtendOemPartition=1> datnē sysprep.inf.  Šīs rindas noņemšanai "
 "pirms sysprep vajadzētu novērst problēmu."
 
 #. type: =head2
@@ -18188,7 +18181,7 @@ msgid ""
 "expanding method for that filesystem."
 msgstr ""
 "Virt-resize tika lūgts paplašināt nodalījumu vai loģisko sējumu ar C<TYPE> "
-"tipa failu sistēmu, taču šai failu sistēmai nav pieejamas vai zināmas "
+"tipa datņu sistēmu, taču šai datņu sistēmai nav pieejamas vai zināmas "
 "paplašināšanas metodes."
 
 #. type: textblock
@@ -18203,9 +18196,9 @@ msgid ""
 "is no proper package in the host with utilities for it.  This is usually the "
 "case for C<btrfs>, C<ntfs>, C<xfs>, and C<f2fs> filesystems."
 msgstr ""
-"Attiecīgā failu sistēma libguestfs nav pieejama, jo resursdatorā nav "
+"Attiecīgā datņu sistēma libguestfs nav pieejama, jo resursdatorā nav "
 "piemērotas pakotnes ar tās utilītām.  Parasti tā ir C<btrfs>, C<ntfs>, "
-"C<xfs> un C<f2fs> failu sistēmām."
+"C<xfs> un C<f2fs> datņu sistēmām."
 
 #. type: textblock
 #: resize/virt-resize.pod:797
@@ -18236,13 +18229,13 @@ msgid ""
 msgstr ""
 "Šajā gadījumā pietiek instalēt piemērotās pakotnes, kas pievieno to "
 "atbalstu.  Piemēram, C<libguestfs-xfs> Red Hat Enterprise Linux, CentOS, "
-"Debian, Ubuntu un no tām atvasinātās distribūcijās failu sistēmas C<xfs> "
+"Debian, Ubuntu un no tām atvasinātās distribūcijās datņu sistēmas C<xfs> "
 "atbalstam."
 
 #. type: textblock
 #: resize/virt-resize.pod:810
 msgid "Virt-resize has no support for expanding that type of filesystem."
-msgstr "Virt-resize neatbalsta šāda tipa failu sistēmas paplašināšanu."
+msgstr "Virt-resize neatbalsta šāda tipa datņu sistēmas paplašināšanu."
 
 #. type: textblock
 #: resize/virt-resize.pod:812
@@ -18250,7 +18243,7 @@ msgid ""
 "In this case, there’s nothing that can be done to let virt-resize expand "
 "that type of filesystem."
 msgstr ""
-"Šajā gadījumā neko nevar darīt, lai virt-resize paplašinātu šāda tipa failu "
+"Šajā gadījumā neko nevar darīt, lai virt-resize paplašinātu šāda tipa datņu "
 "sistēmu."
 
 #. type: textblock
@@ -18261,9 +18254,9 @@ msgid ""
 "partitions containing such filesystems will be actually bigger as requested, "
 "but the filesystems will still be usable at their older sizes."
 msgstr ""
-"Abos gadījumos virt-resize minēto failu sistēmu nepaplašinās; rezultāts (ja "
+"Abos gadījumos virt-resize minēto datņu sistēmu nepaplašinās; rezultāts (ja "
 "vien nav norādīts I<--unknown-filesystems error>) ir tāds, ka nodalījumi ar "
-"šādām failu sistēmām faktiski būs lielāki, kā pieprasīts, bet failu sistēmas "
+"šādām datņu sistēmām faktiski būs lielāki, kā pieprasīts, bet datņu sistēmas "
 "joprojām būs lietojamas savos vecajos izmēros."
 
 #. type: =head1
@@ -18316,7 +18309,7 @@ msgid ""
 msgstr ""
 "L<dracut(8)> ietver moduli C<dracut-modules-growroot>, ko var izmantot "
 "saknes nodalījuma palielināšanai viesa pirmajā sāknēšanā.  Šī moduļa "
-"dokumentācija ir saistītajā README failā."
+"dokumentācija ir saistītajā README datnē."
 
 #. type: textblock
 #: resize/virt-resize.pod:850
@@ -18377,7 +18370,7 @@ msgid ""
 "Virt-sparsify can locate and sparsify free space in most filesystems (eg. "
 "ext2/3/4, btrfs, NTFS, etc.), and also in LVM physical volumes."
 msgstr ""
-"Virt-sparsify var atrast un retināt brīvo vietu vairumā failu sistēmu "
+"Virt-sparsify var atrast un retināt brīvo vietu vairumā datņu sistēmu "
 "(piem., ext2/3/4, btrfs, NTFS u. c.), kā arī LVM fiziskajos sējumos."
 
 #. type: textblock
@@ -18562,8 +18555,8 @@ msgid ""
 "can find within the source disk image.  You can get it to ignore (don't zero "
 "free space on) certain filesystems by doing:"
 msgstr ""
-"Virt-sparsify mēģina nullēt un retināt brīvo vietu katrā failu sistēmā, ko "
-"tas var atrast avota diska attēlā.  Lai tas ignorētu noteiktas failu "
+"Virt-sparsify mēģina nullēt un retināt brīvo vietu katrā datņu sistēmā, ko "
+"tas var atrast avota diska attēlā.  Lai tas ignorētu noteiktas datņu "
 "sistēmas (nenullētu to brīvo vietu), izpildiet:"
 
 #. type: verbatim
@@ -18581,7 +18574,7 @@ msgstr ""
 msgid ""
 "See L<virt-filesystems(1)> to get a list of filesystems within a disk image."
 msgstr ""
-"Diska attēla failu sistēmu sarakstu var iegūt ar L<virt-filesystems(1)>."
+"Diska attēla datņu sistēmu sarakstu var iegūt ar L<virt-filesystems(1)>."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:109
@@ -18626,8 +18619,8 @@ msgid ""
 "Check if L</TMPDIR> or I<--tmp> directory has enough space to complete the "
 "operation.  This is just an estimate."
 msgstr ""
-"Pārbaudīt, vai L</TMPDIR> vai I<--tmp> direktorijā ir pietiekami daudz "
-"vietas darbības pabeigšanai.  Tas ir tikai aplēse."
+"Pārbaudīt, vai L</TMPDIR> vai I<--tmp> mapē ir pietiekami daudz vietas "
+"darbības pabeigšanai.  Tas ir tikai aplēse."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:133
@@ -18676,7 +18669,7 @@ msgid ""
 "Compress the output file.  This I<only> works if the output format is "
 "C<qcow2>."
 msgstr ""
-"Saspiest izvades failu.  Tas darbojas I<tikai> tad, ja izvades formāts ir "
+"Saspiest izvades datni.  Tas darbojas I<tikai> tad, ja izvades formāts ir "
 "C<qcow2>."
 
 #. type: =item
@@ -18759,7 +18752,7 @@ msgstr "B<--ignore> volgroup"
 #. type: textblock
 #: sparsify/virt-sparsify.pod:216
 msgid "Ignore the named filesystem."
-msgstr "Ignorēt nosaukto failu sistēmu."
+msgstr "Ignorēt nosaukto datņu sistēmu."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:218
@@ -18767,13 +18760,13 @@ msgid ""
 "When not using I<--in-place>: Free space on the filesystem will not be "
 "zeroed, but existing blocks of zeroes will still be sparsified."
 msgstr ""
-"Neizmantojot I<--in-place>: failu sistēmas brīvā vieta netiks nullēta, bet "
+"Neizmantojot I<--in-place>: datņu sistēmas brīvā vieta netiks nullēta, bet "
 "esošie nulles bloki tomēr tiks retināti."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:221
 msgid "When using I<--in-place>, the filesystem is ignored completely."
-msgstr "Izmantojot I<--in-place>, failu sistēma tiek pilnībā ignorēta."
+msgstr "Izmantojot I<--in-place>, datņu sistēma tiek pilnībā ignorēta."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:223
@@ -18856,7 +18849,7 @@ msgid ""
 "In copying mode only, use the named device or directory as the location of "
 "the temporary overlay (see also L</TMPDIR> below)."
 msgstr ""
-"Tikai kopēšanas režīmā izmantot nosaukto ierīci vai direktoriju kā pagaidu "
+"Tikai kopēšanas režīmā izmantot nosaukto ierīci vai mapi kā pagaidu "
 "pārklājuma atrašanās vietu (skatīt arī L</TMPDIR> tālāk)."
 
 #. type: textblock
@@ -18874,8 +18867,7 @@ msgid ""
 "If the parameter is a directory, then this is the same as setting the L</"
 "TMPDIR> environment variable."
 msgstr ""
-"Ja parametrs ir direktorija, tas ir tas pats, kas iestatīt vides mainīgo L</"
-"TMPDIR>."
+"Ja parametrs ir mape, tas ir tas pats, kas iestatīt vides mainīgo L</TMPDIR>."
 
 #. type: =item
 #: sparsify/virt-sparsify.pod:281
@@ -18891,34 +18883,34 @@ msgid ""
 msgstr ""
 "Tikai kopēšanas režīmā specializētā opcija I<--tmp prebuilt:file> (kur "
 "C<prebuilt:> ir burtiska virkne) liek virt-sparsify kā pagaidu vietu "
-"izmantot qcow2 failu C<file>."
+"izmantot qcow2 datni C<file>."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:291
 msgid ""
 "The file B<must> be freshly formatted as qcow2, with indisk as the backing "
 "file."
-msgstr "Failam B<jābūt> tikko formatētam kā qcow2, ar indisk kā pamatfailu."
+msgstr "Datnei B<jābūt> tikko formatētai kā qcow2, ar indisk kā pamatdatni."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:296
 msgid ""
 "If you rerun virt-sparsify, you B<must> recreate the file before each run."
 msgstr ""
-"Ja virt-sparsify palaižat atkārtoti, fails B<jāizveido> no jauna pirms "
+"Ja virt-sparsify palaižat atkārtoti, datne B<jāizveido> no jauna pirms "
 "katras palaišanas."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:301
 msgid "Virt-sparsify does not delete the file."
-msgstr "Virt-sparsify neizdzēš failu."
+msgstr "Virt-sparsify neizdzēš datni."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:305
 msgid ""
 "This option is used by oVirt which requires a specially formatted temporary "
 "file."
-msgstr "Šo opciju izmanto oVirt, kam vajadzīgs īpaši formatēts pagaidu fails."
+msgstr "Šo opciju izmanto oVirt, kam vajadzīgs īpaši formatēta pagaidu datne."
 
 #. type: =item
 #: sparsify/virt-sparsify.pod:330
@@ -19001,7 +18993,7 @@ msgid ""
 "sparsify binary.  Typical output looks like this:"
 msgstr ""
 "Pirmkārt, izmantojiet opciju vienu pašu, lai noskaidrotu virt-sparsify "
-"binārā faila spējas.  Tipiska izvade izskatās šādi:"
+"binārās datnes spējas.  Tipiska izvade izskatās šādi:"
 
 #. type: verbatim
 #: sparsify/virt-sparsify.pod:371
@@ -19058,8 +19050,7 @@ msgid ""
 "Location of the temporary directory used for the potentially large temporary "
 "overlay file."
 msgstr ""
-"Pagaidu direktorijas atrašanās vieta potenciāli lielajam pagaidu pārklājuma "
-"failam."
+"Pagaidu mapes atrašanās vieta potenciāli lielajai pagaidu pārklājuma datnei."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:427
@@ -19078,7 +19069,7 @@ msgid ""
 msgstr ""
 "Jānodrošina, ka sliktākajā gadījumā ir pietiekami daudz brīvas vietas pilnai "
 "avota diska kopijai (I<virtuālais> izmērs), vai arī jāiestata C<$TMPDIR> uz "
-"citu direktoriju ar pietiekami daudz vietas."
+"citu mapi ar pietiekami daudz vietas."
 
 #. type: textblock
 #: sparsify/virt-sparsify.pod:434
@@ -19357,7 +19348,7 @@ msgid ""
 msgstr ""
 "Izpildīt nosaukto C<SCRIPT> (čaulas skriptu vai programmu) attiecībā uz "
 "viesi.  Skripts var būt jebkura resursdatora programma.  Skripta pašreizējā "
-"direktorija būs viesa saknes direktorija."
+"mape būs viesa saknes mape."
 
 #. type: textblock
 #: sysprep/sysprep-extra-options.pod:402
@@ -19380,7 +19371,7 @@ msgid ""
 "operation is enabled and one or more scripts are specified using I<--script> "
 "parameter(s)."
 msgstr ""
-"Montēšanas punkts (tukša resursdatora direktorija), ko izmanto, ja darbība "
+"Montēšanas punkts (tukša resursdatora mape), ko izmanto, ja darbība "
 "C<script> ir iespējota un ar parametru(-iem) I<--script> norādīts viens vai "
 "vairāki skripti."
 
@@ -19424,10 +19415,8 @@ msgstr "B<--selinux-relabel-fhs> (skatiet C<customize> tālāk)"
 
 #. type: =item
 #: sysprep/sysprep-extra-options.pod:520
-#, fuzzy
-#| msgid "B<--edit> FILE:EXPR (see C<customize> below)"
 msgid "B<--setxattr> FILE:NAME:VALUE (see C<customize> below)"
-msgstr "B<--edit> FILE:EXPR (skatiet C<customize> tālāk)"
+msgstr "B<--setxattr> FILE:NAME:VALUE (skatiet C<customize> tālāk)"
 
 #. type: =item
 #: sysprep/sysprep-extra-options.pod:541
@@ -19494,8 +19483,7 @@ msgstr "Noņemt ABRT ģenerētos avāriju datus."
 msgid ""
 "Remove the automatically generated ABRT crash data in C</var/spool/abrt/>."
 msgstr ""
-"Noņemt automātiski ģenerētos ABRT avāriju datus direktorijā C</var/spool/"
-"abrt/>."
+"Noņemt automātiski ģenerētos ABRT avāriju datus mapē C</var/spool/abrt/>."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:9
@@ -19505,12 +19493,12 @@ msgstr "B<backup-files> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:12
 msgid "Remove editor backup files from the guest."
-msgstr "Noņemt redaktoru dublējuma failus no viesa."
+msgstr "Noņemt redaktoru dublējuma datnes no viesa."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:14
 msgid "The following files are removed from anywhere in the guest filesystem:"
-msgstr "Šādi faili tiek noņemti no jebkuras viesa failu sistēmas vietas:"
+msgstr "Šādas datnes tiek noņemtas no jebkuras viesa datņu sistēmas vietas:"
 
 #. type: =item
 #: sysprep/sysprep-operations.pod:19 sysprep/sysprep-operations.pod:23
@@ -19574,7 +19562,7 @@ msgid ""
 "On Linux and Unix operating systems, only the following filesystems will be "
 "examined:"
 msgstr ""
-"Linux un Unix operētājsistēmās tiks pārbaudītas tikai šīs failu sistēmas:"
+"Linux un Unix operētājsistēmās tiks pārbaudītas tikai šīs datņu sistēmas:"
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:36
@@ -19618,7 +19606,7 @@ msgid ""
 "C<.bash_history> file in their home directory."
 msgstr ""
 "Noņemt lietotāja „root” un jebkuru citu lietotāju bash vēsturi, kuriem mājas "
-"direktorijā ir fails C<.bash_history>."
+"mapē ir datne C<.bash_history>."
 
 #. type: =head3
 #: sysprep/sysprep-operations.pod:64
@@ -19632,8 +19620,8 @@ msgid ""
 "so users with home directories in other locations won't have the bash "
 "history removed."
 msgstr ""
-"Pašlaik mājas direktorijas tiek meklētas tikai C</root> un C</home/*>, tāpēc "
-"lietotājiem ar mājas direktorijām citās vietās bash vēsture netiks noņemta."
+"Pašlaik mājas mapes tiek meklētas tikai C</root> un C</home/*>, tāpēc "
+"lietotājiem ar mājas mapēm citās vietās bash vēsture netiks noņemta."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:70
@@ -19658,8 +19646,7 @@ msgstr "Noņemt CA sertifikātus viesī."
 #. type: textblock
 #: sysprep/sysprep-operations.pod:79
 msgid "In case any certificate is removed, the system CA store is updated."
-msgstr ""
-"Ja kāds sertifikāts tiek noņemts, tiek atjaunināta sistēmas CA krātuve."
+msgstr "Ja tiek noņemts kāds sertifikāts, sistēmas CA krātuve tiek atjaunināta."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:81
@@ -19703,7 +19690,7 @@ msgid ""
 "packages, editing files and so on."
 msgstr ""
 "Pielāgot viesi, norādot L<virt-customize(1)> opcijas pakotņu instalēšanai, "
-"failu rediģēšanai u. tml."
+"datņu rediģēšanai u. tml."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:101
@@ -19792,7 +19779,7 @@ msgstr "B<fs-uuids>"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:136
 msgid "Change filesystem UUIDs."
-msgstr "Mainīt failu sistēmu UUID."
+msgstr "Mainīt datņu sistēmu UUID."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:138
@@ -19800,8 +19787,8 @@ msgid ""
 "On guests and filesystem types where this is supported, new random UUIDs are "
 "generated and assigned to filesystems."
 msgstr ""
-"Viesos un failu sistēmu tipos, kur tas tiek atbalstīts, tiek ģenerēti jauni "
-"nejauši UUID un piešķirti failu sistēmām."
+"Viesos un datņu sistēmu tipos, kur tas tiek atbalstīts, tiek ģenerēti jauni "
+"nejauši UUID un piešķirti datņu sistēmām."
 
 #. type: =head3
 #: sysprep/sysprep-operations.pod:141
@@ -19834,7 +19821,7 @@ msgstr "B<ipa-client> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:154
 msgid "Remove the IPA files."
-msgstr "Noņemt IPA failus."
+msgstr "Noņemt IPA datnes."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:156
@@ -19843,7 +19830,7 @@ msgid ""
 "This effectively unenrolls the guest from an IPA server without interacting "
 "with it."
 msgstr ""
-"Noņemt visus ar IPA (Identity, Policy, Audit) sistēmu saistītos failus.  Tas "
+"Noņemt visus ar IPA (Identity, Policy, Audit) sistēmu saistītās datnes.  Tas "
 "faktiski atreģistrē viesi no IPA servera, ar to nesazinoties."
 
 #. type: textblock
@@ -19869,7 +19856,7 @@ msgstr "B<kerberos-hostkeytab> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:169
 msgid "Remove the Kerberos host keytab file in the guest."
-msgstr "Noņemt Kerberos resursdatora keytab failu viesī."
+msgstr "Noņemt Kerberos resursdatora keytab datni viesī."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:171
@@ -19879,12 +19866,12 @@ msgstr "B<logfiles> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:174
 msgid "Remove many log files from the guest."
-msgstr "Noņemt daudzus žurnālu failus no viesa."
+msgstr "Noņemt daudzas žurnālu datnes no viesa."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:176 sysprep/sysprep-operations.pod:538
 msgid "On Linux the following files are removed:"
-msgstr "Linux tiek noņemti šādi faili:"
+msgstr "Linux tiek noņemtas šādas datnes:"
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:182
@@ -20244,7 +20231,7 @@ msgstr "B<lvm-system-devices> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:465
 msgid "Remove LVM2 system.devices file."
-msgstr "Noņemt LVM2 failu system.devices."
+msgstr "Noņemt LVM2 datni system.devices."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:467
@@ -20309,7 +20296,7 @@ msgstr "B<mail-spool> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:490
 msgid "Remove email from the local mail spool directory."
-msgstr "Noņemt e-pastu no lokālās pasta rindas direktorijas."
+msgstr "Noņemt e-pastu no lokālās pasta rindas mapes."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:492
@@ -20327,7 +20314,7 @@ msgid ""
 "For Fedora and Red Hat Enterprise Linux, this is removed from C<ifcfg-*> "
 "files."
 msgstr ""
-"Fedorā un Red Hat Enterprise Linux tas tiek noņemts no failiem C<ifcfg-*>."
+"Fedorā un Red Hat Enterprise Linux tas tiek noņemts no datnēm C<ifcfg-*>."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:500
@@ -20356,7 +20343,7 @@ msgid ""
 "On Fedora and Red Hat Enterprise Linux, remove the C</etc/NetworkManager/"
 "system-connections/*.nmconnection> files."
 msgstr ""
-"Fedorā un Red Hat Enterprise Linux noņemt failus C</etc/NetworkManager/"
+"Fedorā un Red Hat Enterprise Linux noņemt datnes C</etc/NetworkManager/"
 "system-connections/*.nmconnection>."
 
 #. type: =head2
@@ -20367,7 +20354,7 @@ msgstr "B<pacct-log> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:518
 msgid "Remove the process accounting log files."
-msgstr "Noņemt procesu uzskaites žurnālu failus."
+msgstr "Noņemt procesu uzskaites žurnālu datnes."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:520
@@ -20376,7 +20363,7 @@ msgid ""
 "process accounting is on."
 msgstr ""
 "Ja procesu uzskaite ir ieslēgta, visas sistēmas procesu uzskaite tiek "
-"glabāta pacct žurnālu failos."
+"glabāta pacct žurnālu datnēs."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:523
@@ -20406,7 +20393,7 @@ msgstr "B<passwd-backups> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:536
 msgid "Remove /etc/passwd- and similar backup files."
-msgstr "Noņemt /etc/passwd- un līdzīgus dublējuma failus."
+msgstr "Noņemt /etc/passwd- un līdzīgas dublējuma datnes."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:544
@@ -20446,7 +20433,7 @@ msgstr "B<puppet-data-log> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:571
 msgid "Remove the data and log files of puppet."
-msgstr "Noņemt puppet datus un žurnālu failus."
+msgstr "Noņemt puppet datus un žurnālu datnes."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:573
@@ -20456,7 +20443,7 @@ msgstr "B<rh-subscription-manager> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:576
 msgid "Remove the RH subscription manager files."
-msgstr "Noņemt RH subscription manager failus."
+msgstr "Noņemt RH subscription manager datnes."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:578
@@ -20476,7 +20463,7 @@ msgstr "B<rpm-db> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:586
 msgid "Remove host-specific RPM database files."
-msgstr "Noņemt resursdatoram specifiskos RPM datubāzes failus."
+msgstr "Noņemt resursdatoram specifiskās RPM datubāzes datnes."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:588
@@ -20484,8 +20471,8 @@ msgid ""
 "Remove host-specific RPM database files and locks.  RPM will recreate these "
 "files automatically if needed."
 msgstr ""
-"Noņemt resursdatoram specifiskos RPM datubāzes failus un slēdzenes.  Ja "
-"nepieciešams, RPM šos failus izveidos no jauna automātiski."
+"Noņemt resursdatoram specifiskās RPM datubāzes datnes un slēdzenes.  Ja "
+"nepieciešams, RPM šīs datnes izveidos no jauna automātiski."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:591
@@ -20495,7 +20482,7 @@ msgstr "B<samba-db-log> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:594
 msgid "Remove the database and log files of Samba."
-msgstr "Noņemt Samba datubāzi un žurnālu failus."
+msgstr "Noņemt Samba datubāzi un žurnālu datnes."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:596
@@ -20544,10 +20531,10 @@ msgid ""
 "resolv.conf> in the script would remove a Linux guest’s DNS configuration "
 "file, but C<rm /etc/resolv.conf> would (try to) remove the host’s file."
 msgstr ""
-"Skripts vai programma tiek izpildīta ar pašreizējo direktoriju viesa saknes "
-"direktorijā, tāpēc jāizmanto relatīvi ceļi.  Piemēram: C<rm etc/resolv.conf> "
-"skriptā noņemtu Linux viesa DNS konfigurācijas failu, bet C<rm /etc/"
-"resolv.conf> (mēģinātu) noņemt resursdatora failu."
+"Skripts vai programma tiek izpildīta ar pašreizējo mapi viesa saknes mapē, "
+"tāpēc jāizmanto relatīvi ceļi.  Piemēram: C<rm etc/resolv.conf> skriptā "
+"noņemtu Linux viesa DNS konfigurācijas datni, bet C<rm /etc/resolv.conf> "
+"(mēģinātu) noņemt resursdatora datni."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:617
@@ -20631,7 +20618,7 @@ msgstr "B<ssh-userdir> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:648
 msgid "Remove \".ssh\" directories in the guest."
-msgstr "Noņemt „.ssh” direktorijas viesī."
+msgstr "Noņemt „.ssh” mapes viesī."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:650
@@ -20639,8 +20626,8 @@ msgid ""
 "Remove the C<.ssh> directory of user \"root\" and any other users who have a "
 "C<.ssh> directory in their home directory."
 msgstr ""
-"Noņemt lietotāja „root” un jebkuru citu lietotāju direktoriju C<.ssh>, "
-"kuriem mājas direktorijā ir direktorija C<.ssh>."
+"Noņemt lietotāja „root” un jebkuru citu lietotāju mapi C<.ssh>, kuriem mājas "
+"mapē ir mape C<.ssh>."
 
 #. type: =head3
 #: sysprep/sysprep-operations.pod:653
@@ -20654,8 +20641,8 @@ msgid ""
 "so users with home directories in other locations won't have the ssh files "
 "removed."
 msgstr ""
-"Pašlaik mājas direktorijas tiek meklētas tikai C</root> un C</home/*>, tāpēc "
-"lietotājiem ar mājas direktorijām citās vietās ssh faili netiks noņemti."
+"Pašlaik mājas mapes tiek meklētas tikai C</root> un C</home/*>, tāpēc "
+"lietotājiem ar mājas mapēm citās vietās ssh datnes netiks noņemtas."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:659
@@ -20665,7 +20652,7 @@ msgstr "B<sssd-db-log> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:662
 msgid "Remove the database and log files of sssd."
-msgstr "Noņemt sssd datubāzi un žurnālu failus."
+msgstr "Noņemt sssd datubāzi un žurnālu datnes."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:664
@@ -20675,12 +20662,12 @@ msgstr "B<tmp-files> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:667
 msgid "Remove temporary files."
-msgstr "Noņemt pagaidu failus."
+msgstr "Noņemt pagaidu datnes."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:669
 msgid "This removes temporary files under C</tmp> and C</var/tmp>."
-msgstr "Tas noņem pagaidu failus zem C</tmp> un C</var/tmp>."
+msgstr "Tas noņem pagaidu datnes zem C</tmp> un C</var/tmp>."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:671
@@ -20730,8 +20717,8 @@ msgid ""
 "By default remove all the user accounts and their home directories.  The "
 "\"root\" account is not removed."
 msgstr ""
-"Pēc noklusējuma noņemt visus lietotāju kontus un to mājas direktorijas.  "
-"Konts „root” netiek noņemts."
+"Pēc noklusējuma noņemt visus lietotāju kontus un to mājas mapes.  Konts „root"
+"” netiek noņemts."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:691
@@ -20750,7 +20737,7 @@ msgstr "B<utmp> *"
 #. type: textblock
 #: sysprep/sysprep-operations.pod:697
 msgid "Remove the utmp file."
-msgstr "Noņemt utmp failu."
+msgstr "Noņemt utmp datni."
 
 #. type: textblock
 #: sysprep/sysprep-operations.pod:699
@@ -20759,9 +20746,9 @@ msgid ""
 "distros it is stored in a ramdisk and hence not part of the virtual "
 "machine’s disk, but it was stored on disk in older distros."
 msgstr ""
-"Šis fails fiksē, kas pašlaik pieteicies datorā.  Mūsdienu Linux "
-"distribūcijās tas tiek glabāts ramdisk un tāpēc nav virtuālās mašīnas diska "
-"daļa, taču vecākās distribūcijās tas tika glabāts diskā."
+"Šī datne fiksē, kas pašlaik pieteicies datorā.  Mūsdienu Linux distribūcijās "
+"tas tiek glabāts ramdisk un tāpēc nav virtuālās mašīnas diska daļa, taču "
+"vecākās distribūcijās tas tika glabāts diskā."
 
 #. type: =head2
 #: sysprep/sysprep-operations.pod:703
@@ -20799,7 +20786,7 @@ msgid ""
 "C<.zsh_history> file in their home directory."
 msgstr ""
 "Noņemt lietotāja „root” un jebkuru citu lietotāju zsh vēsturi, kuriem mājas "
-"direktorijā ir fails C<.zsh_history>."
+"mapē ir datne C<.zsh_history>."
 
 #. type: =head3
 #: sysprep/sysprep-operations.pod:719
@@ -20813,9 +20800,8 @@ msgid ""
 "so users with home directories in other locations won't have the zsh history "
 "removed."
 msgstr ""
-"Pašlaik mājas direktorijas tiek meklētas tikai C</root> un C</home/*>, tāpēc "
-"lietotājiem ar mājas direktorijām citās vietās zsh vēstures faili netiks "
-"noņemti."
+"Pašlaik mājas mapes tiek meklētas tikai C</root> un C</home/*>, tāpēc "
+"lietotājiem ar mājas mapēm citās vietās zsh vēstures datnes netiks noņemtas."
 
 #. type: textblock
 #: sysprep/virt-sysprep.pod:3
@@ -21191,7 +21177,7 @@ msgid ""
 msgstr ""
 "Iestatīt montēšanas opcijas, ko izmanto, kad libguestfs atver diska attēlu.  "
 "Ņemiet vērā, ka tas neietekmē viesi.  To izmanto, atverot noteiktus viesus, "
-"piemēram, tādus, kas izmanto UFS (BSD) failu sistēmu."
+"piemēram, tādus, kas izmanto UFS (BSD) datņu sistēmu."
 
 #. type: textblock
 #: sysprep/virt-sysprep.pod:228
@@ -21215,7 +21201,7 @@ msgstr ""
 #. type: textblock
 #: sysprep/virt-sysprep.pod:235
 msgid "will mount the root directory with C<notime>.  This example:"
-msgstr "montēs saknes direktoriju ar C<notime>.  Šis piemērs:"
+msgstr "montēs saknes mapi ar C<notime>.  Šis piemērs:"
 
 #. type: verbatim
 #: sysprep/virt-sysprep.pod:237
@@ -21280,9 +21266,9 @@ msgid ""
 "sysprep operations are skipped for some guest types."
 msgstr ""
 "Izmantojiet C<virt-sysprep --list-operations>, lai uzskaitītu visas jūsu "
-"virt-sysprep binārā faila darbības.  Pēc noklusējuma iespējotās ir atzīmētas "
-"ar rakstzīmi C<*>.  Neatkarīgi no opcijām I<--enable>/I<--operations> dažu "
-"tipu viesiem sysprep darbības tiek izlaistas."
+"virt-sysprep binārās datnes darbības.  Pēc noklusējuma iespējotās ir "
+"atzīmētas ar rakstzīmi C<*>.  Neatkarīgi no opcijām I<--enable>/I<--"
+"operations> dažu tipu viesiem sysprep darbības tiek izlaistas."
 
 #. type: textblock
 #: sysprep/virt-sysprep.pod:298
@@ -21364,12 +21350,12 @@ msgid ""
 "L<scrub(1)> command to get rid of deleted content in directory entries and "
 "inodes."
 msgstr ""
-"Sensitīvie faili tiek vienkārši noņemti.  Tajos esošie dati diskā joprojām "
+"Sensitīvās datnes tiek vienkārši noņemtas.  Tajās esošie dati diskā joprojām "
 "var pastāvēt un tos viegli atgūt ar heksadecimālo redaktoru vai atdzēšanas "
-"rīku.  Opciju I<--scrub> var izmantot, lai failus attīrītu, nevis tikai "
+"rīku.  Opciju I<--scrub> var izmantot, lai datnes attīrītu, nevis tikai "
 "izdzēstu.  L<virt-sparsify(1)> ir vēl viens veids, kā noņemt šo saturu.  "
-"Skatīt arī komandu L<scrub(1)>, lai atbrīvotos no izdzēsta satura "
-"direktoriju ierakstos un inodes."
+"Skatīt arī komandu L<scrub(1)>, lai atbrīvotos no izdzēsta satura mapju "
+"ierakstos un inodes."
 
 #. type: =head2
 #: sysprep/virt-sysprep.pod:333
@@ -21388,7 +21374,7 @@ msgid ""
 "host into the guest’s random seed file."
 msgstr ""
 "Atbalstītiem viesiem virt-sysprep ieraksta dažus nejaušības baitus no "
-"resursdatora viesa nejaušības sēklas failā."
+"resursdatora viesa nejaušības sēklas datnē."
 
 #. type: textblock
 #: sysprep/virt-sysprep.pod:340
@@ -21467,7 +21453,7 @@ msgstr "Copyright (C) 2012 Fujitsu Ltd."
 #. type: textblock
 #: tail/virt-tail.pod:3
 msgid "virt-tail - Follow (tail) files in a virtual machine"
-msgstr "virt-tail - sekot (tail) failiem virtuālajā mašīnā"
+msgstr "virt-tail - sekot (tail) datnēm virtuālajā mašīnā"
 
 #. type: verbatim
 #: tail/virt-tail.pod:7
@@ -21496,8 +21482,8 @@ msgid ""
 "where C<file> exists in the named virtual machine (or disk image).  It is "
 "similar to the ordinary command S<C<tail -f>>."
 msgstr ""
-"C<virt-tail> ir komandrindas rīks, kas seko (tail) faila C<file> saturam, ja "
-"C<file> eksistē nosauktajā virtuālajā mašīnā (vai diska attēlā).  Tas ir "
+"C<virt-tail> ir komandrindas rīks, kas seko (tail) datnes C<file> saturam, "
+"ja C<file> eksistē nosauktajā virtuālajā mašīnā (vai diska attēlā).  Tas ir "
 "līdzīgs parastajai komandai S<C<tail -f>>."
 
 #. type: textblock
@@ -21507,9 +21493,9 @@ msgid ""
 "Each filename must be a full path, starting at the root directory (starting "
 "with '/')."
 msgstr ""
-"Var norādīt vairākus failu nosaukumus — tādā gadījumā katram tiek sekots "
-"atsevišķi.  Katram faila nosaukumam jābūt pilnam ceļam, sākot ar saknes "
-"direktoriju (sākot ar '/')."
+"Var norādīt vairākus datņu nosaukumus — tādā gadījumā katram tiek sekots "
+"atsevišķi.  Katram datnes nosaukumam jābūt pilnam ceļam, sākot ar saknes "
+"mapi (sākot ar '/')."
 
 #. type: textblock
 #: tail/virt-tail.pod:21
@@ -21526,8 +21512,8 @@ msgstr "Lietotājs nospiež ^C vai tiek saņemts pārtraukuma signāls."
 msgid ""
 "None of the listed files was found in the guest, or they all get deleted."
 msgstr ""
-"Neviens no uzskaitītajiem failiem viesī netika atrasts, vai tie visi tiek "
-"izdzēsti."
+"Neviena no uzskaitītajām datnēm viesī netika atrasta, vai tās visas tiek "
+"izdzēstas."
 
 #. type: textblock
 #: tail/virt-tail.pod:36
@@ -21775,7 +21761,7 @@ msgstr ""
 msgid ""
 "With I<--merge>, you can merge a textual regedit file into the Windows "
 "Registry:"
-msgstr "Ar I<--merge> varat sapludināt teksta regedit failu Windows reģistrā:"
+msgstr "Ar I<--merge> varat sapludināt teksta regedit datni Windows reģistrā:"
 
 #. type: verbatim
 #: win-reg/virt-win-reg.in:83
@@ -21803,9 +21789,9 @@ msgid ""
 msgstr ""
 "Šī programma paredzēta tikai vienkāršai piekļuvei reģistram.  Ja vēlaties ar "
 "reģistru darīt sarežģītas lietas, iesakām lejupielādēt reģistra stropa "
-"failus no viesa, izmantojot L<libguestfs(3)> vai L<guestfish(1)>, un piekļūt "
-"tiem lokāli, piem., izmantojot L<hivex(3)>, L<hivexsh(1)> vai "
-"L<hivexregedit(1)>."
+"datnes no viesa, izmantojot L<libguestfs(3)> vai L<guestfish(1)>, un piekļūt "
+"tiem lokāli, piem., izmantojot L<hivex(3)>, L<hivexsh(1)> vai L<hivexregedit"
+"(1)>."
 
 #. type: =item
 #: win-reg/virt-win-reg.in:125
@@ -21829,7 +21815,7 @@ msgid ""
 "of the virtual machine.  If this flag is I<not> given then virt-win-reg "
 "displays or exports Registry entries instead."
 msgstr ""
-"Sapludināšanas režīmā tas sapludina teksta regedit failu virtuālās mašīnas "
+"Sapludināšanas režīmā tas sapludina teksta regedit datni virtuālās mašīnas "
 "Windows reģistrā.  Ja šis karogs I<nav> norādīts, virt-win-reg tā vietā "
 "parāda vai eksportē reģistra ierakstus."
 
@@ -21856,7 +21842,7 @@ msgid ""
 "used in the hive file.  This is explained in detail in "
 "L<Win::Hivex::Regedit(3)/ENCODING STRINGS>."
 msgstr ""
-"(Tikai) sapludinot, iespējams, jānorāda stropa failā izmantojamo virkņu "
+"(Tikai) sapludinot, iespējams, jānorāda stropa datnē izmantojamo virkņu "
 "kodējums.  Tas sīki izskaidrots L<Win::Hivex::Regedit(3)/ENCODING STRINGS>."
 
 #. type: textblock
@@ -22048,10 +22034,10 @@ msgid ""
 "Windows-style line endings, you may need to re-encode the whole file before "
 "or after processing."
 msgstr ""
-"C<virt-win-reg> sagaida, ka regedit faili jau ir pārkodēti lokālajā "
+"C<virt-win-reg> sagaida, ka regedit datnes jau ir pārkodētas lokālajā "
 "kodējumā.  Linux resursdatoros tas parasti nozīmē UTF-8 ar Unix stila rindu "
-"beigām.  Tā kā Windows regedit faili bieži ir UTF-16LE ar Windows stila "
-"rindu beigām, iespējams, viss fails būs jāpārkodē pirms vai pēc apstrādes."
+"beigām.  Tā kā Windows regedit datnes bieži ir UTF-16LE ar Windows stila "
+"rindu beigām, iespējams, visa datne būs jāpārkodē pirms vai pēc apstrādes."
 
 #. type: textblock
 #: win-reg/virt-win-reg.in:652
@@ -22059,7 +22045,7 @@ msgid ""
 "To re-encode a file from Windows format to Linux (before processing it with "
 "the I<--merge> option), you would do something like this:"
 msgstr ""
-"Lai pārkodētu failu no Windows formāta uz Linux (pirms tā apstrādes ar "
+"Lai pārkodētu datni no Windows formāta uz Linux (pirms tā apstrādes ar "
 "opciju I<--merge>), jūs izpildītu kaut ko līdzīgu šim:"
 
 #. type: verbatim
@@ -22078,8 +22064,8 @@ msgid ""
 "To go in the opposite direction, after exporting and before sending the file "
 "to a Windows user, do something like this:"
 msgstr ""
-"Lai virzītos pretējā virzienā — pēc eksportēšanas un pirms faila nosūtīšanas "
-"Windows lietotājam —, izpildiet kaut ko līdzīgu šim:"
+"Lai virzītos pretējā virzienā — pēc eksportēšanas un pirms datnes "
+"nosūtīšanas Windows lietotājam —, izpildiet kaut ko līdzīgu šim:"
 
 #. type: verbatim
 #: win-reg/virt-win-reg.in:660
@@ -22104,7 +22090,7 @@ msgid ""
 "style (CRLF) line endings, like this:"
 msgstr ""
 "Ja pašreizējais kodējums nav zināms, izmantojiet komandu L<file(1)>.  "
-"Jaunākās Windows regedit.exe versijas rada UTF-16LE failu ar Windows stila "
+"Jaunākās Windows regedit.exe versijas rada UTF-16LE datni ar Windows stila "
 "(CRLF) rindu beigām, šādi:"
 
 #. type: verbatim
@@ -22124,7 +22110,7 @@ msgstr ""
 #. type: textblock
 #: win-reg/virt-win-reg.in:672
 msgid "This file would need conversion before you could I<--merge> it."
-msgstr "Šis fails būtu jāpārveido, pirms to varētu sapludināt ar I<--merge>."
+msgstr "Šī datne būtu jāpārveido, pirms to varētu sapludināt ar I<--merge>."
 
 #. type: =head1
 #: win-reg/virt-win-reg.in:674
@@ -22139,7 +22125,7 @@ msgid ""
 "these."
 msgstr ""
 "Reģistra atslēgas, piemēram, C<CurrentControlSet>, Windows reģistrā stropa "
-"faila līmenī īsti neeksistē, tāpēc tās mainīt nevar."
+"datnes līmenī īsti neeksistē, tāpēc tās mainīt nevar."
 
 #. type: textblock
 #: win-reg/virt-win-reg.in:680
@@ -22242,7 +22228,7 @@ msgstr "AVĀRIJAS IZMEŠU IESPĒJOŠANA"
 #. type: textblock
 #: win-reg/virt-win-reg.in:714 win-reg/virt-win-reg.in:746
 msgid "Prepare a regedit file containing the registry change:"
-msgstr "Sagatavojiet regedit failu ar reģistra izmaiņu:"
+msgstr "Sagatavojiet regedit datni ar reģistra izmaiņu:"
 
 #. type: verbatim
 #: win-reg/virt-win-reg.in:716
@@ -22305,9 +22291,9 @@ msgid ""
 "L<guestfish(1)>.  Memory dumps can be very large and Windows will not write "
 "them unless there is sufficient free disk space on F<C:>."
 msgstr ""
-"Atmiņas izmetums tiek ierakstīts failā C<%SystemRoot%\\Memory.dmp> vai "
-"direktorijā C<%SystemRoot%\\Minidump\\>, un to var nolasīt ar tādiem rīkiem "
-"kā L<guestfish(1)>.  Atmiņas izmeši var būt ļoti lieli, un Windows tos "
+"Atmiņas izmetums tiek ierakstīts datnē C<%SystemRoot%\\Memory.dmp> vai mapē "
+"C<%SystemRoot%\\Minidump\\>, un to var nolasīt ar tādiem rīkiem kā "
+"L<guestfish(1)>.  Atmiņas izmeši var būt ļoti lieli, un Windows tos "
 "neierakstīs, ja F<C:> nav pietiekami daudz brīvas vietas."
 
 #. type: =head2
@@ -22322,7 +22308,7 @@ msgid ""
 "L<guestfish(1)>.  For this example the script is called C<test.bat> and it "
 "is uploaded into C<C:\\>:"
 msgstr ""
-"Sagatavojiet DOS pakešskriptu, VBScript vai izpildāmu failu.  "
+"Sagatavojiet DOS pakešskriptu, VBScript vai izpildāmu datni.  "
 "Augšupielādējiet to ar L<guestfish(1)>.  Šajā piemērā skripts saucas "
 "C<test.bat> un tiek augšupielādēts C<C:\\>:"
 
@@ -22421,7 +22407,7 @@ msgid ""
 "wrapper (if used).  The second registry change is only needed because I am "
 "using the RHSrvAny service wrapper."
 msgstr ""
-"Sagatavojiet regedit failu ar reģistra izmaiņām.  Šajā piemērā pirmā "
+"Sagatavojiet regedit datni ar reģistra izmaiņām.  Šajā piemērā pirmā "
 "reģistra izmaiņa vajadzīga pašam pakalpojumam vai pakalpojuma ietinējam (ja "
 "tiek izmantots).  Otrā reģistra izmaiņa vajadzīga tikai tāpēc, ka tiek "
 "izmantots pakalpojuma ietinējs RHSrvAny."

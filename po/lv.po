@@ -5,10 +5,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: guestfs-tools 1.57.6\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
-"component=libguestfs&product=Virtualization+Tools\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
+"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-08-14 11:42+0100\n"
-"PO-Revision-Date: 2026-11-23 19:18+0000\n"
+"PO-Revision-Date: 2026-12-03 16:46+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/"
 "libguestfs/guestfs-tools-master/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12\n"
 
 #: resize/resize.ml:1031
 msgid "  An extra partition will be created for the surplus."
@@ -92,15 +92,15 @@ msgstr "%s ignorēts viesim, kas nav Windows"
 
 #: builder/simplestreams_parser.ml:59
 msgid "%s is not a Simple Streams (index) v1.0 JSON file (format: %s)"
-msgstr "%s nav Simple Streams (index) v1.0 JSON fails (formāts: %s)"
+msgstr "%s nav Simple Streams (index) v1.0 JSON datne (formāts: %s)"
 
 #: builder/simplestreams_parser.ml:78
 msgid "%s is not a Simple Streams (products) v1.0 JSON file (format: %s)"
-msgstr "%s nav Simple Streams (products) v1.0 JSON fails (formāts: %s)"
+msgstr "%s nav Simple Streams (products) v1.0 JSON datne (formāts: %s)"
 
 #: common/mlcustomize/customize_run.ml:191
 msgid "%s is not a regular file in the guest"
-msgstr "%s viesī nav parasts fails"
+msgstr "%s viesī nav parasta datne"
 
 #: common/mltools/tools_utils.ml:235 common/mltools/tools_utils.ml:203
 msgid "%s: %s"
@@ -143,7 +143,7 @@ msgid ""
 "but that could destroy any data on this partition.  (This error came from "
 "‘%s’ option on the command line.)"
 msgstr ""
-"%s: Šis nodalījums satur %s failu sistēmu, kas tiks sabojāta, ja to "
+"%s: Šis nodalījums satur %s datņu sistēmu, kas tiks sabojāta, ja to "
 "samazinās zem %Ld baitiem (lietotājs lūdza to samazināt līdz %Ld baitiem).  "
 "Ja vēlaties šo nodalījumu samazināt, jāizmanto opcija „--resize-force”, bet "
 "tā var iznīcināt visus šī nodalījuma datus.  (Šī kļūda radās no komandrindas "
@@ -229,7 +229,7 @@ msgstr "%s: saspiešanas dēļ nevar noteikt %s virtuālo izmēru"
 
 #: common/mlcustomize/inject_virtio_win.ml:98
 msgid "%s: cannot open virtio-win ISO file: %s"
-msgstr "%s: nevar atvērt virtio-win ISO failu: %s"
+msgstr "%s: nevar atvērt virtio-win ISO datni: %s"
 
 #: builder/index_parser.ml:184
 msgid "%s: cannot parse ‘compressed_size’ field for ‘%s’\n"
@@ -249,7 +249,7 @@ msgstr "%s: nevar parsēt lauku „size” vienumam „%s”\n"
 
 #: builder/index_parser.ml:261
 msgid "%s: cannot use a URI (‘%s’) in the index file\n"
-msgstr "%s: indeksa failā nevar izmantot URI („%s”)\n"
+msgstr "%s: indeksa datnē nevar izmantot URI („%s”)\n"
 
 #: common/mlcustomize/customize_run.ml:66
 msgid "%s: command exited with an error"
@@ -321,7 +321,7 @@ msgstr ""
 
 #: resize/resize.ml:421 resize/resize.ml:418
 msgid "%s: file is too small to be a disk image (%Ld bytes)"
-msgstr "%s: fails ir pārāk mazs, lai būtu diska attēls (%Ld baiti)"
+msgstr "%s: datne ir pārāk maza, lai būtu diska attēls (%Ld baiti)"
 
 #: builder/index_parser.ml:81
 msgid "%s: index is corrupt: %s: field ‘%s[%s]’ appears two or more times\n"
@@ -403,7 +403,7 @@ msgstr ""
 
 #: resize/resize.ml:551
 msgid "%s: partition size %Ld < filesystem size %Ld"
-msgstr "%s: nodalījuma izmērs %Ld < failu sistēmas izmērs %Ld"
+msgstr "%s: nodalījuma izmērs %Ld < datņu sistēmas izmērs %Ld"
 
 #: resize/resize.ml:546
 msgid "%s: partition size %Ld < physical volume size %Ld"
@@ -499,11 +499,11 @@ msgstr "%s: brīdinājums: %s"
 
 #: builder/index_parser.ml:265
 msgid "%s: you must use relative paths (not ‘%s’) in the index file\n"
-msgstr "%s: indeksa failā jāizmanto relatīvi ceļi (nevis „%s”)\n"
+msgstr "%s: indeksa datnē jāizmanto relatīvi ceļi (nevis „%s”)\n"
 
 #: builder/index_parser.ml:257
 msgid "%s: zero length path in the index file\n"
-msgstr "%s: indeksa failā nulles garuma ceļš\n"
+msgstr "%s: indeksa datnē nulles garuma ceļš\n"
 
 #. common/mlcustomize/customize_cmdline.ml:272
 #: common/mlcustomize/customize_cmdline.ml:381
@@ -629,25 +629,24 @@ msgstr "opcija --shrink norādīta vairāk nekā vienu reizi"
 msgid ""
 "--tmp parameter must point to a directory, block device or prebuilt file"
 msgstr ""
-"parametram --tmp jānorāda uz direktoriju, bloku ierīci vai iepriekš "
-"sagatavotu failu"
+"parametram --tmp jānorāda uz mapi, bloku ierīci vai iepriekš sagatavotu datni"
 
 #: sparsify/copying.ml:86
 msgid "--tmp prebuilt:file: %s: file does not exist"
-msgstr "--tmp prebuilt:file: %s: fails neeksistē"
+msgstr "--tmp prebuilt:file: %s: datne neeksistē"
 
 #: sparsify/copying.ml:91
 msgid "--tmp prebuilt:file: %s: file does not have backing file"
-msgstr "--tmp prebuilt:file: %s: failam nav atbalsta faila"
+msgstr "--tmp prebuilt:file: %s: datnei nav atbalsta datnes"
 
 #: sparsify/copying.ml:89
 msgid "--tmp prebuilt:file: %s: file format is not qcow2"
-msgstr "--tmp prebuilt:file: %s: faila formāts nav qcow2"
+msgstr "--tmp prebuilt:file: %s: datnes formāts nav qcow2"
 
 #. customize/customize_main.ml:77
 #: sysprep/main.ml:126 get-kernel/get_kernel.ml:57 drivers/drivers.ml:50
 msgid "Add disk image file"
-msgstr "Pievienot diska attēla failu"
+msgstr "Pievienot diska attēla datni"
 
 #: common/mlcustomize/customize_cmdline.ml:319
 msgid "Add package(s) to install"
@@ -679,7 +678,7 @@ msgstr "Jau eksistē attēls ar id %s un arhitektūru %s"
 
 #: common/mlcustomize/customize_cmdline.ml:189
 msgid "Append line(s) to the file"
-msgstr "Pievienot failam rindu(-as)"
+msgstr "Pievienot datnei rindu(-as)"
 
 #: common/mlcustomize/customize_run.ml:142
 msgid "Appending line to %s"
@@ -711,7 +710,7 @@ msgstr ""
 
 #: resize/resize.ml:216
 msgid "Behaviour on expand unknown filesystems (default: warn)"
-msgstr "Rīcība, paplašinot nezināmas failu sistēmas (noklusējums: warn)"
+msgstr "Rīcība, paplašinot nezināmas datņu sistēmas (noklusējums: warn)"
 
 #: sysprep/sysprep_operation_user_account.ml:105
 msgid ""
@@ -721,7 +720,7 @@ msgid ""
 "See the I<--remove-user-accounts> parameter for a way to specify\n"
 "how to remove only some users, or to not remove some others."
 msgstr ""
-"Pēc noklusējuma noņemt visus lietotāju kontus un to mājas direktorijas.\n"
+"Pēc noklusējuma noņemt visus lietotāju kontus un to mājas mapes.\n"
 "Konts \"root\" netiek noņemts.\n"
 "\n"
 "Kā norādīt, lai noņem tikai dažus lietotājus vai nenoņem dažus citus,\n"
@@ -729,7 +728,7 @@ msgstr ""
 
 #: sysprep/sysprep_operation_user_account.ml:83
 msgid "Cannot get the home directory for %s"
-msgstr "Nevar iegūt %s mājas direktoriju"
+msgstr "Nevar iegūt %s mājas mapi"
 
 #: sysprep/sysprep_operation_lvm_uuids.ml:84
 msgid "Change LVM2 PV and VG UUIDs"
@@ -737,15 +736,15 @@ msgstr "Mainīt LVM2 PV un VG UUID"
 
 #: sysprep/sysprep_operation_fs_uuids.ml:48
 msgid "Change filesystem UUIDs"
-msgstr "Mainīt failu sistēmu UUID"
+msgstr "Mainīt datņu sistēmu UUID"
 
 #: common/mlcustomize/customize_cmdline.ml:211
 msgid "Change the owner user and group ID of a file or directory"
-msgstr "Mainīt faila vai direktorijas īpašnieka lietotāja un grupas ID"
+msgstr "Mainīt datnes vai mapes īpašnieka lietotāja un grupas ID"
 
 #: common/mlcustomize/customize_cmdline.ml:200
 msgid "Change the permissions of a file"
-msgstr "Mainīt faila atļaujas"
+msgstr "Mainīt datnes atļaujas"
 
 #: common/mlcustomize/customize_run.ml:160
 msgid "Changing owner of %s to %d:%d"
@@ -793,15 +792,15 @@ msgstr "Pārveido uz %s"
 
 #: common/mlcustomize/customize_cmdline.ml:233
 msgid "Copy files in disk image"
-msgstr "Kopēt failus diska attēlā"
+msgstr "Kopēt datnes diska attēlā"
 
 #: common/mlcustomize/customize_cmdline.ml:422
 msgid "Copy local files or directories from a tarball into image"
-msgstr "Kopēt lokālus failus vai direktorijas no tar arhīva attēlā"
+msgstr "Kopēt lokālas datnes vai mapes no tar arhīva attēlā"
 
 #: common/mlcustomize/customize_cmdline.ml:244
 msgid "Copy local files or directories into image"
-msgstr "Kopēt lokālus failus vai direktorijas attēlā"
+msgstr "Kopēt lokālas datnes vai mapes attēlā"
 
 #: builder/builder.ml:642
 msgid "Copying"
@@ -821,7 +820,7 @@ msgstr "Kopē: %s uz %s"
 
 #: common/mlcustomize/customize_cmdline.ml:336
 msgid "Create a directory"
-msgstr "Izveidot direktoriju"
+msgstr "Izveidot mapi"
 
 #: sparsify/copying.ml:152
 msgid "Create overlay device %s to protect source disk"
@@ -829,7 +828,7 @@ msgstr "Izveidot pārklājuma ierīci %s avota diska aizsardzībai"
 
 #: sparsify/copying.ml:150
 msgid "Create overlay file in %s to protect source disk"
-msgstr "Izveidot pārklājuma failu %s avota diska aizsardzībai"
+msgstr "Izveidot pārklājuma datni %s avota diska aizsardzībai"
 
 #: common/mlcustomize/customize_cmdline.ml:330
 msgid "Create symbolic links"
@@ -846,7 +845,7 @@ msgid ""
 "locations won't have the bash history removed."
 msgstr ""
 "Pašlaik tiek meklēts tikai C</root> un C</home/*>\n"
-"mājas direktorijās, tāpēc lietotājiem ar mājas direktorijām citās\n"
+"mājas mapēs, tāpēc lietotājiem ar mājas mapēm citās\n"
 "vietās bash vēsture netiks noņemta."
 
 #: sysprep/sysprep_operation_ssh_userdir.ml:42
@@ -856,8 +855,8 @@ msgid ""
 "locations won't have the ssh files removed."
 msgstr ""
 "Pašlaik tiek meklēts tikai C</root> un C</home/*>\n"
-"mājas direktorijās, tāpēc lietotājiem ar mājas direktorijām citās\n"
-"vietās ssh faili netiks noņemti."
+"mājas mapēs, tāpēc lietotājiem ar mājas mapēm citās\n"
+"vietās ssh datnes netiks noņemtas."
 
 #: sysprep/sysprep_operation_zsh_history.ml:42
 msgid ""
@@ -866,7 +865,7 @@ msgid ""
 "locations won't have the zsh history removed."
 msgstr ""
 "Pašlaik tiek meklēts tikai C</root> un C</home/*>\n"
-"mājas direktorijās, tāpēc lietotājiem ar mājas direktorijām citās\n"
+"mājas mapēs, tāpēc lietotājiem ar mājas mapēm citās\n"
 "vietās zsh vēsture netiks noņemta."
 
 #: sysprep/sysprep_operation_customize.ml:43
@@ -879,7 +878,7 @@ msgid ""
 "for installing packages, editing files and so on."
 msgstr ""
 "Pielāgot viesi, norādot L<virt-customize(1)> opcijas\n"
-"pakotņu instalēšanai, failu rediģēšanai u. tml."
+"pakotņu instalēšanai, datņu rediģēšanai u. tml."
 
 #. common/mlcustomize/customize_cmdline.ml:335
 #: common/mlcustomize/customize_cmdline.ml:525
@@ -892,7 +891,7 @@ msgstr "Atlikt SELinux pārmarķēšanu līdz sāknēšanai"
 
 #: common/mlcustomize/customize_cmdline.ml:250
 msgid "Delete a file or directory"
-msgstr "Dzēst failu vai direktoriju"
+msgstr "Dzēst datni vai mapi"
 
 #: resize/resize.ml:201
 msgid "Delete partition"
@@ -944,11 +943,11 @@ msgstr "Parādīt versiju un iziet"
 
 #: builder/cmdline.ml:164
 msgid "Do not fsync output file on exit"
-msgstr "Neizpildīt izvades faila fsync, izejot"
+msgstr "Neizpildīt izvades datnes fsync, izejot"
 
 #: common/mlcustomize/customize_cmdline.ml:507
 msgid "Do not relabel files with correct SELinux labels"
-msgstr "Nepārmarķēt failus ar pareizām SELinux etiķetēm"
+msgstr "Nepārmarķēt datnes ar pareizām SELinux etiķetēm"
 
 #: builder/cmdline.ml:166
 msgid "Do not warn if writing to a partition"
@@ -968,7 +967,7 @@ msgstr "Neveidot papildu nodalījumu"
 
 #: builder/cmdline.ml:143
 msgid "Don’t delete output file on failure"
-msgstr "Kļūmes gadījumā nedzēst izvades failu"
+msgstr "Kļūmes gadījumā nedzēst izvades datni"
 
 #: resize/resize.ml:203
 msgid "Don’t expand content"
@@ -1000,7 +999,7 @@ msgstr "Lejupielādē: %s"
 
 #: common/mlcustomize/customize_cmdline.ml:261
 msgid "Edit file using Perl expression"
-msgstr "Rediģēt failu ar Perl izteiksmi"
+msgstr "Rediģēt datni ar Perl izteiksmi"
 
 #: common/mlcustomize/customize_run.ml:185
 msgid "Editing: %s"
@@ -1048,7 +1047,7 @@ msgstr "Pārbauda viesi ..."
 
 #: common/mlcustomize/customize_cmdline.ml:528
 msgid "Exclude directories from SELinux relabelling"
-msgstr "Izslēgt direktorijas no SELinux pārmarķēšanas"
+msgstr "Izslēgt mapes no SELinux pārmarķēšanas"
 
 #: resize/resize.ml:207
 msgid "Expand logical volume"
@@ -1082,33 +1081,31 @@ msgstr "Izvelk datus no attēla..."
 #. common/mlcustomize/customize_cmdline.ml:387
 #: common/mlcustomize/customize_cmdline.ml:439
 msgid "FILE"
-msgstr "FAILS"
+msgstr "DATNE"
 
 #: common/mlcustomize/customize_cmdline.ml:480
 msgid "FILE:CONTENT"
-msgstr "FAILS:SATURS"
+msgstr "DATNE:SATURS"
 
 #: common/mlcustomize/customize_cmdline.ml:469
 msgid "FILE:DEST"
-msgstr "FAILS:MĒRĶIS"
+msgstr "DATNE:MĒRĶIS"
 
 #: common/mlcustomize/customize_cmdline.ml:256
 msgid "FILE:EXPR"
-msgstr "FAILS:IZTEIKSME"
+msgstr "DATNE:IZTEIKSME"
 
 #: common/mlcustomize/customize_cmdline.ml:184
 msgid "FILE:LINE"
-msgstr "FAILS:RINDA"
+msgstr "DATNE:RINDA"
 
 #: common/mlcustomize/customize_cmdline.ml:394
-#, fuzzy
-#| msgid "FILENAME"
 msgid "FILE:NAME:VALUE"
-msgstr "FAILA_NOSAUKUMS"
+msgstr "DATNE:NOSAUKUMS:VĒRTĪBA"
 
 #: common/mlcustomize/customize_cmdline.ml:217
 msgid "FILENAME"
-msgstr "FAILA_NOSAUKUMS"
+msgstr "DATNES_NOSAUKUMS"
 
 #: resize/resize.ml:1094
 msgid ""
@@ -1157,7 +1154,7 @@ msgid ""
 "this is removed from C<ifcfg-*> files."
 msgstr ""
 "Fedora un Red Hat Enterprise Linux\n"
-"šis tiek noņemts no failiem C<ifcfg-*>."
+"šis tiek noņemts no datnēm C<ifcfg-*>."
 
 #: sysprep/sysprep_operation_flag_reconfiguration.ml:36
 msgid ""
@@ -1165,7 +1162,7 @@ msgid ""
 "the first boot to interactively query the user for settings such\n"
 "as the root password and timezone."
 msgstr ""
-"Linux viesos šis izpilda touch failam C</.unconfigured>, kā rezultātā\n"
+"Linux viesos šis izpilda touch datnei C</.unconfigured>, kā rezultātā\n"
 "pirmajā sāknēšanā lietotājam interaktīvi tiek vaicāti iestatījumi,\n"
 "piemēram, root parole un laika josla."
 
@@ -1200,7 +1197,7 @@ msgstr "Brīvā vieta"
 
 #: builder/list_entries.ml:76
 msgid "Full name:"
-msgstr "Pilnais vārds:"
+msgstr "Pilns vārds:"
 
 #: builder/sigchecker.ml:114
 msgid ""
@@ -1226,7 +1223,7 @@ msgid ""
 "- Delete the cache: virt-builder --delete-cache\n"
 "- Check no one has tampered with the website or your network!"
 msgstr ""
-"GPG kļūme: neizdevās pārbaudīt faila digitālo parakstu\n"
+"GPG kļūme: neizdevās pārbaudīt datnes digitālo parakstu\n"
 "Mēģiniet:\n"
 " - Izmantot opciju „-v” un meklēt iepriekšējos kļūdu ziņojumus.\n"
 "- Izdzēst kešatmiņu: virt-builder --delete-cache\n"
@@ -1262,7 +1259,7 @@ msgstr ""
 
 #: sparsify/cmdline.ml:72
 msgid "Ignore filesystem"
-msgstr "Ignorēt failu sistēmu"
+msgstr "Ignorēt datņu sistēmu"
 
 #: resize/resize.ml:206
 msgid "Ignore partition"
@@ -1270,8 +1267,7 @@ msgstr "Ignorēt nodalījumu"
 
 #: sysprep/sysprep_operation_ca_certificates.ml:56
 msgid "In case any certificate is removed, the system CA store is updated."
-msgstr ""
-"Ja kāds sertifikāts tiek noņemts, tiek atjaunināta sistēmas CA krātuve."
+msgstr "Ja tiek noņemts kāds sertifikāts, sistēmas CA krātuve tiek atjaunināta."
 
 #: common/mlcustomize/customize_cmdline.ml:411
 msgid "Inject a public key into the guest"
@@ -1311,7 +1307,7 @@ msgstr "Atslēga: %s\n"
 
 #: common/mlcustomize/customize_cmdline.ml:239
 msgid "LOCALPATH:REMOTEDIR"
-msgstr "LOKĀLAIS_CEĻŠ:ATTĀLĀ_DIREKTORIJA"
+msgstr "LOKĀLAIS_CEĻŠ:ATTĀLĀ_MAPE"
 
 #: common/mlcustomize/customize_run.ml:260
 msgid "Linking: %s -> %s"
@@ -1337,7 +1333,7 @@ msgstr "Padarīt izvadi mašīnlasāmu"
 
 #: common/mlcustomize/customize_run.ml:265
 msgid "Making directory: %s"
-msgstr "Veido direktoriju: %s"
+msgstr "Veido mapi: %s"
 
 #: builder/list_entries.ml:78
 msgid "Minimum/default size:"
@@ -1353,11 +1349,11 @@ msgstr "Montēšanas punkts resursdatorā"
 
 #: common/mlcustomize/customize_cmdline.ml:347
 msgid "Move files in disk image"
-msgstr "Pārvietot failus diska attēlā"
+msgstr "Pārvietot datnes diska attēlā"
 
 #: builder/repository_main.ml:575
 msgid "Moving files to final destination"
-msgstr "Pārvieto failus uz galamērķi"
+msgstr "Pārvieto datnes uz mērķi"
 
 #: common/mlcustomize/customize_run.ml:269
 msgid "Moving: %s -> %s"
@@ -1409,7 +1405,7 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
-"Linux sistēmā tiek noņemti šādi faili:\n"
+"Linux sistēmā tiek noņemtas šādas datnes:\n"
 "\n"
 "%s"
 
@@ -1418,8 +1414,8 @@ msgid ""
 "On guests and filesystem types where this is supported,\n"
 "new random UUIDs are generated and assigned to filesystems."
 msgstr ""
-"Viesos un failu sistēmu tipos, kur tas tiek atbalstīts,\n"
-"tiek ģenerēti jauni nejauši UUID un piešķirti failu sistēmām."
+"Viesos un datņu sistēmu tipos, kur tas tiek atbalstīts,\n"
+"tiek ģenerēti jauni nejauši UUID un piešķirti datņu sistēmām."
 
 #: common/mlcustomize/firstboot.ml:268
 msgid ""
@@ -1433,7 +1429,7 @@ msgstr ""
 
 #: common/mlcustomize/customize_cmdline.ml:534
 msgid "Only relabel FHS directories"
-msgstr "Pārmarķēt tikai FHS direktorijas"
+msgstr "Pārmarķēt tikai FHS mapes"
 
 #: builder/builder.ml:721
 msgid "Opening the new disk"
@@ -1441,11 +1437,11 @@ msgstr "Atver jauno disku"
 
 #: get-kernel/get_kernel.ml:62
 msgid "Output directory"
-msgstr "Izvades direktorija"
+msgstr "Izvades mape"
 
 #: builder/builder.ml:781
 msgid "Output file"
-msgstr "Izvades fails"
+msgstr "Izvades datne"
 
 #: builder/builder.ml:783
 msgid "Output format"
@@ -1466,7 +1462,7 @@ msgstr "PATH"
 
 #: common/mlcustomize/customize_cmdline.ml:195
 msgid "PERMISSIONS:FILE"
-msgstr "ATĻAUJAS:FAILS"
+msgstr "ATĻAUJAS:DATNE"
 
 #. common/mlcustomize/customize_cmdline.ml:314
 #. common/mlcustomize/customize_cmdline.ml:279
@@ -1496,7 +1492,7 @@ msgstr "Plāno, kā uzbūvēt šo attēlu"
 
 #: get-kernel/get_kernel.ml:64
 msgid "Prefix for files"
-msgstr "Failu priedēklis"
+msgstr "Datņu priedēklis"
 
 #: builder/repository_main.ml:186
 msgid "Preparing %s"
@@ -1508,7 +1504,7 @@ msgstr "Izvadīt informāciju par veidņu kešatmiņu"
 
 #: common/mlcustomize/customize_cmdline.ml:222
 msgid "Read customize commands from file"
-msgstr "Nolasīt pielāgošanas komandas no faila"
+msgstr "Nolasīt pielāgošanas komandas no datnes"
 
 #: common/mltools/tools_utils.ml:429
 msgid "Read passphrases from stdin"
@@ -1516,7 +1512,7 @@ msgstr "Nolasīt paroles frāzes no stdin"
 
 #: common/mlcustomize/customize_cmdline.ml:446
 msgid "Recursively truncate all files in directory"
-msgstr "Rekursīvi saīsināt visus direktorijas failus"
+msgstr "Rekursīvi saīsināt visas mapes datnes"
 
 #: common/mlcustomize/customize_run.ml:307
 msgid "Recursively truncating: %s"
@@ -1524,11 +1520,11 @@ msgstr "Rekursīvi saīsina: %s"
 
 #: sysprep/sysprep_operation_ssh_userdir.ml:38
 msgid "Remove \".ssh\" directories in the guest"
-msgstr "Noņemt viesī direktorijas \".ssh\""
+msgstr "Noņemt viesī mapes \".ssh\""
 
 #: sysprep/sysprep_operation_passwd_backups.ml:46
 msgid "Remove /etc/passwd- and similar backup files"
-msgstr "Noņemt /etc/passwd- un līdzīgus rezerves failus"
+msgstr "Noņemt /etc/passwd- un līdzīgas rezerves datnes"
 
 #: sysprep/sysprep_operation_ca_certificates.ml:55
 msgid "Remove CA certificates in the guest"
@@ -1560,7 +1556,7 @@ msgstr "Noņemt viesī Kerberos datus"
 
 #: sysprep/sysprep_operation_lvm_system_devices.ml:34
 msgid "Remove LVM2 system.devices file"
-msgstr "Noņemt LVM2 failu system.devices"
+msgstr "Noņemt LVM2 datņu system.devices"
 
 #: sysprep/sysprep_operation_ipa_client.ml:58
 msgid ""
@@ -1570,7 +1566,8 @@ msgid ""
 "\n"
 "This operation does not run C<ipa-client>."
 msgstr ""
-"Noņemt visus failus, kas saistīti ar IPA (Identity, Policy, Audit) sistēmu.\n"
+"Noņemt visas datnes, kas saistītas ar IPA (Identity, Policy, Audit) "
+"sistēmu.\n"
 "Tādējādi viesis faktiski tiek izrakstīts no IPA servera, ar to\n"
 "nesazinoties.\n"
 "\n"
@@ -1582,27 +1579,27 @@ msgstr "Noņemt viesī blkid tabulu"
 
 #: sysprep/sysprep_operation_backup_files.ml:81
 msgid "Remove editor backup files from the guest"
-msgstr "Noņemt no viesa redaktoru rezerves failus"
+msgstr "Noņemt no viesa redaktoru rezerves datnes"
 
 #: sysprep/sysprep_operation_mail_spool.ml:36
 msgid "Remove email from the local mail spool directory"
-msgstr "Noņemt e-pastu no lokālās pasta rindas direktorijas"
+msgstr "Noņemt e-pastu no lokālās pasta rindas mapes"
 
 #: sysprep/sysprep_operation_rpm_db.ml:38
 msgid "Remove host-specific RPM database files"
-msgstr "Noņemt resursdatoram specifiskos RPM datubāzes failus"
+msgstr "Noņemt resursdatoram specifiskās RPM datubāzes datnes"
 
 #: sysprep/sysprep_operation_rpm_db.ml:39
 msgid ""
 "Remove host-specific RPM database files and locks.  RPM will\n"
 "recreate these files automatically if needed."
 msgstr ""
-"Noņemt resursdatoram specifiskos RPM datubāzes failus un bloķējumus.  RPM\n"
-"šos failus vajadzības gadījumā izveidos automātiski no jauna."
+"Noņemt resursdatoram specifiskās RPM datubāzes datnes un bloķējumus.  RPM\n"
+"šīs datnes vajadzības gadījumā izveidos automātiski no jauna."
 
 #: sysprep/sysprep_operation_logfiles.ml:147
 msgid "Remove many log files from the guest"
-msgstr "Noņemt no viesa daudzus žurnāla failus"
+msgstr "Noņemt no viesa daudzas žurnāla datnes"
 
 #: sysprep/sysprep_operation_package_manager_cache.ml:46
 msgid "Remove package manager cache"
@@ -1614,24 +1611,23 @@ msgstr "Noņemt sistēmas lokālos NetworkManager savienojumu profilus (keyfiles
 
 #: sysprep/sysprep_operation_tmp_files.ml:50
 msgid "Remove temporary files"
-msgstr "Noņemt pagaidu failus"
+msgstr "Noņemt pagaidu datnes"
 
 #: sysprep/sysprep_operation_ssh_userdir.ml:39
 msgid ""
 "Remove the C<.ssh> directory of user \"root\" and any other\n"
 "users who have a C<.ssh> directory in their home directory."
 msgstr ""
-"Noņemt lietotāja \"root\" un visu citu lietotāju direktoriju C<.ssh>, kuru "
-"mājas\n"
-"direktorijā ir direktorija C<.ssh>."
+"Noņemt lietotāja \"root\" un visu citu lietotāju mapi C<.ssh>, kuru mājas\n"
+"mapē ir mape C<.ssh>."
 
 #: sysprep/sysprep_operation_ipa_client.ml:57
 msgid "Remove the IPA files"
-msgstr "Noņemt IPA failus"
+msgstr "Noņemt IPA datnes"
 
 #: sysprep/sysprep_operation_kerberos_hostkeytab.ml:34
 msgid "Remove the Kerberos host keytab file in the guest"
-msgstr "Noņemt viesī Kerberos resursdatora keytab failu"
+msgstr "Noņemt viesī Kerberos resursdatora keytab datni"
 
 #: sysprep/sysprep_operation_pam_data.ml:44
 msgid "Remove the PAM data in the guest"
@@ -1639,7 +1635,7 @@ msgstr "Noņemt viesī PAM datus"
 
 #: sysprep/sysprep_operation_rh_subscription_manager.ml:38
 msgid "Remove the RH subscription manager files"
-msgstr "Noņemt RH abonementu pārvaldnieka failus"
+msgstr "Noņemt RH abonementu pārvaldnieka datnes"
 
 #: sysprep/sysprep_operation_rhn_systemid.ml:38
 msgid "Remove the RHN system ID"
@@ -1675,7 +1671,7 @@ msgid ""
 "who have a C<.bash_history> file in their home directory."
 msgstr ""
 "Noņemt lietotāja \"root\" un visu citu lietotāju bash vēsturi, kuru mājas\n"
-"direktorijā ir fails C<.bash_history>."
+"mapē ir datne C<.bash_history>."
 
 #: sysprep/sysprep_operation_abrt_data.ml:37
 msgid "Remove the crash data generated by ABRT"
@@ -1687,15 +1683,15 @@ msgstr "Noņemt kexec-tools ģenerētos avāriju datus"
 
 #: sysprep/sysprep_operation_puppet_data_log.ml:44
 msgid "Remove the data and log files of puppet"
-msgstr "Noņemt puppet datu un žurnāla failus"
+msgstr "Noņemt puppet datu un žurnāla datnes"
 
 #: sysprep/sysprep_operation_samba_db_log.ml:45
 msgid "Remove the database and log files of Samba"
-msgstr "Noņemt Samba datubāzes un žurnāla failus"
+msgstr "Noņemt Samba datubāzes un žurnāla datnes"
 
 #: sysprep/sysprep_operation_sssd_db_log.ml:43
 msgid "Remove the database and log files of sssd"
-msgstr "Noņemt sssd datubāzes un žurnāla failus"
+msgstr "Noņemt sssd datubāzes un žurnāla datnes"
 
 #: sysprep/sysprep_operation_firewall_rules.ml:44
 msgid "Remove the firewall rules"
@@ -1707,7 +1703,7 @@ msgstr "Noņemt lokālās mašīnas ID"
 
 #: sysprep/sysprep_operation_pacct_log.ml:57
 msgid "Remove the process accounting log files"
-msgstr "Noņemt procesu uzskaites žurnāla failus"
+msgstr "Noņemt procesu uzskaites žurnāla datnes"
 
 #: sysprep/sysprep_operation_user_account.ml:104
 msgid "Remove the user accounts in the guest"
@@ -1715,7 +1711,7 @@ msgstr "Noņemt viesī lietotāju kontus"
 
 #: sysprep/sysprep_operation_utmp.ml:35
 msgid "Remove the utmp file"
-msgstr "Noņemt utmp failu"
+msgstr "Noņemt utmp datni"
 
 #: sysprep/sysprep_operation_yum_uuid.ml:34
 msgid "Remove the yum UUID"
@@ -1731,7 +1727,7 @@ msgid ""
 "who have a C<.zsh_history> file in their home directory."
 msgstr ""
 "Noņemt lietotāja \"root\" un visu citu lietotāju zsh vēsturi, kuru mājas\n"
-"direktorijā ir fails C<.zsh_history>."
+"mapē ir datne C<.zsh_history>."
 
 #: sysprep/sysprep_operation_udev_persistent_net.ml:35
 msgid "Remove udev persistent net rules"
@@ -1778,7 +1774,7 @@ msgstr "Maina izmēru (ar virt-resize), lai paplašinātu disku līdz %s"
 #: builder/builder.ml:694
 msgid "Resizing container (but not filesystems) to expand the disk to %s"
 msgstr ""
-"Maina konteinera (bet ne failu sistēmu) izmēru, lai paplašinātu disku līdz %s"
+"Maina konteinera (bet ne datņu sistēmu) izmēru, lai paplašinātu disku līdz %s"
 
 #: sysprep/sysprep_operation_script.ml:111
 msgid "Run arbitrary scripts against the guest"
@@ -1811,14 +1807,14 @@ msgid ""
 msgstr ""
 "Palaist viesim nosaukto C<SCRIPT> (čaulas skriptu vai programmu).\n"
 "Skripts var būt jebkura resursdatora programma.  Skripta\n"
-"pašreizējā direktorija būs viesa saknes direktorija.\n"
+"pašreizējā mape būs viesa saknes mape.\n"
 "\n"
 "B<Piezīme:> Ja skripts nav $PATH, jānorāda\n"
 "pilns absolūtais ceļš uz skriptu."
 
 #: common/mlcustomize/customize_cmdline.ml:434
 msgid "Run touch on a file"
-msgstr "Izpildīt touch failam"
+msgstr "Izpildīt touch datnei"
 
 #: common/mlcustomize/customize_run.ml:316
 msgid "Running touch: %s"
@@ -1870,15 +1866,15 @@ msgstr "Viesim palaižamais skripts vai programma"
 
 #: common/mlcustomize/customize_cmdline.ml:388
 msgid "Scrub a file"
-msgstr "Attīrīt failu"
+msgstr "Attīrīt datni"
 
 #: common/mlcustomize/customize_cmdline.ml:491
 msgid "Scrub build log file"
-msgstr "Attīrīt būvēšanas žurnāla failu"
+msgstr "Attīrīt būvēšanas žurnāla datni"
 
 #: common/mlcustomize/customize_run.ml:390
 msgid "Scrubbing the log file"
-msgstr "Attīra žurnāla failu"
+msgstr "Attīra žurnāla datni"
 
 #: common/mlcustomize/customize_run.ml:284
 msgid "Scrubbing: %s"
@@ -1886,11 +1882,11 @@ msgstr "Attīra: %s"
 
 #: builder/repository_main.ml:52 builder/cmdline.ml:149
 msgid "Set GPG binary/command"
-msgstr "Iestatīt GPG bināro failu/komandu"
+msgstr "Iestatīt GPG bināro datni/komandu"
 
 #: common/mlcustomize/customize_cmdline.ml:399
 msgid "Set an extended attribute, including SELinux label"
-msgstr ""
+msgstr "Iestatīt paplašināto atribūtu, arī SELinux etiķeti"
 
 #: customize/customize_main.ml:80 builder/cmdline.ml:130
 msgid "Set attach disk format"
@@ -1898,7 +1894,7 @@ msgstr "Iestatīt pievienojamā diska formātu"
 
 #: builder/cmdline.ml:139
 msgid "Set curl binary/command"
-msgstr "Iestatīt curl bināro failu/komandu"
+msgstr "Iestatīt curl bināro datni/komandu"
 
 #: get-kernel/get_kernel.ml:58 drivers/drivers.ml:51
 msgid "Set disk sector size"
@@ -1906,7 +1902,7 @@ msgstr "Iestatīt diska sektora izmēru"
 
 #: common/mlcustomize/customize_run.ml:288
 msgid "Set extended attribute %s on %s"
-msgstr ""
+msgstr "Iestata paplašināto atribūtu %s datnei %s"
 
 #: sysprep/main.ml:133 customize/customize_main.ml:84
 msgid "Set format (default: auto)"
@@ -1940,7 +1936,7 @@ msgstr "Iestatīt izvades diska izmēru"
 
 #: builder/cmdline.ml:158
 msgid "Set output filename"
-msgstr "Iestatīt izvades faila nosaukumu"
+msgstr "Iestatīt izvades datnes nosaukumu"
 
 #: resize/resize.ml:198
 msgid "Set partition alignment (default: 128 sectors)"
@@ -1964,12 +1960,11 @@ msgstr "Iestatīt avota URL"
 
 #: builder/cmdline.ml:131
 msgid "Set template cache dir"
-msgstr "Iestatīt veidņu kešatmiņas direktoriju"
+msgstr "Iestatīt veidņu kešatmiņas mapi"
 
 #: sparsify/cmdline.ml:75
 msgid "Set temporary block device, directory or prebuilt file"
-msgstr ""
-"Iestatīt pagaidu bloku ierīci, direktoriju vai iepriekš sagatavotu failu"
+msgstr "Iestatīt pagaidu bloku ierīci, mapi vai iepriekš sagatavotu datni"
 
 #: common/mlcustomize/customize_cmdline.ml:428
 msgid "Set the default timezone"
@@ -1981,7 +1976,7 @@ msgstr "Iestatīt --list formātu (noklusējums: short)"
 
 #: common/mlcustomize/customize_cmdline.ml:290
 msgid "Set the hostname"
-msgstr "Resursdatora nosaukuma iestatīšana"
+msgstr "Iestatīt resursdatora nosaukumu"
 
 #: builder/cmdline.ml:127
 msgid "Set the output architecture"
@@ -2057,7 +2052,7 @@ msgstr "Norādīt LUKS atslēgu"
 
 #: common/mlcustomize/customize_cmdline.ml:417
 msgid "TARFILE:REMOTEDIR"
-msgstr "TAR_FAILS:ATTĀLĀ_DIREKTORIJA"
+msgstr "TAR_DATNE:ATTĀLĀ_MAPE"
 
 #: common/mlcustomize/customize_cmdline.ml:325
 msgid "TARGET:LINK[:LINK..]"
@@ -2103,11 +2098,11 @@ msgstr ""
 "programmas,\n"
 "kas tiks palaistas viesim.\n"
 "\n"
-"Skripts vai programma tiek palaista ar pašreizējo direktoriju, kas ir\n"
-"viesa saknes direktorija, tāpēc jāizmanto relatīvi ceļi.  Piemēram,\n"
+"Skripts vai programma tiek palaista ar pašreizējo mapi, kas ir\n"
+"viesa saknes mape, tāpēc jāizmanto relatīvi ceļi.  Piemēram,\n"
 "C<rm etc/resolv.conf> skriptā noņemtu Linux viesa\n"
-"DNS konfigurācijas failu, bet C<rm /etc/resolv.conf>\n"
-"(mēģinātu) noņemt resursdatora failu.\n"
+"DNS konfigurācijas datni, bet C<rm /etc/resolv.conf>\n"
+"(mēģinātu) noņemt resursdatora datni.\n"
 "\n"
 "Parasti tiek izmantots pagaidu viesa montēšanas punkts, bet\n"
 "konkrētu var izvēlēties ar parametru I<--scriptdir>.\n"
@@ -2153,13 +2148,13 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
-"No jebkuras vietas viesa failu sistēmā tiek noņemti šādi\n"
-"faili:\n"
+"No jebkuras vietas viesa datņu sistēmā tiek noņemtas šādas\n"
+"datnes:\n"
 "\n"
 "%s\n"
 "\n"
 "Linux un Unix operētājsistēmās tiks pārbaudītas tikai šādas\n"
-"failu sistēmas:\n"
+"datņu sistēmas:\n"
 "\n"
 "%s"
 
@@ -2187,8 +2182,8 @@ msgid ""
 "You need to ask the supplier of this file to fix it and upload a fixed "
 "version."
 msgstr ""
-"No „%s” lejupielādētais indeksa fails ir bojāts.\n"
-"Lūdziet šī faila piegādātājam to izlabot un augšupielādēt izlabotu versiju."
+"No „%s” lejupielādētā indeksa datne ir bojāta.\n"
+"Lūdziet šīs datnes piegādātājam to izlabot un augšupielādēt izlabotu versiju."
 
 #: sysprep/sysprep_operation_machine_id.ml:38
 msgid ""
@@ -2214,7 +2209,7 @@ msgid ""
 "If I<--scriptdir> is not specified then a temporary mountpoint\n"
 "will be created."
 msgstr ""
-"Montēšanas punkts (tukša direktorija resursdatorā), ko izmanto, kad\n"
+"Montēšanas punkts (tukša mape resursdatorā), ko izmanto, kad\n"
 "ir iespējota darbība C<script> un ar parametru(-iem) I<--script>\n"
 "ir norādīts viens vai vairāki skripti.\n"
 "\n"
@@ -2229,7 +2224,7 @@ msgid ""
 "log files if the process accounting is on."
 msgstr ""
 "Sistēmas mēroga procesu uzskaite saglabās datus pacct\n"
-"žurnāla failos, ja procesu uzskaite ir ieslēgta."
+"žurnāla datnēs, ja procesu uzskaite ir ieslēgta."
 
 #: sysprep/sysprep_operation_user_account.ml:133
 msgid ""
@@ -2311,8 +2306,8 @@ msgid ""
 "%!"
 msgstr ""
 "%s, iespējams, nav pietiekami daudz brīvas vietas.\n"
-"Iespējams, jāiestata TMPDIR, lai tas norādītu uz direktoriju ar vairāk "
-"brīvas vietas.\n"
+"Iespējams, jāiestata TMPDIR, lai tas norādītu uz mapi ar vairāk brīvas "
+"vietas.\n"
 "\n"
 "Maksimāli vajadzīgs: %s.  Brīvs: %s.  Var būt vajadzīgs vēl %s.\n"
 "\n"
@@ -2320,8 +2315,8 @@ msgstr ""
 "tik daudz brīvas vietas nebūs vajadzīgs.\n"
 "\n"
 "Šo brīdinājumu var ignorēt vai pārvērst par stingru kļūmi ar\n"
-"opciju --check-tmpdir=(ignore|continue|warn|fail).  Skatiet virt-"
-"sparsify(1).\n"
+"opciju --check-tmpdir=(ignore|continue|warn|fail).  Skatiet virt-sparsify(1)"
+".\n"
 "\n"
 "%!"
 
@@ -2331,7 +2326,7 @@ msgid ""
 "Linux distros it is stored in a ramdisk and hence not part of the\n"
 "virtual machine’s disk, but it was stored on disk in older distros."
 msgstr ""
-"Šis fails reģistrē, kas pašlaik ir pieteicies datorā.  Mūsdienu\n"
+"Šī datne reģistrē, kas pašlaik ir pieteicies datorā.  Mūsdienu\n"
 "Linux distribūcijās tas glabājas ramdiskā un tāpēc nav\n"
 "virtuālās mašīnas diska daļa, bet vecākās distribūcijās tas glabājās diskā."
 
@@ -2353,7 +2348,7 @@ msgstr ""
 
 #: sysprep/sysprep_operation_tmp_files.ml:51
 msgid "This removes temporary files under C</tmp> and C</var/tmp>."
-msgstr "Tas noņem pagaidu failus zem C</tmp> un C</var/tmp>."
+msgstr "Tas noņem pagaidu datnes zem C</tmp> un C</var/tmp>."
 
 #: builder/builder.ml:784
 msgid "Total usable space"
@@ -2365,7 +2360,7 @@ msgstr "Apgriež %s"
 
 #: common/mlcustomize/customize_cmdline.ml:440
 msgid "Truncate a file to zero size"
-msgstr "Saīsināt failu līdz nulles izmēram"
+msgstr "Saīsināt datni līdz nulles izmēram"
 
 #: common/mlcustomize/customize_run.ml:303
 msgid "Truncating: %s"
@@ -2405,7 +2400,7 @@ msgstr "Atinstalē pakotnes: %s"
 
 #: common/mlcustomize/customize_run.ml:299
 msgid "Unpack tar file: %s to %s"
-msgstr "Izpako tar failu: %s uz %s"
+msgstr "Izpako tar datni: %s uz %s"
 
 #: common/mlcustomize/customize_cmdline.ml:463
 msgid "Update packages"
@@ -2417,7 +2412,7 @@ msgstr "Atjaunina pakotnes"
 
 #: common/mlcustomize/customize_cmdline.ml:474
 msgid "Upload local file to destination"
-msgstr "Augšupielādēt lokālu failu mērķī"
+msgstr "Augšupielādēt lokālu datni mērķī"
 
 #: common/mlcustomize/customize_run.ml:330
 msgid "Uploading: %s to %s"
@@ -2429,7 +2424,7 @@ msgstr "Izmantot ANSI krāsu secības arī tad, ja nav tty"
 
 #: get-kernel/get_kernel.ml:63
 msgid "Use unversioned names for files"
-msgstr "Izmantot failiem nosaukumus bez versijām"
+msgstr "Izmantot datnēm nosaukumus bez versijām"
 
 #: sysprep/sysprep_operation_user_account.ml:131
 msgid "Users to keep"
@@ -2441,7 +2436,7 @@ msgstr "Noņemamie lietotāji"
 
 #: sparsify/copying.ml:154
 msgid "Using prebuilt file %s as overlay"
-msgstr "Kā pārklājumu izmanto iepriekš sagatavoto failu %s"
+msgstr "Kā pārklājumu izmanto iepriekš sagatavoto datni %s"
 
 #: common/mltools/tools_utils.ml:396
 msgid "Wrap log messages even if not tty"
@@ -2449,7 +2444,7 @@ msgstr "Aplauzt žurnāla ziņojumus arī tad, ja nav tty"
 
 #: common/mlcustomize/customize_cmdline.ml:485
 msgid "Write file"
-msgstr "Ierakstīt failu"
+msgstr "Ierakstīt datni"
 
 #: common/mlcustomize/customize_run.ml:355
 msgid "Writing: %s"
@@ -2481,7 +2476,7 @@ msgstr ""
 
 #: sparsify/cmdline.ml:76
 msgid "Zero filesystem"
-msgstr "Nullēt failu sistēmu"
+msgstr "Nullēt datņu sistēmu"
 
 #: sparsify/in_place.ml:92 sparsify/copying.ml:250
 msgid "Zeroing %s"
@@ -2493,7 +2488,7 @@ msgstr "līdzinājums nevar būt < 1"
 
 #: common/mlcustomize/append_line.ml:44
 msgid "append_line: %s is not a file"
-msgstr "append_line: %s nav fails"
+msgstr "append_line: %s nav datne"
 
 #: sparsify/cmdline.ml:75
 msgid "block|dir|prebuilt:file"
@@ -2509,7 +2504,7 @@ msgstr "kešatmiņa %s: %s"
 
 #: builder/cache.ml:54
 msgid "cache directory: %s\n"
-msgstr "kešatmiņas direktorija: %s\n"
+msgstr "kešatmiņas mape: %s\n"
 
 #: builder/cache.ml:60
 msgid "cached"
@@ -2543,7 +2538,7 @@ msgstr "nevar izvadīt uz rakstzīmju ierīci vai /dev/null"
 
 #: sysprep/sysprep_operation_fs_uuids.ml:39
 msgid "cannot set random UUID on filesystem %s type %s: %s"
-msgstr "nevar iestatīt nejaušu UUID failu sistēmai %s ar tipu %s: %s"
+msgstr "nevar iestatīt nejaušu UUID datņu sistēmai %s ar tipu %s: %s"
 
 #: common/mlcustomize/guest_packages.ml:29
 msgid ""
@@ -2569,7 +2564,7 @@ msgstr ""
 
 #: common/mlcustomize/customize_cmdline.ml:554
 msgid "command '%s' cannot be used in command files, see the man page"
-msgstr "komandu „%s” nevar izmantot komandu failos, skatiet rokasgrāmatas lapu"
+msgstr "komandu „%s” nevar izmantot komandu datnēs, skatiet rokasgrāmatas lapu"
 
 #: common/mlcustomize/customize_cmdline.ml:571
 msgid "command '%s' not valid, see the man page"
@@ -2597,7 +2592,7 @@ msgstr "neizdevās atrast sāknētāja montēšanas punktu (%s): %s"
 
 #: builder/builder.ml:142
 msgid "could not find cache directory. Is $HOME set?"
-msgstr "neizdevās atrast kešatmiņas direktoriju. Vai $HOME ir iestatīts?"
+msgstr "neizdevās atrast kešatmiņas mapi. Vai $HOME ir iestatīts?"
 
 #: common/mldrivers/windows_drivers.ml:91
 msgid ""
@@ -2639,7 +2634,7 @@ msgid ""
 "output will not be sent to the serial port, but otherwise should be "
 "harmless.  Original error message: %s"
 msgstr ""
-"neizdevās atkārtoti uzbūvēt grub2 konfigurācijas failu (%s).  Tas var "
+"neizdevās atkārtoti uzbūvēt grub2 konfigurācijas datni (%s).  Tas var "
 "nozīmēt, ka grub izvade netiks sūtīta uz seriālo portu, bet citādi tam "
 "vajadzētu būt nekaitīgam.  Sākotnējais kļūdas ziņojums: %s"
 
@@ -2688,7 +2683,7 @@ msgstr "dir"
 
 #: get-kernel/get_kernel.ml:62
 msgid "directory"
-msgstr "direktorija"
+msgstr "mape"
 
 #: builder/builder.ml:182
 msgid "disabling the cache"
@@ -2709,11 +2704,11 @@ msgstr "domain"
 
 #: common/mldrivers/linux.ml:158
 msgid "don’t know how to find file owner using %s"
-msgstr "nav zināms, kā atrast faila īpašnieku, izmantojot %s"
+msgstr "nav zināms, kā atrast datnes īpašnieku, izmantojot %s"
 
 #: common/mldrivers/linux.ml:89
 msgid "don’t know how to get list of files from package using %s"
-msgstr "nav zināms, kā iegūt pakotnes failu sarakstu, izmantojot %s"
+msgstr "nav zināms, kā iegūt pakotnes datņu sarakstu, izmantojot %s"
 
 #: common/mltools/curl.ml:82
 msgid "downloading %s"
@@ -2780,7 +2775,7 @@ msgstr "neizdevās eksportēt GPG atslēgu %s"
 #: common/mldrivers/linux_bootloaders.ml:212
 msgid "failed to find grub2-mkconfig binary (but Grub2 was detected on guest)"
 msgstr ""
-"neizdevās atrast bināro failu grub2-mkconfig (bet viesī tika konstatēts "
+"neizdevās atrast bināro datni grub2-mkconfig (bet viesī tika konstatēts "
 "Grub2)"
 
 #: builder/repository_main.ml:563
@@ -2815,8 +2810,8 @@ msgid ""
 "firstboot: unknown version for old firstboot.service file %s (md5=%s), it "
 "will not be removed"
 msgstr ""
-"firstboot: nezināma vecā firstboot.service faila %s versija (md5=%s), tas "
-"netiks noņemts"
+"firstboot: nezināma vecā firstboot.service datnes %s versija (md5=%s), tā "
+"netiks noņemta"
 
 #. resize/resize.ml:210
 #. resize/resize.ml:205
@@ -2891,7 +2886,7 @@ msgstr ""
 
 #: builder/builder.ml:371
 msgid "input file (%s) has an unsupported type"
-msgstr "ievades failam (%s) ir neatbalstīts tips"
+msgstr "ievades datnei (%s) ir neatbalstīts tips"
 
 #: common/mltools/tools_utils.ml:250
 msgid "internal error: Not_found exception was thrown"
@@ -2953,7 +2948,7 @@ msgstr "kodols %s nav grub kokā %s"
 
 #: common/mltools/tools_utils.ml:547 common/mltools/tools_utils.ml:466
 msgid "killed by signal %d"
-msgstr "nogalināts ar signālu %d"
+msgstr "nobeigts ar signālu %d"
 
 #: common/mltools/tools_utils.ml:241
 msgid "libguestfs error: %s"
@@ -2961,7 +2956,7 @@ msgstr "libguestfs kļūda: %s"
 
 #: common/mlcustomize/customize_run.ml:49
 msgid "log file %s: %s (ignored)"
-msgstr "žurnāla fails %s: %s (ignorēts)"
+msgstr "žurnāla datne %s: %s (ignorēts)"
 
 #: resize/resize.ml:207
 msgid "lv"
@@ -2993,7 +2988,7 @@ msgstr "atslēgai „%s” ir vairāk nekā viena vērtība"
 
 #: builder/repository_main.ml:116
 msgid "moving file ‘%s’ to ‘%s’ failed"
-msgstr "faila „%s” pārvietošana uz „%s” neizdevās"
+msgstr "datnes „%s” pārvietošana uz „%s” neizdevās"
 
 #: common/mlcustomize/customize_run.ml:108
 msgid ""
@@ -3017,10 +3012,10 @@ msgid ""
 "signatures, use ’--no-check-signature’ but note that this may make you "
 "vulnerable to Man-In-The-Middle attacks."
 msgstr ""
-"netika atrasts GNU Privacy Guard (GnuPG, gpg) binārais fails.\n"
+"netika atrasts GNU Privacy Guard (GnuPG, gpg) binārā datne.\n"
 "\n"
 "Parakstu pārbaudei var instalēt gpg v1 vai v2.  Virt-builder $PATH meklē "
-"bināro failu ar nosaukumu „gpg2” vai „gpg”.  Bināro failu var norādīt arī ar "
+"bināro datni ar nosaukumu „gpg2” vai „gpg”.  Bināro datni var norādīt arī ar "
 "opciju „--gpg”.  Ja nevēlaties pārbaudīt parakstus, izmantojiet „--no-check-"
 "signature”, bet ņemiet vērā, ka tas var padarīt jūs neaizsargātu pret "
 "starpnieka (Man-In-The-Middle) uzbrukumiem."
@@ -3031,11 +3026,11 @@ msgstr "sāknētājs nav konstatēts"
 
 #: builder/builder.ml:256
 msgid "no cache directory"
-msgstr "nav kešatmiņas direktorijas"
+msgstr "nav kešatmiņas mapes"
 
 #: builder/builder.ml:249
 msgid "no cache directory\n"
-msgstr "nav kešatmiņas direktorijas\n"
+msgstr "nav kešatmiņas mapes\n"
 
 #: builder/builder.ml:749
 msgid ""
@@ -3154,7 +3149,7 @@ msgstr ""
 
 #: sparsify/cmdline.ml:150
 msgid "output ‘%s’ cannot be a character device, it must be a regular file"
-msgstr "izvade „%s” nevar būt rakstzīmju ierīce, tai jābūt parastam failam"
+msgstr "izvade „%s” nevar būt rakstzīmju ierīce, tai jābūt parastai datnei"
 
 #. resize/resize.ml:201
 #: resize/resize.ml:213 resize/resize.ml:206 resize/resize.ml:202
@@ -3234,7 +3229,7 @@ msgid ""
 "This should not happen and may indicate that virtio-win or virt-v2v is "
 "broken in some way.  Please report this as a bug with a full debug log."
 msgstr ""
-"virtio-win direktorijā vai ISO trūkst saknes direktorijas „/”.\n"
+"virtio-win mapē vai ISO trūkst saknes mapes „/”.\n"
 "\n"
 "Tam nevajadzētu notikt, un tas var norādīt, ka virtio-win vai virt-v2v ir "
 "kaut kā bojāts.  Lūdzu, ziņojiet par šo kļūdu, pievienojot pilnu "
@@ -3254,7 +3249,7 @@ msgstr "script: neizdevās (kods %d)"
 
 #: sysprep/sysprep_operation_script.ml:69
 msgid "script: killed by signal (%d)"
-msgstr "script: nogalināts ar signālu (%d)"
+msgstr "script: nobeigts ar signālu (%d)"
 
 #: resize/resize.ml:198
 msgid "sectors"
@@ -3317,11 +3312,11 @@ msgstr "ssh-inject: atslēga ir tukša virkne"
 
 #: common/mlcustomize/ssh_key.ml:66
 msgid "ssh-inject: no public key file found in %s"
-msgstr "ssh-inject: %s nav atrasts publiskās atslēgas fails"
+msgstr "ssh-inject: %s nav atrasta publiskās atslēgas datne"
 
 #: common/mlcustomize/ssh_key.ml:83
 msgid "ssh-inject: public key file (%s) is empty"
-msgstr "ssh-inject: publiskās atslēgas fails (%s) ir tukšs"
+msgstr "ssh-inject: publiskās atslēgas datne (%s) ir tukša"
 
 #: common/mlcustomize/ssh_key.ml:112
 msgid "ssh-inject: the user %s does not exist on the guest"
@@ -3346,7 +3341,7 @@ msgstr "atslēga „%s” netika atrasta objektu sarakstā"
 #: builder/repository_main.ml:460
 msgid ""
 "the repository must contain an index file when running in automated mode"
-msgstr "darbojoties automatizētajā režīmā, repozitorijā jābūt indeksa failam"
+msgstr "darbojoties automatizētajā režīmā, repozitorijā jābūt indeksa datnei"
 
 #: resize/resize.ml:484
 msgid "the source disk has no partitions"
@@ -3399,8 +3394,8 @@ msgid ""
 "You can use --no-check-signature to ignore this error, but that means you "
 "are susceptible to man-in-the-middle attacks."
 msgstr ""
-"nav atdalītā paraksta faila\n"
-"Iespējams, indeksa failā trūkst rindas sig=....\n"
+"nav atdalītās paraksta datnes\n"
+"Iespējams, indeksa datnē trūkst rindas sig=....\n"
 "Šo kļūdu var ignorēt ar --no-check-signature, bet tad esat neaizsargāts pret "
 "starpnieka uzbrukumiem."
 
@@ -3453,7 +3448,7 @@ msgstr "pārāk daudz parametru, atļauts tikai viens repozitorija ceļš"
 
 #: common/mltools/urandom.ml:37
 msgid "unexpected end of file while reading /dev/urandom"
-msgstr "negaidītas faila beigas, lasot /dev/urandom"
+msgstr "negaidītas datnes beigas, lasot /dev/urandom"
 
 #: builder/downloader.ml:116
 msgid ""
@@ -3478,7 +3473,7 @@ msgstr "nezināms --unknown-filesystems: izmantojiet ignore|warn|error"
 #. resize/resize.ml:921
 #: resize/resize.ml:1016 resize/resize.ml:982 resize/resize.ml:940
 msgid "unknown/unavailable method for expanding the %s filesystem on %s"
-msgstr "nezināma/nepieejama metode %s failu sistēmas paplašināšanai %s"
+msgstr "nezināma/nepieejama metode %s datņu sistēmas paplašināšanai %s"
 
 #: sysprep/utils.ml:65
 msgid "updating the system CA store on this guest %s/%s is not supported"
@@ -3528,7 +3523,7 @@ msgid ""
 "Missing ‘image’ (disk image file) argument"
 msgstr ""
 "virt-builder --get-kernel attēls\n"
-"Trūkst argumenta „image” (diska attēla fails)"
+"Trūkst argumenta „image” (diska attēla datne)"
 
 #: builder/cmdline.ml:257
 msgid ""
@@ -3553,7 +3548,7 @@ msgid ""
 "virt-builder template images must have one and only one root file system, "
 "found %d"
 msgstr ""
-"virt-builder veidņu attēlos jābūt vienai un tikai vienai saknes failu "
+"virt-builder veidņu attēlos jābūt vienai un tikai vienai saknes datņu "
 "sistēmai, atrastas %d"
 
 #: builder/repository_main.ml:97
@@ -3764,7 +3759,7 @@ msgstr "līdzinājums < 64K"
 #: builder/index-validate.c:117
 #, c-format
 msgid "%s: %s: error closing input file: %m (ignored)\n"
-msgstr "%s: %s: kļūda, aizverot ievades failu: %m (ignorēts)\n"
+msgstr "%s: %s: kļūda, aizverot ievades datni: %m (ignorēts)\n"
 
 #: builder/index-validate.c:124
 #, c-format
@@ -3837,11 +3832,11 @@ msgid ""
 "  -x                   Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: parādīt failus virtuālajā mašīnā\n"
+"%s: parādīt datnes virtuālajā mašīnā\n"
 "Autortiesības (C) 2010 Red Hat Inc.\n"
 "Lietošana:\n"
-"  %s [--opcijas] -d domēna_nosaukums fails [fails ...]\n"
-"  %s [--opcijas] -a disk.img [-a disk.img ...] fails [fails ...]\n"
+"  %s [--opcijas] -d domēna_nosaukums datne [datne ...]\n"
+"  %s [--opcijas] -a disk.img [-a disk.img ...] datne [datne ...]\n"
 "Opcijas:\n"
 "  -a|--add image       Pievienot attēlu\n"
 "  --blocksize[=512|4096]\n"
@@ -3899,7 +3894,7 @@ msgstr "Lieks parametrs komandrindā: „%s”.\n"
 #: common/options/config.c:72
 #, c-format
 msgid "%s: line %d: error parsing configuration file: %s"
-msgstr "%s: %d. rinda: kļūda, parsējot konfigurācijas failu: %s"
+msgstr "%s: %d. rinda: kļūda, parsējot konfigurācijas datni: %s"
 
 #: common/options/decrypt.c:52
 #, c-format
@@ -3952,12 +3947,12 @@ msgstr ""
 "\n"
 "Ja izmantojat guestfish opciju „-i”, noņemiet to un tā vietā\n"
 "izmantojiet komandu „run”, pēc tam „list-filesystems”.\n"
-"Tad vajadzīgās failu sistēmas varat montēt manuāli ar\n"
+"Tad vajadzīgās datņu sistēmas varat montēt manuāli ar\n"
 "komandu „mount” vai „mount-ro”.\n"
 "\n"
 "Ja izmantojat guestmount „-i”, noņemiet šo opciju un izvēlieties\n"
-"redzamās failu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
-"Izmantojiet „virt-filesystems”, lai redzētu pieejamās failu sistēmas.\n"
+"redzamās datņu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
+"Izmantojiet „virt-filesystems”, lai redzētu pieejamās datņu sistēmas.\n"
 "\n"
 "Ja izmantojat citus virt rīkus, šis diska attēls ar\n"
 "šiem rīkiem nedarbosies.  Izmantojiet atbilstošās guestfish komandas\n"
@@ -3985,12 +3980,12 @@ msgstr ""
 "\n"
 "Ja izmantojat guestfish opciju „-i”, noņemiet to un tā vietā\n"
 "izmantojiet komandu „run”, pēc tam „list-filesystems”.\n"
-"Tad vajadzīgās failu sistēmas varat montēt manuāli ar\n"
+"Tad vajadzīgās datņu sistēmas varat montēt manuāli ar\n"
 "komandu „mount” vai „mount-ro”.\n"
 "\n"
 "Ja izmantojat guestmount „-i”, noņemiet šo opciju un izvēlieties\n"
-"redzamās failu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
-"Izmantojiet „virt-filesystems”, lai redzētu pieejamās failu sistēmas.\n"
+"redzamās datņu sistēmas, manuāli pievienojot opciju(-as) „-m”.\n"
+"Izmantojiet „virt-filesystems”, lai redzētu pieejamās datņu sistēmas.\n"
 "\n"
 "Ja izmantojat citus virt rīkus, vairāku sāknējamu operētājsistēmu "
 "konfigurācijas\n"
@@ -4000,7 +3995,7 @@ msgstr ""
 #: common/options/inspect.c:161
 #, c-format
 msgid "%s: some filesystems could not be mounted (ignored)\n"
-msgstr "%s: dažas failu sistēmas nevarēja montēt (ignorēts)\n"
+msgstr "%s: dažas datņu sistēmas nevarēja montēt (ignorēts)\n"
 
 #: common/options/inspect.c:178
 #, c-format
@@ -4044,12 +4039,12 @@ msgid ""
 "%s: are supported by the filesystem that is being mounted.\n"
 msgstr ""
 "%s: Pārbaudiet mount(8) rokasgrāmatas lapā, vai opcijas „%s”\n"
-"%s: atbalsta montējamā failu sistēma.\n"
+"%s: atbalsta montējamā datņu sistēma.\n"
 
 #: common/options/options.c:291
 #, c-format
 msgid "%s: Did you mean to mount one of these filesystems?\n"
-msgstr "%s: Vai vēlējāties montēt kādu no šīm failu sistēmām?\n"
+msgstr "%s: Vai vēlējāties montēt kādu no šīm datņu sistēmām?\n"
 
 #: common/options/options.c:304
 #, c-format
@@ -4111,7 +4106,7 @@ msgstr "%s beidza darbu ar kļūdas statusu %d"
 #: common/utils/utils.c:114
 #, c-format
 msgid "%s killed by signal %d (%s)"
-msgstr "%s nogalināja signāls %d (%s)"
+msgstr "%s nobeidza signāls %d (%s)"
 
 #: common/utils/utils.c:118
 #, c-format
@@ -4170,7 +4165,7 @@ msgid ""
 "  -x                   Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: parādīt brīvo vietu virtuālajās failu sistēmās\n"
+"%s: parādīt brīvo vietu virtuālajās datņu sistēmās\n"
 "Autortiesības (C) 2010 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--opcijas] -d domēna_nosaukums\n"
@@ -4210,7 +4205,7 @@ msgstr "Virtuālā mašīna"
 
 #: df/output.c:49
 msgid "Filesystem"
-msgstr "Failu sistēma"
+msgstr "Datņu sistēma"
 
 #: df/output.c:52
 msgid "1K-blocks"
@@ -4300,11 +4295,11 @@ msgstr ""
 "  -A image             Pievienot attēlu no otrā viesa\n"
 "  --blocksize[=512|4096]\n"
 "                       Iestatīt diska sektora izmēru opcijai -a vai -A\n"
-"  --checksum[=...]     Izmantot faila satura kontrolsummu\n"
+"  --checksum[=...]     Izmantot datnes satura kontrolsummu\n"
 "  -c|--connect uri     Norādīt libvirt URI opcijai -d\n"
 "  --csv                Izvade kā ar komatiem atdalītas vērtības\n"
-"  --dir-links          Neignorēt direktoriju nlink izmaiņas\n"
-"  --dir-times          Neignorēt direktoriju laika izmaiņas\n"
+"  --dir-links          Neignorēt mapju nlink izmaiņas\n"
+"  --dir-times          Neignorēt mapju laika izmaiņas\n"
 "  -d|--domain guest    Pievienot diskus no pirmā libvirt viesa\n"
 "  -D guest             Pievienot diskus no otrā libvirt viesa\n"
 "  --echo-keys          Neizslēgt paroles frāžu atbalsi\n"
@@ -4314,10 +4309,10 @@ msgstr ""
 "  -h|--human-readable  Izvadē cilvēkam lasāmi izmēri\n"
 "  --key selector       Norādīt LUKS atslēgu\n"
 "  --keys-from-stdin    Nolasīt paroles frāzes no stdin\n"
-"  --times              Rādīt failu laikus\n"
-"  --time-days          Rādīt failu laikus kā dienas pirms tagadnes\n"
-"  --time-relative      Rādīt failu laikus kā sekundes pirms tagadnes\n"
-"  --time-t             Rādīt failu laikus kā time_t\n"
+"  --times              Rādīt datņu laikus\n"
+"  --time-days          Rādīt datņu laikus kā dienas pirms tagadnes\n"
+"  --time-relative      Rādīt datņu laikus kā sekundes pirms tagadnes\n"
+"  --time-t             Rādīt datņu laikus kā time_t\n"
 "  --uids               Rādīt UID, GID\n"
 "  -v|--verbose         Detalizēti ziņojumi\n"
 "  -V|--version         Parādīt versiju un iziet\n"
@@ -4378,11 +4373,11 @@ msgid ""
 "  -x                    Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: Rediģēt failu virtuālajā mašīnā\n"
+"%s: Rediģēt datni virtuālajā mašīnā\n"
 "Autortiesības (C) 2009-2025 Red Hat Inc.\n"
 "Lietošana:\n"
-"  %s [--opcijas] -d domēna_nosaukums fails [fails ...]\n"
-"  %s [--opcijas] -a disk.img [-a disk.img ...] fails [fails ...]\n"
+"  %s [--opcijas] -d domēna_nosaukums datne [datne ...]\n"
+"  %s [--opcijas] -a disk.img [-a disk.img ...] datne [datne ...]\n"
 "Opcijas:\n"
 "  -a|--add image        Pievienot attēlu\n"
 "  -b|--backup .ext      Saglabāt oriģinālu kā original.ext\n"
@@ -4455,7 +4450,7 @@ msgid ""
 "  -x                   Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: uzskaitīt VM failu sistēmas, nodalījumus, bloku ierīces, LVM\n"
+"%s: uzskaitīt VM datņu sistēmas, nodalījumus, bloku ierīces, LVM\n"
 "Autortiesības (C) 2010 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--opcijas] -d domēna_nosaukums\n"
@@ -4471,11 +4466,11 @@ msgstr ""
 "  --csv                Izvadīt kā ar komatiem atdalītas vērtības\n"
 "  -d|--domain guest    Pievienot diskus no libvirt viesa\n"
 "  --echo-keys          Neizslēgt paroles frāžu atbalsi\n"
-"  --extra              Rādīt maiņatmiņas un datu failu sistēmas\n"
-"  --filesystems        Rādīt montējamās failu sistēmas\n"
+"  --extra              Rādīt maiņatmiņas un datu datņu sistēmas\n"
+"  --filesystems        Rādīt montējamās datņu sistēmas\n"
 "  --format[=raw|..]    Piespiest diska formātu opcijai -a\n"
 "  --fs-version|--fs-versions\n"
-"                       Pievienot --long izvadei failu sistēmas versiju\n"
+"                       Pievienot --long izvadei datņu sistēmas versiju\n"
 "  -h|--human-readable  Cilvēkam lasāmi izmēri --long izvadē\n"
 "  --help               Rādīt īsu palīdzību\n"
 "  --keys-from-stdin    Nolasīt paroles frāzes no stdin\n"
@@ -4561,10 +4556,10 @@ msgstr ""
 "  -a|--add image       Pievienot attēlu\n"
 "  --blocksize[=512|4096]\n"
 "                       Iestatīt diska sektora izmēru opcijai -a\n"
-"  --filesystem=..      Izveidot tukšu failu sistēmu\n"
+"  --filesystem=..      Izveidot tukšu datņu sistēmu\n"
 "  --format[=raw|..]    Piespiest diska formātu opcijai -a\n"
 "  --help               Rādīt īsu palīdzību\n"
-"  --label=..           Iestatīt failu sistēmas etiķeti\n"
+"  --label=..           Iestatīt datņu sistēmas etiķeti\n"
 "  --lvm=..             Izveidot Linux LVM2 loģisko sējumu\n"
 "  --partition=..       Izveidot / iestatīt nodalījuma tipu\n"
 "  -v|--verbose         Detalizēti ziņojumi\n"
@@ -4579,7 +4574,7 @@ msgstr ""
 #: format/format.c:162
 #, c-format
 msgid "no filesystem was specified"
-msgstr "netika norādīta failu sistēma"
+msgstr "netika norādīta datņu sistēma"
 
 #: format/format.c:168
 #, c-format
@@ -4694,7 +4689,7 @@ msgid ""
 msgstr ""
 "šajā diska attēlā neizdevās noteikt operētājsistēmu.\n"
 "\n"
-"Iemesls var būt tas, ka fails nav diska attēls vai nav virtuālās mašīnas\n"
+"Iemesls var būt tas, ka datne nav diska attēls vai nav virtuālās mašīnas\n"
 "attēls, vai arī libguestfs nesaprot OS tipu.\n"
 "\n"
 "PIEZĪME Red Hat Enterprise Linux 6 lietotājiem: Windows viesu atbalstam "
@@ -4774,7 +4769,7 @@ msgid ""
 "  -x                   Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: parādīt žurnāla failus virtuālajā mašīnā\n"
+"%s: parādīt žurnāla datnes virtuālajā mašīnā\n"
 "Autortiesības (C) 2010-2025 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--opcijas] -d domēna_nosaukums\n"
@@ -4818,12 +4813,12 @@ msgstr ""
 "Ja to nevarat instalēt,\n"
 "ar virt-copy-out(1) nokopējiet no šī viesa /Windows/System32/winevt/Logs "
 "saturu\n"
-"un pārbaudiet to bināro failu skatītājā.\n"
+"un pārbaudiet to bināro datņu skatītājā.\n"
 
 #: log/log.c:466
 #, c-format
 msgid "%s: Windows Event Log file (%s) not found\n"
-msgstr "%s: Windows notikumu žurnāla fails (%s) nav atrasts\n"
+msgstr "%s: Windows notikumu žurnāla datne (%s) nav atrasta\n"
 
 #: ls/ls.c:100
 #, c-format
@@ -4862,17 +4857,16 @@ msgid ""
 "  -x                   Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: uzskaitīt failus virtuālajā mašīnā\n"
+"%s: uzskaitīt datnes virtuālajā mašīnā\n"
 "Autortiesības (C) 2010-2025 Red Hat Inc.\n"
 "Lietošana:\n"
-"  %s [--opcijas] -d domēna_nosaukums direktorija [direktorija ...]\n"
-"  %s [--opcijas] -a disk.img [-a disk.img ...] direktorija "
-"[direktorija ...]\n"
+"  %s [--opcijas] -d domēna_nosaukums mape [mape ...]\n"
+"  %s [--opcijas] -a disk.img [-a disk.img ...] mape [mape ...]\n"
 "Opcijas:\n"
 "  -a|--add image       Pievienot attēlu\n"
 "  --blocksize[=512|4096]\n"
 "                       Iestatīt diska sektora izmēru opcijai -a\n"
-"  --checksum[=...]     Rādīt failu kontrolsummas\n"
+"  --checksum[=...]     Rādīt datņu kontrolsummas\n"
 "  -c|--connect uri     Norādīt libvirt URI opcijai -d\n"
 "  --csv                Izvade kā ar komatiem atdalītas vērtības\n"
 "  -d|--domain guest    Pievienot diskus no libvirt viesa\n"
@@ -4887,10 +4881,10 @@ msgstr ""
 "  -m|--mount dev[:mnt[:opts[:fstype]]]\n"
 "                       Montēt dev uz mnt (ja izlaists, /)\n"
 "  -R|--recursive       Rekursīvs saraksts\n"
-"  --times              Rādīt failu laikus\n"
-"  --time-days          Rādīt failu laikus kā dienas pirms tagadnes\n"
-"  --time-relative      Rādīt failu laikus kā sekundes pirms tagadnes\n"
-"  --time-t             Rādīt failu laikus kā time_t\n"
+"  --times              Rādīt datņu laikus\n"
+"  --time-days          Rādīt datņu laikus kā dienas pirms tagadnes\n"
+"  --time-relative      Rādīt datņu laikus kā sekundes pirms tagadnes\n"
+"  --time-t             Rādīt datņu laikus kā time_t\n"
 "  --uids               Rādīt UID, GID\n"
 "  -v|--verbose         Detalizēti ziņojumi\n"
 "  -V|--version         Parādīt versiju un iziet\n"
@@ -4929,21 +4923,21 @@ msgid ""
 "  -x                       Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: izveidot failu sistēmu no tar arhīva vai failiem\n"
+"%s: izveidot datņu sistēmu no tar arhīva vai datnēm\n"
 "Autortiesības (C) 2010-2025 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--opcijas] input.tar output.img\n"
 "  %s [--opcijas] input.tar.gz output.img\n"
-"  %s [--opcijas] direktorija output.img\n"
+"  %s [--opcijas] mape output.img\n"
 "Opcijas:\n"
 "  --blocksize=512|4096     Iestatīt izvades diska sektora izmēru\n"
 "  --floppy                 Izveidot virtuālu disketi\n"
 "  -F|--format=raw|qcow2|.. Iestatīt izvades formātu\n"
 "  --help                   Rādīt īsu palīdzību\n"
-"  --label=label            Failu sistēmas etiķete\n"
+"  --label=label            Datņu sistēmas etiķete\n"
 "  --partition=mbr|gpt|..   Iestatīt nodalījuma tipu\n"
 "  -s|--size=size|+size     Iestatīt izvades diska izmēru\n"
-"  -t|--type=ext4|..        Iestatīt failu sistēmas tipu\n"
+"  -t|--type=ext4|..        Iestatīt datņu sistēmas tipu\n"
 "  -v|--verbose             Detalizēti ziņojumi\n"
 "  -V|--version             Parādīt versiju un iziet\n"
 "  -x                       Izsekot libguestfs API izsaukumus\n"
@@ -4978,7 +4972,7 @@ msgstr "%s: nevar parsēt komandas „du” izvadi: %s\n"
 #, c-format
 msgid ""
 "%s: %s: input is not a directory, tar archive or compressed tar archive\n"
-msgstr "%s: %s: ievade nav direktorija, tar arhīvs vai saspiests tar arhīvs\n"
+msgstr "%s: %s: ievade nav mape, tar arhīvs vai saspiests tar arhīvs\n"
 
 #: make-fs/make-fs.c:519
 #, c-format
@@ -5022,11 +5016,11 @@ msgid ""
 "  -x                   Trace libguestfs API calls\n"
 "For more information, see the manpage %s(1).\n"
 msgstr ""
-"%s: sekot (tail) failiem virtuālajā mašīnā\n"
+"%s: sekot (tail) datnēm virtuālajā mašīnā\n"
 "Autortiesības (C) 2016 Red Hat Inc.\n"
 "Lietošana:\n"
-"  %s [--opcijas] -d domēna_nosaukums fails [fails ...]\n"
-"  %s [--opcijas] -a disk.img [-a disk.img ...] fails [fails ...]\n"
+"  %s [--opcijas] -d domēna_nosaukums datne [datne ...]\n"
+"  %s [--opcijas] -a disk.img [-a disk.img ...] datne [datne ...]\n"
 "Opcijas:\n"
 "  -a|--add image       Pievienot attēlu\n"
 "  --blocksize[=512|4096]\n"
@@ -5052,18 +5046,18 @@ msgid ""
 "%s: error: missing filenames on command line.\n"
 "Please specify at least one file to follow.\n"
 msgstr ""
-"%s: kļūda: komandrindā trūkst failu nosaukumu.\n"
-"Lūdzu, norādiet vismaz vienu failu, kam sekot.\n"
+"%s: kļūda: komandrindā trūkst datņu nosaukumu.\n"
+"Lūdzu, norādiet vismaz vienu datni, kam sekot.\n"
 
 #: tail/tail.c:427
 #, c-format
 msgid "%s: error: none of the files were found in the disk image\n"
-msgstr "%s: kļūda: diska attēlā netika atrasts neviens no failiem\n"
+msgstr "%s: kļūda: diska attēlā netika atrasta neviena no datnēm\n"
 
 #: tail/tail.c:432
 #, c-format
 msgid "%s: all files deleted, exiting\n"
-msgstr "%s: visi faili izdzēsti, iziet\n"
+msgstr "%s: visas datnes izdzēstas, iziet\n"
 
 #: win-reg/virt-win-reg.in:261
 msgid "no libvirt domain name or disk image given\n"
@@ -5083,7 +5077,7 @@ msgid ""
 msgstr ""
 "{prog}: Šajā diska attēlā neizdevās noteikt operētājsistēmu.\n"
 "\n"
-"Iemesls var būt tas, ka fails nav diska attēls vai nav virtuālās mašīnas\n"
+"Iemesls var būt tas, ka datne nav diska attēls vai nav virtuālās mašīnas\n"
 "attēls, vai arī libguestfs nesaprot OS tipu.\n"
 "\n"
 "Ja uzskatāt, ka tā ir kļūda, lūdzu, ziņojiet par to, pievienojot pēc "
@@ -5108,7 +5102,7 @@ msgstr ""
 #: win-reg/virt-win-reg.in:503
 #, perl-brace-format
 msgid "virt-win-reg: {p}: cannot find user directory\n"
-msgstr "virt-win-reg: {p}: nevar atrast lietotāja direktoriju\n"
+msgstr "virt-win-reg: {p}: nevar atrast lietotāja mapi\n"
 
 #: win-reg/virt-win-reg.in:508
 #, perl-brace-format
@@ -5118,9 +5112,9 @@ msgstr "virt-win-reg: {p}: nav atbalstīts Windows reģistra ceļš\n"
 #: win-reg/virt-win-reg.in:581
 #, perl-brace-format
 msgid "virt-win-reg: {p}: could not download registry file: {err}\n"
-msgstr "virt-win-reg: {p}: neizdevās lejupielādēt reģistra failu: {err}\n"
+msgstr "virt-win-reg: {p}: neizdevās lejupielādēt reģistra datni: {err}\n"
 
 #: win-reg/virt-win-reg.in:598
 #, perl-brace-format
 msgid "virt-win-reg: {p}: could not upload registry file: {err}\n"
-msgstr "virt-win-reg: {p}: neizdevās augšupielādēt reģistra failu: {err}\n"
+msgstr "virt-win-reg: {p}: neizdevās augšupielādēt reģistra datni: {err}\n"
