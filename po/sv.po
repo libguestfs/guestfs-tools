@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: guestfs-tools 1.57.6\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
-"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
+"component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-08-14 11:42+0100\n"
 "PO-Revision-Date: 2026-11-30 18:18+0000\n"
 "Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
@@ -362,7 +362,8 @@ msgstr "%s: den nya partitionsstorleken är noll eller negativ"
 
 #: builder/index_parser.ml:118
 msgid "%s: no ‘arch’ entry for %s and failed to guess it\n"
-msgstr "%s: ingen ”arch”-post för %s och arkitekturen kunde inte identifieras\n"
+msgstr ""
+"%s: ingen ”arch”-post för %s och arkitekturen kunde inte identifieras\n"
 
 #: builder/index_parser.ml:126
 msgid "%s: no ‘arch’ entry for ‘%s’\n"
@@ -509,8 +510,8 @@ msgstr "%s: relativa sökvägar måste användas (inte ”%s”) i indexfilen\n"
 msgid "%s: zero length path in the index file\n"
 msgstr "%s: sökvägen i indexfilen har längden noll\n"
 
-#. common/mlcustomize/customize_cmdline.ml:270
-#: common/mlcustomize/customize_cmdline.ml:379
+#. common/mlcustomize/customize_cmdline.ml:272
+#: common/mlcustomize/customize_cmdline.ml:381
 msgid "'CMD+ARGS'"
 msgstr "'CMD+ARGS'"
 
@@ -652,11 +653,11 @@ msgstr "--tmp prebuilt:file: %s: filformatet är inte qcow2"
 msgid "Add disk image file"
 msgstr "Lägg till diskavbildningsfil"
 
-#: common/mlcustomize/customize_cmdline.ml:317
+#: common/mlcustomize/customize_cmdline.ml:319
 msgid "Add package(s) to install"
 msgstr "Lägg till paket att installera"
 
-#: common/mlcustomize/customize_cmdline.ml:282
+#: common/mlcustomize/customize_cmdline.ml:284
 msgid "Add package(s) to install at first boot"
 msgstr "Lägg till paket som ska installeras vid första uppstarten"
 
@@ -682,7 +683,7 @@ msgstr ""
 msgid "Already existing image with id %s and architecture %s"
 msgstr "Det finns redan en avbildning med ID %s och arkitektur %s"
 
-#: common/mlcustomize/customize_cmdline.ml:187
+#: common/mlcustomize/customize_cmdline.ml:189
 msgid "Append line(s) to the file"
 msgstr "Lägg till rad(er) i filen"
 
@@ -745,11 +746,11 @@ msgstr "Ändra UUID för LVM2-fysiska volymer och volymgrupper"
 msgid "Change filesystem UUIDs"
 msgstr "Ändra filsystemens UUID:n"
 
-#: common/mlcustomize/customize_cmdline.ml:209
+#: common/mlcustomize/customize_cmdline.ml:211
 msgid "Change the owner user and group ID of a file or directory"
 msgstr "Ändra ägande användare och grupp-ID för en fil eller katalog"
 
-#: common/mlcustomize/customize_cmdline.ml:198
+#: common/mlcustomize/customize_cmdline.ml:200
 msgid "Change the permissions of a file"
 msgstr "Ändra behörigheterna för en fil"
 
@@ -781,7 +782,7 @@ msgstr ""
 msgid "Clearing Linux swap on %s"
 msgstr "Rensar Linux-växlingsutrymmet på %s"
 
-#: common/mlcustomize/customize_cmdline.ml:500
+#: common/mlcustomize/customize_cmdline.ml:513
 msgid "Compatibility option doing nothing"
 msgstr "Kompatibilitetsalternativ som inte gör något"
 
@@ -797,16 +798,16 @@ msgstr "Konverterar %s till %s"
 msgid "Converting to %s"
 msgstr "Konverterar till %s"
 
-#: common/mlcustomize/customize_cmdline.ml:231
+#: common/mlcustomize/customize_cmdline.ml:233
 msgid "Copy files in disk image"
 msgstr "Kopiera filer i diskavbildningen"
 
-#: common/mlcustomize/customize_cmdline.ml:409
+#: common/mlcustomize/customize_cmdline.ml:422
 msgid "Copy local files or directories from a tarball into image"
 msgstr ""
 "Kopiera lokala filer eller kataloger från ett tar-arkiv till avbildningen"
 
-#: common/mlcustomize/customize_cmdline.ml:242
+#: common/mlcustomize/customize_cmdline.ml:244
 msgid "Copy local files or directories into image"
 msgstr "Kopiera lokala filer eller kataloger till avbildningen"
 
@@ -826,7 +827,7 @@ msgstr "Kopierar (i avbildningen): %s till %s"
 msgid "Copying: %s to %s"
 msgstr "Kopierar: %s till %s"
 
-#: common/mlcustomize/customize_cmdline.ml:334
+#: common/mlcustomize/customize_cmdline.ml:336
 msgid "Create a directory"
 msgstr "Skapa en katalog"
 
@@ -838,7 +839,7 @@ msgstr "Skapa en överlagringsenhet %s för att skydda källdisken"
 msgid "Create overlay file in %s to protect source disk"
 msgstr "Skapa en överlagringsfil i %s för att skydda källdisken"
 
-#: common/mlcustomize/customize_cmdline.ml:328
+#: common/mlcustomize/customize_cmdline.ml:330
 msgid "Create symbolic links"
 msgstr "Skapa symboliska länkar"
 
@@ -888,16 +889,16 @@ msgstr ""
 "Anpassa gästen genom att ange L<virt-customize(1)>-alternativ\n"
 "för att installera paket, redigera filer och så vidare."
 
-#. common/mlcustomize/customize_cmdline.ml:333
-#: common/mlcustomize/customize_cmdline.ml:512
+#. common/mlcustomize/customize_cmdline.ml:335
+#: common/mlcustomize/customize_cmdline.ml:525
 msgid "DIR"
 msgstr "KATALOG"
 
-#: common/mlcustomize/customize_cmdline.ml:506
+#: common/mlcustomize/customize_cmdline.ml:519
 msgid "Defer SELinux relabelling until boot"
 msgstr "Skjut upp SELinux-ometikettering till nästa uppstart"
 
-#: common/mlcustomize/customize_cmdline.ml:248
+#: common/mlcustomize/customize_cmdline.ml:250
 msgid "Delete a file or directory"
 msgstr "Ta bort en fil eller katalog"
 
@@ -953,7 +954,7 @@ msgstr "Visa version och avsluta"
 msgid "Do not fsync output file on exit"
 msgstr "Synkronisera inte utdatafilen till disk vid avslut"
 
-#: common/mlcustomize/customize_cmdline.ml:494
+#: common/mlcustomize/customize_cmdline.ml:507
 msgid "Do not relabel files with correct SELinux labels"
 msgstr "Ometiketterar inte filer med korrekta SELinux-etiketter"
 
@@ -1005,7 +1006,7 @@ msgstr "Hämtningsstorlek:"
 msgid "Downloading: %s"
 msgstr "Hämtar: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:259
+#: common/mlcustomize/customize_cmdline.ml:261
 msgid "Edit file using Perl expression"
 msgstr "Redigera filen med ett Perl-uttryck"
 
@@ -1053,7 +1054,7 @@ msgstr "Undersöker %s"
 msgid "Examining the guest ..."
 msgstr "Undersöker gästen ..."
 
-#: common/mlcustomize/customize_cmdline.ml:515
+#: common/mlcustomize/customize_cmdline.ml:528
 msgid "Exclude directories from SELinux relabelling"
 msgstr "Undanta kataloger från SELinux-ometikettering"
 
@@ -1085,29 +1086,35 @@ msgstr "Utökar %s%s med metoden ”%s”"
 msgid "Extracting data from the image..."
 msgstr "Extraherar data från avbildningen..."
 
-#. common/mlcustomize/customize_cmdline.ml:420
-#. common/mlcustomize/customize_cmdline.ml:385
-#: common/mlcustomize/customize_cmdline.ml:426
+#. common/mlcustomize/customize_cmdline.ml:433
+#. common/mlcustomize/customize_cmdline.ml:387
+#: common/mlcustomize/customize_cmdline.ml:439
 msgid "FILE"
 msgstr "FIL"
 
-#: common/mlcustomize/customize_cmdline.ml:467
+#: common/mlcustomize/customize_cmdline.ml:480
 msgid "FILE:CONTENT"
 msgstr "FIL:INNEHÅLL"
 
-#: common/mlcustomize/customize_cmdline.ml:456
+#: common/mlcustomize/customize_cmdline.ml:469
 msgid "FILE:DEST"
 msgstr "FIL:MÅL"
 
-#: common/mlcustomize/customize_cmdline.ml:254
+#: common/mlcustomize/customize_cmdline.ml:256
 msgid "FILE:EXPR"
 msgstr "FIL:UTTRYCK"
 
-#: common/mlcustomize/customize_cmdline.ml:182
+#: common/mlcustomize/customize_cmdline.ml:184
 msgid "FILE:LINE"
 msgstr "FIL:RAD"
 
-#: common/mlcustomize/customize_cmdline.ml:215
+#: common/mlcustomize/customize_cmdline.ml:394
+#, fuzzy
+#| msgid "FILENAME"
+msgid "FILE:NAME:VALUE"
+msgstr "FILNAMN"
+
+#: common/mlcustomize/customize_cmdline.ml:217
 msgid "FILENAME"
 msgstr "FILNAMN"
 
@@ -1237,7 +1244,7 @@ msgstr ""
 msgid "Get kernel from image"
 msgstr "Hämta kärnan från avbildningen"
 
-#: common/mlcustomize/customize_cmdline.ml:287
+#: common/mlcustomize/customize_cmdline.ml:289
 msgid "HOSTNAME"
 msgstr "VÄRDNAMN"
 
@@ -1273,19 +1280,19 @@ msgstr "Ignorera partition"
 msgid "In case any certificate is removed, the system CA store is updated."
 msgstr "Om ett certifikat tas bort uppdateras systemets certifikatlager."
 
-#: common/mlcustomize/customize_cmdline.ml:398
+#: common/mlcustomize/customize_cmdline.ml:411
 msgid "Inject a public key into the guest"
 msgstr "Lägg till en publik nyckel i gästen"
 
-#: common/mlcustomize/customize_cmdline.ml:294
+#: common/mlcustomize/customize_cmdline.ml:296
 msgid "Inject the Balloon Server into a Windows guest"
 msgstr "Installera Balloon Server i en Windows-gäst"
 
-#: common/mlcustomize/customize_cmdline.ml:300
+#: common/mlcustomize/customize_cmdline.ml:302
 msgid "Inject the QEMU Guest Agent into a Windows guest"
 msgstr "Installera QEMU Guest Agent i en Windows-gäst"
 
-#: common/mlcustomize/customize_cmdline.ml:306
+#: common/mlcustomize/customize_cmdline.ml:308
 msgid "Inject virtio-win drivers into a Windows guest"
 msgstr "Installera virtio-win-drivrutiner i en Windows-gäst"
 
@@ -1309,7 +1316,7 @@ msgstr "Installerar paketen: %s"
 msgid "Key: %s\n"
 msgstr "Nyckel: %s\n"
 
-#: common/mlcustomize/customize_cmdline.ml:237
+#: common/mlcustomize/customize_cmdline.ml:239
 msgid "LOCALPATH:REMOTEDIR"
 msgstr "LOKAL_SÖKVÄG:FJÄRRKATALOG"
 
@@ -1325,9 +1332,9 @@ msgstr "Visa tillgängliga mallar"
 msgid "List supported operations"
 msgstr "Visa de åtgärder som stöds"
 
-#. common/mlcustomize/customize_cmdline.ml:299
-#. common/mlcustomize/customize_cmdline.ml:293
-#: common/mlcustomize/customize_cmdline.ml:305
+#. common/mlcustomize/customize_cmdline.ml:301
+#. common/mlcustomize/customize_cmdline.ml:295
+#: common/mlcustomize/customize_cmdline.ml:307
 msgid "METHOD"
 msgstr "METOD"
 
@@ -1351,7 +1358,7 @@ msgstr "Ändra diskavbildningen på plats"
 msgid "Mount point on host"
 msgstr "Monteringspunkt på värden"
 
-#: common/mlcustomize/customize_cmdline.ml:345
+#: common/mlcustomize/customize_cmdline.ml:347
 msgid "Move files in disk image"
 msgstr "Flytta filer i diskavbildningen"
 
@@ -1431,7 +1438,7 @@ msgstr ""
 "att installera firstboot-skript i Windows. Du kan skapa rhsrvany genom att "
 "bygga det (https://github.com/rwmjones/rhsrvany)"
 
-#: common/mlcustomize/customize_cmdline.ml:521
+#: common/mlcustomize/customize_cmdline.ml:534
 msgid "Only relabel FHS directories"
 msgstr "Ändra endast SELinux-etiketter för FHS-kataloger"
 
@@ -1459,18 +1466,18 @@ msgstr "Utdataformat (standard: raw)"
 msgid "Output size"
 msgstr "Utdatastorlek"
 
-#. common/mlcustomize/customize_cmdline.ml:247
-#: common/mlcustomize/customize_cmdline.ml:432
+#. common/mlcustomize/customize_cmdline.ml:249
+#: common/mlcustomize/customize_cmdline.ml:445
 msgid "PATH"
 msgstr "SÖKVÄG"
 
-#: common/mlcustomize/customize_cmdline.ml:193
+#: common/mlcustomize/customize_cmdline.ml:195
 msgid "PERMISSIONS:FILE"
 msgstr "BEHÖRIGHETER:FIL"
 
-#. common/mlcustomize/customize_cmdline.ml:312
-#. common/mlcustomize/customize_cmdline.ml:277
-#: common/mlcustomize/customize_cmdline.ml:439
+#. common/mlcustomize/customize_cmdline.ml:314
+#. common/mlcustomize/customize_cmdline.ml:279
+#: common/mlcustomize/customize_cmdline.ml:452
 msgid "PKG,PKG.."
 msgstr "PAKET,PAKET.."
 
@@ -1506,7 +1513,7 @@ msgstr "Förbereder %s"
 msgid "Print info about template cache"
 msgstr "Visa information om mallcachen"
 
-#: common/mlcustomize/customize_cmdline.ml:220
+#: common/mlcustomize/customize_cmdline.ml:222
 msgid "Read customize commands from file"
 msgstr "Läs anpassningskommandon från fil"
 
@@ -1514,11 +1521,11 @@ msgstr "Läs anpassningskommandon från fil"
 msgid "Read passphrases from stdin"
 msgstr "Läs lösenfraser från standard in"
 
-#: common/mlcustomize/customize_cmdline.ml:433
+#: common/mlcustomize/customize_cmdline.ml:446
 msgid "Recursively truncate all files in directory"
 msgstr "Kapa rekursivt alla filer i katalogen"
 
-#: common/mlcustomize/customize_run.ml:303
+#: common/mlcustomize/customize_run.ml:307
 msgid "Recursively truncating: %s"
 msgstr "Kapning rekursivt: %s"
 
@@ -1787,19 +1794,19 @@ msgstr ""
 msgid "Run arbitrary scripts against the guest"
 msgstr "Kör godtyckliga skript mot gästen"
 
-#: common/mlcustomize/customize_cmdline.ml:271
+#: common/mlcustomize/customize_cmdline.ml:273
 msgid "Run command at first guest boot"
 msgstr "Kör ett kommando vid gästens första uppstart"
 
-#: common/mlcustomize/customize_cmdline.ml:380
+#: common/mlcustomize/customize_cmdline.ml:382
 msgid "Run command in disk image"
 msgstr "Kör ett kommando i diskavbildningen"
 
-#: common/mlcustomize/customize_cmdline.ml:265
+#: common/mlcustomize/customize_cmdline.ml:267
 msgid "Run script at first guest boot"
 msgstr "Kör ett skript vid gästens första uppstart"
 
-#: common/mlcustomize/customize_cmdline.ml:374
+#: common/mlcustomize/customize_cmdline.ml:376
 msgid "Run script in disk image"
 msgstr "Kör ett skript i diskavbildningen"
 
@@ -1819,11 +1826,11 @@ msgstr ""
 "B<Obs!> Om skriptet inte finns i $PATH måste du ange dess fullständiga\n"
 "absoluta sökväg."
 
-#: common/mlcustomize/customize_cmdline.ml:421
+#: common/mlcustomize/customize_cmdline.ml:434
 msgid "Run touch on a file"
 msgstr "Kör touch på en fil"
 
-#: common/mlcustomize/customize_run.ml:312
+#: common/mlcustomize/customize_run.ml:316
 msgid "Running touch: %s"
 msgstr "Kör touch: %s"
 
@@ -1832,38 +1839,38 @@ msgstr "Kör touch: %s"
 msgid "Running: %s"
 msgstr "Kör: %s"
 
-#. common/mlcustomize/customize_cmdline.ml:264
-#: common/mlcustomize/customize_cmdline.ml:373
+#. common/mlcustomize/customize_cmdline.ml:266
+#: common/mlcustomize/customize_cmdline.ml:375
 msgid "SCRIPT"
 msgstr "SKRIPT"
 
 #: common/mltools/tools_utils.ml:430
-#: common/mlcustomize/customize_cmdline.ml:363
+#: common/mlcustomize/customize_cmdline.ml:365
 msgid "SELECTOR"
 msgstr "VÄLJARE"
 
-#: common/mlcustomize/customize_run.ml:372
+#: common/mlcustomize/customize_run.ml:376
 msgid "SELinux relabelling"
 msgstr "Ändring av SELinux-etiketter"
 
-#: common/mlcustomize/customize_run.ml:374
+#: common/mlcustomize/customize_run.ml:378
 msgid "SELinux relabelling deferred to first boot"
 msgstr "Ändring av SELinux-etiketter skjuts upp till första uppstarten"
 
-#: common/mlcustomize/customize_run.ml:373
+#: common/mlcustomize/customize_run.ml:377
 msgid "SELinux relabelling only FHS"
 msgstr "Ändra SELinux-etiketter endast för FHS-kataloger"
 
-#. common/mlcustomize/customize_cmdline.ml:226
-#: common/mlcustomize/customize_cmdline.ml:340
+#. common/mlcustomize/customize_cmdline.ml:228
+#: common/mlcustomize/customize_cmdline.ml:342
 msgid "SOURCE:DEST"
 msgstr "KÄLLA:MÅL"
 
-#: common/mlcustomize/customize_run.ml:292
+#: common/mlcustomize/customize_run.ml:296
 msgid "SSH key could not be injected for this type of guest"
 msgstr "Det gick inte att installera SSH-nyckeln för den här typen av gäst"
 
-#: common/mlcustomize/customize_run.ml:289
+#: common/mlcustomize/customize_run.ml:293
 msgid "SSH key inject: %s"
 msgstr "Installerar SSH-nyckel: %s"
 
@@ -1871,15 +1878,15 @@ msgstr "Installerar SSH-nyckel: %s"
 msgid "Script or program to run on guest"
 msgstr "Skript eller program som ska köras på gästen"
 
-#: common/mlcustomize/customize_cmdline.ml:386
+#: common/mlcustomize/customize_cmdline.ml:388
 msgid "Scrub a file"
 msgstr "Rensa en fil"
 
-#: common/mlcustomize/customize_cmdline.ml:478
+#: common/mlcustomize/customize_cmdline.ml:491
 msgid "Scrub build log file"
 msgstr "Rensa byggloggen"
 
-#: common/mlcustomize/customize_run.ml:386
+#: common/mlcustomize/customize_run.ml:390
 msgid "Scrubbing the log file"
 msgstr "Rensar loggfilen"
 
@@ -1890,6 +1897,10 @@ msgstr "Rensar: %s"
 #: builder/repository_main.ml:52 builder/cmdline.ml:149
 msgid "Set GPG binary/command"
 msgstr "Ange GPG-binärfil/-kommando"
+
+#: common/mlcustomize/customize_cmdline.ml:399
+msgid "Set an extended attribute, including SELinux label"
+msgstr ""
 
 #: customize/customize_main.ml:80 builder/cmdline.ml:130
 msgid "Set attach disk format"
@@ -1902,6 +1913,10 @@ msgstr "Ange curl-binärfil/-kommando"
 #: get-kernel/get_kernel.ml:58 drivers/drivers.ml:51
 msgid "Set disk sector size"
 msgstr "Ange diskens sektorstorlek"
+
+#: common/mlcustomize/customize_run.ml:288
+msgid "Set extended attribute %s on %s"
+msgstr ""
 
 #: sysprep/main.ml:133 customize/customize_main.ml:84
 msgid "Set format (default: auto)"
@@ -1941,7 +1956,7 @@ msgstr "Ange utdatafilnamn"
 msgid "Set partition alignment (default: 128 sectors)"
 msgstr "Ange partitionsjustering (standard: 128 sektorer)"
 
-#: common/mlcustomize/customize_cmdline.ml:488
+#: common/mlcustomize/customize_cmdline.ml:501
 msgid "Set password crypto"
 msgstr "Ange lösenordskryptering"
 
@@ -1949,7 +1964,7 @@ msgstr "Ange lösenordskryptering"
 msgid "Set program name"
 msgstr "Ange programnamn"
 
-#: common/mlcustomize/customize_cmdline.ml:368
+#: common/mlcustomize/customize_cmdline.ml:370
 msgid "Set root password"
 msgstr "Ange root-lösenord"
 
@@ -1965,7 +1980,7 @@ msgstr "Ange mallens cachekatalog"
 msgid "Set temporary block device, directory or prebuilt file"
 msgstr "Ange en tillfällig blockenhet, katalog eller förbyggd fil"
 
-#: common/mlcustomize/customize_cmdline.ml:415
+#: common/mlcustomize/customize_cmdline.ml:428
 msgid "Set the default timezone"
 msgstr "Ange standardtidszon"
 
@@ -1973,7 +1988,7 @@ msgstr "Ange standardtidszon"
 msgid "Set the format for --list (default: short)"
 msgstr "Ange format för --list (standard: short)"
 
-#: common/mlcustomize/customize_cmdline.ml:288
+#: common/mlcustomize/customize_cmdline.ml:290
 msgid "Set the hostname"
 msgstr "Ange värdnamn"
 
@@ -1981,7 +1996,7 @@ msgstr "Ange värdnamn"
 msgid "Set the output architecture"
 msgstr "Ange utdataarkitektur"
 
-#: common/mlcustomize/customize_cmdline.ml:357
+#: common/mlcustomize/customize_cmdline.ml:359
 msgid "Set user password"
 msgstr "Ange användarlösenord"
 
@@ -1989,7 +2004,7 @@ msgstr "Ange användarlösenord"
 msgid "Setting a random seed"
 msgstr "Anger ett slumpfrö"
 
-#: common/mlcustomize/customize_run.ml:359
+#: common/mlcustomize/customize_run.ml:363
 msgid "Setting passwords"
 msgstr "Anger lösenord"
 
@@ -2005,7 +2020,7 @@ msgstr "Anger värdnamn: %s"
 msgid "Setting the machine ID in %s"
 msgstr "Anger maskin-ID i %s"
 
-#: common/mlcustomize/customize_run.ml:307
+#: common/mlcustomize/customize_run.ml:311
 msgid "Setting the timezone: %s"
 msgstr "Anger tidszon: %s"
 
@@ -2049,15 +2064,15 @@ msgstr "Åtgärden för glesning slutfördes utan fel."
 msgid "Specify a LUKS key"
 msgstr "Ange en LUKS-nyckel"
 
-#: common/mlcustomize/customize_cmdline.ml:404
+#: common/mlcustomize/customize_cmdline.ml:417
 msgid "TARFILE:REMOTEDIR"
 msgstr "TARFIL:FJÄRRKATALOG"
 
-#: common/mlcustomize/customize_cmdline.ml:323
+#: common/mlcustomize/customize_cmdline.ml:325
 msgid "TARGET:LINK[:LINK..]"
 msgstr "MÅL:LÄNK[:LÄNK..]"
 
-#: common/mlcustomize/customize_cmdline.ml:414
+#: common/mlcustomize/customize_cmdline.ml:427
 msgid "TIMEZONE"
 msgstr "TIDSZON"
 
@@ -2358,11 +2373,11 @@ msgstr "Totalt användbart utrymme"
 msgid "Trimming %s"
 msgstr "Trimmar %s"
 
-#: common/mlcustomize/customize_cmdline.ml:427
+#: common/mlcustomize/customize_cmdline.ml:440
 msgid "Truncate a file to zero size"
 msgstr "Kapa en fil till storleken noll"
 
-#: common/mlcustomize/customize_run.ml:299
+#: common/mlcustomize/customize_run.ml:303
 msgid "Truncating: %s"
 msgstr "Kapning: %s"
 
@@ -2370,15 +2385,15 @@ msgstr "Kapning: %s"
 msgid "Turn off sparse copying"
 msgstr "Inaktivera gles kopiering"
 
-#: common/mlcustomize/customize_cmdline.ml:204
+#: common/mlcustomize/customize_cmdline.ml:206
 msgid "UID:GID:PATH"
 msgstr "ANVÄNDAR-ID:GRUPP-ID:SÖKVÄG"
 
-#: common/mlcustomize/customize_cmdline.ml:351
+#: common/mlcustomize/customize_cmdline.ml:353
 msgid "USER:SELECTOR"
 msgstr "ANVÄNDARE:VÄLJARE"
 
-#: common/mlcustomize/customize_cmdline.ml:392
+#: common/mlcustomize/customize_cmdline.ml:405
 msgid "USER[:SELECTOR]"
 msgstr "ANVÄNDARE[:VÄLJARE]"
 
@@ -2390,31 +2405,31 @@ msgstr "UUID:t i växlingspartitionen %s ändrades från ”%s” till ”%s”"
 msgid "Uncompressing"
 msgstr "Packar upp"
 
-#: common/mlcustomize/customize_cmdline.ml:444
+#: common/mlcustomize/customize_cmdline.ml:457
 msgid "Uninstall package(s)"
 msgstr "Avinstallera paket"
 
-#: common/mlcustomize/customize_run.ml:316
+#: common/mlcustomize/customize_run.ml:320
 msgid "Uninstalling packages: %s"
 msgstr "Avinstallerar paket: %s"
 
-#: common/mlcustomize/customize_run.ml:295
+#: common/mlcustomize/customize_run.ml:299
 msgid "Unpack tar file: %s to %s"
 msgstr "Packar upp tar-filen: %s till %s"
 
-#: common/mlcustomize/customize_cmdline.ml:450
+#: common/mlcustomize/customize_cmdline.ml:463
 msgid "Update packages"
 msgstr "Uppdatera paket"
 
-#: common/mlcustomize/customize_run.ml:321
+#: common/mlcustomize/customize_run.ml:325
 msgid "Updating packages"
 msgstr "Uppdaterar paket"
 
-#: common/mlcustomize/customize_cmdline.ml:461
+#: common/mlcustomize/customize_cmdline.ml:474
 msgid "Upload local file to destination"
 msgstr "Ladda upp lokal fil till destinationen"
 
-#: common/mlcustomize/customize_run.ml:326
+#: common/mlcustomize/customize_run.ml:330
 msgid "Uploading: %s to %s"
 msgstr "Laddar upp: %s till %s"
 
@@ -2442,11 +2457,11 @@ msgstr "Använder den förbyggda filen %s som överlagring"
 msgid "Wrap log messages even if not tty"
 msgstr "Radbryt loggmeddelanden även om utdata inte går till en terminal"
 
-#: common/mlcustomize/customize_cmdline.ml:472
+#: common/mlcustomize/customize_cmdline.ml:485
 msgid "Write file"
 msgstr "Skriv fil"
 
-#: common/mlcustomize/customize_run.ml:351
+#: common/mlcustomize/customize_run.ml:355
 msgid "Writing: %s"
 msgstr "Skriver: %s"
 
@@ -2463,8 +2478,8 @@ msgid ""
 "You cannot use --shrink when there is no deficit (see ‘deficit’ in the virt-"
 "resize(1) man page)."
 msgstr ""
-"Du kan inte använda --shrink när det inte finns något underskott (se ”deficit"
-"” på manualsidan virt-resize(1))."
+"Du kan inte använda --shrink när det inte finns något underskott (se "
+"”deficit” på manualsidan virt-resize(1))."
 
 #: sysprep/sysprep_operation_yum_uuid.ml:35
 msgid ""
@@ -2562,11 +2577,11 @@ msgstr ""
 "möjligt. Prova i stället någon av flaggorna ”--firstboot*” (beskrivs i "
 "manualen virt-customize(1))."
 
-#: common/mlcustomize/customize_cmdline.ml:541
+#: common/mlcustomize/customize_cmdline.ml:554
 msgid "command '%s' cannot be used in command files, see the man page"
 msgstr "kommandot '%s' kan inte användas i kommandofiler; se manualsidan"
 
-#: common/mlcustomize/customize_cmdline.ml:558
+#: common/mlcustomize/customize_cmdline.ml:571
 msgid "command '%s' not valid, see the man page"
 msgstr "kommandot '%s' är ogiltigt; se manualsidan"
 
@@ -2601,9 +2616,10 @@ msgid ""
 "guest.  It may be either a very old or very new version of Windows that we "
 "cannot process."
 msgstr ""
-"kunde inte hitta registerposten HKEY_LOCAL_MACHINE\\SYSTEM\\DriverDatabase\\D"
-"eviceIds i den här Windows-gästen. Det kan vara en mycket gammal eller "
-"mycket ny Windows-version som vi inte kan hantera."
+"kunde inte hitta registerposten "
+"HKEY_LOCAL_MACHINE\\SYSTEM\\DriverDatabase\\DeviceIds i den här Windows-"
+"gästen. Det kan vara en mycket gammal eller mycket ny Windows-version som vi "
+"inte kan hantera."
 
 #: common/mlcustomize/firstboot.ml:232
 msgid ""
@@ -2912,9 +2928,9 @@ msgstr "internt fel: is_file_owned: oväntad utdata från kommandot dpkg: %s"
 msgid "internal error: regular expression did not match ‘%s’"
 msgstr "internt fel: det reguljära uttrycket matchade inte ”%s”"
 
-#. common/mlcustomize/customize_cmdline.ml:165
-#. common/mlcustomize/customize_cmdline.ml:157
-#: common/mlcustomize/customize_cmdline.ml:173
+#. common/mlcustomize/customize_cmdline.ml:167
+#. common/mlcustomize/customize_cmdline.ml:159
+#: common/mlcustomize/customize_cmdline.ml:175
 msgid "invalid format for '--%s' parameter, see the man page"
 msgstr "ogiltigt format för parametern '--%s'; se manualsidan"
 
@@ -2962,7 +2978,7 @@ msgstr "loggfil %s: %s (ignoreras)"
 msgid "lv"
 msgstr "logisk volym"
 
-#: common/mlcustomize/customize_cmdline.ml:484
+#: common/mlcustomize/customize_cmdline.ml:497
 msgid "md5|sha256|sha512"
 msgstr "md5|sha256|sha512"
 
@@ -3182,7 +3198,7 @@ msgstr ""
 "Om detta är fel använder du alternativet --password-crypto och rapporterar "
 "ett fel."
 
-#: common/mlcustomize/customize_run.ml:364
+#: common/mlcustomize/customize_run.ml:368
 msgid "passwords could not be set for this type of guest"
 msgstr "det gick inte att ange lösenord för den här typen av gäst"
 
@@ -3421,8 +3437,8 @@ msgid ""
 "\n"
 "The guest will be configured to use a slower emulated device."
 msgstr ""
-"det finns ingen virtio-nätverksdrivrutin för den här Windows-versionen "
-"(%d.%d %s). virt-v2v söker efter drivrutinen i %s\n"
+"det finns ingen virtio-nätverksdrivrutin för den här Windows-versionen (%d."
+"%d %s). virt-v2v söker efter drivrutinen i %s\n"
 "\n"
 "Gästen konfigureras att använda en långsammare emulerad enhet."
 
@@ -3430,7 +3446,7 @@ msgstr ""
 msgid "timezone '%s' does not exist, use a location like 'Europe/London'"
 msgstr "tidszonen '%s' finns inte; använd en plats som 'Europe/London'"
 
-#: common/mlcustomize/customize_run.ml:309
+#: common/mlcustomize/customize_run.ml:313
 msgid "timezone could not be set for this type of guest"
 msgstr "det gick inte att ange tidszon för den här typen av gäst"
 
@@ -3635,8 +3651,8 @@ msgid ""
 "you must give either -a or -d options.  Read virt-drivers(1) man page for "
 "further information."
 msgstr ""
-"du måste ange antingen alternativet -a eller -d. Läs manualsidan virt-drivers"
-"(1) för mer information."
+"du måste ange antingen alternativet -a eller -d. Läs manualsidan virt-"
+"drivers(1) för mer information."
 
 #: get-kernel/get_kernel.ml:94
 msgid ""
@@ -3651,8 +3667,8 @@ msgid ""
 "you must give either -a or -d options.  Read virt-sysprep(1) man page for "
 "further information."
 msgstr ""
-"du måste ange antingen alternativet -a eller -d. Läs manualsidan virt-sysprep"
-"(1) för mer information."
+"du måste ange antingen alternativet -a eller -d. Läs manualsidan virt-"
+"sysprep(1) för mer information."
 
 #: customize/customize_main.ml:123
 msgid ""
@@ -4038,8 +4054,8 @@ msgid ""
 "%s: Check mount(8) man page to ensure options ‘%s’\n"
 "%s: are supported by the filesystem that is being mounted.\n"
 msgstr ""
-"%s: Kontrollera manualsidan mount(8) för att säkerställa att alternativen ”%s"
-"”\n"
+"%s: Kontrollera manualsidan mount(8) för att säkerställa att alternativen "
+"”%s”\n"
 "%s: stöds av filsystemet som monteras.\n"
 
 #: common/options/options.c:291
@@ -4297,8 +4313,8 @@ msgstr ""
 "  --atime              Ignorera inte ändringar av åtkomsttid\n"
 "  -A image             Lägg till avbildning från den andra gästen\n"
 "  --blocksize[=512|4096]\n"
-"                       Ange diskens sektorstorlek för alternativet -a eller -"
-"A\n"
+"                       Ange diskens sektorstorlek för alternativet -a eller "
+"-A\n"
 "  --checksum[=...]     Använd kontrollsumma för filinnehållet\n"
 "  -c|--connect uri     Ange libvirt-URI för alternativet -d\n"
 "  --csv                Utdata med kommaseparerade värden\n"
