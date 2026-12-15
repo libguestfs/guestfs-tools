@@ -5,8 +5,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: guestfs-tools 1.57.6\n"
-"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/"
-"enter_bug.cgi?component=libguestfs&product=Virtualization+Tools\n"
+"Report-Msgid-Bugs-To: https://bugzilla.redhat.com/enter_bug.cgi?"
+"component=libguestfs&product=Virtualization+Tools\n"
 "POT-Creation-Date: 2026-08-14 11:42+0100\n"
 "PO-Revision-Date: 2026-11-23 19:18+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
@@ -330,7 +330,8 @@ msgstr ""
 
 #: builder/index_parser.ml:84
 msgid "%s: index is corrupt: %s: field ‘%s’ appears two or more times\n"
-msgstr "%s: indekss ir bojāts: %s: lauks „%s” parādās divas vai vairāk reizes\n"
+msgstr ""
+"%s: indekss ir bojāts: %s: lauks „%s” parādās divas vai vairāk reizes\n"
 
 #: builder/index_parser.ml:63
 msgid ""
@@ -397,8 +398,8 @@ msgid ""
 "partitions --long -a %s"
 msgstr ""
 "%s: avota diska attēlā nodalījums nav atrasts (šī kļūda radās no "
-"komandrindas opcijas „%s”).  Mēģiniet izpildīt šo komandu: virt-"
-"filesystems --partitions --long -a %s"
+"komandrindas opcijas „%s”).  Mēģiniet izpildīt šo komandu: virt-filesystems "
+"--partitions --long -a %s"
 
 #: resize/resize.ml:551
 msgid "%s: partition size %Ld < filesystem size %Ld"
@@ -504,8 +505,8 @@ msgstr "%s: indeksa failā jāizmanto relatīvi ceļi (nevis „%s”)\n"
 msgid "%s: zero length path in the index file\n"
 msgstr "%s: indeksa failā nulles garuma ceļš\n"
 
-#. common/mlcustomize/customize_cmdline.ml:270
-#: common/mlcustomize/customize_cmdline.ml:379
+#. common/mlcustomize/customize_cmdline.ml:272
+#: common/mlcustomize/customize_cmdline.ml:381
 msgid "'CMD+ARGS'"
 msgstr "'KOMANDA+ARGUMENTI'"
 
@@ -648,11 +649,11 @@ msgstr "--tmp prebuilt:file: %s: faila formāts nav qcow2"
 msgid "Add disk image file"
 msgstr "Pievienot diska attēla failu"
 
-#: common/mlcustomize/customize_cmdline.ml:317
+#: common/mlcustomize/customize_cmdline.ml:319
 msgid "Add package(s) to install"
 msgstr "Pievienot instalējamo(-s) pakotni(-es)"
 
-#: common/mlcustomize/customize_cmdline.ml:282
+#: common/mlcustomize/customize_cmdline.ml:284
 msgid "Add package(s) to install at first boot"
 msgstr "Pievienot pirmajā sāknēšanā instalējamo(-s) pakotni(-es)"
 
@@ -676,7 +677,7 @@ msgstr "Atļautās rakstzīmes ir burti, cipari, - _ un ."
 msgid "Already existing image with id %s and architecture %s"
 msgstr "Jau eksistē attēls ar id %s un arhitektūru %s"
 
-#: common/mlcustomize/customize_cmdline.ml:187
+#: common/mlcustomize/customize_cmdline.ml:189
 msgid "Append line(s) to the file"
 msgstr "Pievienot failam rindu(-as)"
 
@@ -738,11 +739,11 @@ msgstr "Mainīt LVM2 PV un VG UUID"
 msgid "Change filesystem UUIDs"
 msgstr "Mainīt failu sistēmu UUID"
 
-#: common/mlcustomize/customize_cmdline.ml:209
+#: common/mlcustomize/customize_cmdline.ml:211
 msgid "Change the owner user and group ID of a file or directory"
 msgstr "Mainīt faila vai direktorijas īpašnieka lietotāja un grupas ID"
 
-#: common/mlcustomize/customize_cmdline.ml:198
+#: common/mlcustomize/customize_cmdline.ml:200
 msgid "Change the permissions of a file"
 msgstr "Mainīt faila atļaujas"
 
@@ -774,7 +775,7 @@ msgstr ""
 msgid "Clearing Linux swap on %s"
 msgstr "Notīra Linux maiņatmiņu %s"
 
-#: common/mlcustomize/customize_cmdline.ml:500
+#: common/mlcustomize/customize_cmdline.ml:513
 msgid "Compatibility option doing nothing"
 msgstr "Saderības opcija, neko nedara"
 
@@ -790,15 +791,15 @@ msgstr "Pārveido %s uz %s"
 msgid "Converting to %s"
 msgstr "Pārveido uz %s"
 
-#: common/mlcustomize/customize_cmdline.ml:231
+#: common/mlcustomize/customize_cmdline.ml:233
 msgid "Copy files in disk image"
 msgstr "Kopēt failus diska attēlā"
 
-#: common/mlcustomize/customize_cmdline.ml:409
+#: common/mlcustomize/customize_cmdline.ml:422
 msgid "Copy local files or directories from a tarball into image"
 msgstr "Kopēt lokālus failus vai direktorijas no tar arhīva attēlā"
 
-#: common/mlcustomize/customize_cmdline.ml:242
+#: common/mlcustomize/customize_cmdline.ml:244
 msgid "Copy local files or directories into image"
 msgstr "Kopēt lokālus failus vai direktorijas attēlā"
 
@@ -818,7 +819,7 @@ msgstr "Kopē (attēlā): %s uz %s"
 msgid "Copying: %s to %s"
 msgstr "Kopē: %s uz %s"
 
-#: common/mlcustomize/customize_cmdline.ml:334
+#: common/mlcustomize/customize_cmdline.ml:336
 msgid "Create a directory"
 msgstr "Izveidot direktoriju"
 
@@ -830,7 +831,7 @@ msgstr "Izveidot pārklājuma ierīci %s avota diska aizsardzībai"
 msgid "Create overlay file in %s to protect source disk"
 msgstr "Izveidot pārklājuma failu %s avota diska aizsardzībai"
 
-#: common/mlcustomize/customize_cmdline.ml:328
+#: common/mlcustomize/customize_cmdline.ml:330
 msgid "Create symbolic links"
 msgstr "Izveidot simboliskās saites"
 
@@ -880,16 +881,16 @@ msgstr ""
 "Pielāgot viesi, norādot L<virt-customize(1)> opcijas\n"
 "pakotņu instalēšanai, failu rediģēšanai u. tml."
 
-#. common/mlcustomize/customize_cmdline.ml:333
-#: common/mlcustomize/customize_cmdline.ml:512
+#. common/mlcustomize/customize_cmdline.ml:335
+#: common/mlcustomize/customize_cmdline.ml:525
 msgid "DIR"
 msgstr "DIR"
 
-#: common/mlcustomize/customize_cmdline.ml:506
+#: common/mlcustomize/customize_cmdline.ml:519
 msgid "Defer SELinux relabelling until boot"
 msgstr "Atlikt SELinux pārmarķēšanu līdz sāknēšanai"
 
-#: common/mlcustomize/customize_cmdline.ml:248
+#: common/mlcustomize/customize_cmdline.ml:250
 msgid "Delete a file or directory"
 msgstr "Dzēst failu vai direktoriju"
 
@@ -945,7 +946,7 @@ msgstr "Parādīt versiju un iziet"
 msgid "Do not fsync output file on exit"
 msgstr "Neizpildīt izvades faila fsync, izejot"
 
-#: common/mlcustomize/customize_cmdline.ml:494
+#: common/mlcustomize/customize_cmdline.ml:507
 msgid "Do not relabel files with correct SELinux labels"
 msgstr "Nepārmarķēt failus ar pareizām SELinux etiķetēm"
 
@@ -997,7 +998,7 @@ msgstr "Lejupielādes izmērs:"
 msgid "Downloading: %s"
 msgstr "Lejupielādē: %s"
 
-#: common/mlcustomize/customize_cmdline.ml:259
+#: common/mlcustomize/customize_cmdline.ml:261
 msgid "Edit file using Perl expression"
 msgstr "Rediģēt failu ar Perl izteiksmi"
 
@@ -1045,7 +1046,7 @@ msgstr "Pārbauda %s"
 msgid "Examining the guest ..."
 msgstr "Pārbauda viesi ..."
 
-#: common/mlcustomize/customize_cmdline.ml:515
+#: common/mlcustomize/customize_cmdline.ml:528
 msgid "Exclude directories from SELinux relabelling"
 msgstr "Izslēgt direktorijas no SELinux pārmarķēšanas"
 
@@ -1077,29 +1078,35 @@ msgstr "Paplašina %s%s, izmantojot metodi „%s”"
 msgid "Extracting data from the image..."
 msgstr "Izvelk datus no attēla..."
 
-#. common/mlcustomize/customize_cmdline.ml:420
-#. common/mlcustomize/customize_cmdline.ml:385
-#: common/mlcustomize/customize_cmdline.ml:426
+#. common/mlcustomize/customize_cmdline.ml:433
+#. common/mlcustomize/customize_cmdline.ml:387
+#: common/mlcustomize/customize_cmdline.ml:439
 msgid "FILE"
 msgstr "FAILS"
 
-#: common/mlcustomize/customize_cmdline.ml:467
+#: common/mlcustomize/customize_cmdline.ml:480
 msgid "FILE:CONTENT"
 msgstr "FAILS:SATURS"
 
-#: common/mlcustomize/customize_cmdline.ml:456
+#: common/mlcustomize/customize_cmdline.ml:469
 msgid "FILE:DEST"
 msgstr "FAILS:MĒRĶIS"
 
-#: common/mlcustomize/customize_cmdline.ml:254
+#: common/mlcustomize/customize_cmdline.ml:256
 msgid "FILE:EXPR"
 msgstr "FAILS:IZTEIKSME"
 
-#: common/mlcustomize/customize_cmdline.ml:182
+#: common/mlcustomize/customize_cmdline.ml:184
 msgid "FILE:LINE"
 msgstr "FAILS:RINDA"
 
-#: common/mlcustomize/customize_cmdline.ml:215
+#: common/mlcustomize/customize_cmdline.ml:394
+#, fuzzy
+#| msgid "FILENAME"
+msgid "FILE:NAME:VALUE"
+msgstr "FAILA_NOSAUKUMS"
+
+#: common/mlcustomize/customize_cmdline.ml:217
 msgid "FILENAME"
 msgstr "FAILA_NOSAUKUMS"
 
@@ -1229,7 +1236,7 @@ msgstr ""
 msgid "Get kernel from image"
 msgstr "Iegūt kodolu no attēla"
 
-#: common/mlcustomize/customize_cmdline.ml:287
+#: common/mlcustomize/customize_cmdline.ml:289
 msgid "HOSTNAME"
 msgstr "RESURSDATORA_NOSAUKUMS"
 
@@ -1263,21 +1270,22 @@ msgstr "Ignorēt nodalījumu"
 
 #: sysprep/sysprep_operation_ca_certificates.ml:56
 msgid "In case any certificate is removed, the system CA store is updated."
-msgstr "Ja kāds sertifikāts tiek noņemts, tiek atjaunināta sistēmas CA krātuve."
+msgstr ""
+"Ja kāds sertifikāts tiek noņemts, tiek atjaunināta sistēmas CA krātuve."
 
-#: common/mlcustomize/customize_cmdline.ml:398
+#: common/mlcustomize/customize_cmdline.ml:411
 msgid "Inject a public key into the guest"
 msgstr "Injicēt viesī publisko atslēgu"
 
-#: common/mlcustomize/customize_cmdline.ml:294
+#: common/mlcustomize/customize_cmdline.ml:296
 msgid "Inject the Balloon Server into a Windows guest"
 msgstr "Injicēt Windows viesī balona serveri"
 
-#: common/mlcustomize/customize_cmdline.ml:300
+#: common/mlcustomize/customize_cmdline.ml:302
 msgid "Inject the QEMU Guest Agent into a Windows guest"
 msgstr "Injicēt Windows viesī QEMU viesa aģentu"
 
-#: common/mlcustomize/customize_cmdline.ml:306
+#: common/mlcustomize/customize_cmdline.ml:308
 msgid "Inject virtio-win drivers into a Windows guest"
 msgstr "Injicēt Windows viesī virtio-win draiverus"
 
@@ -1301,7 +1309,7 @@ msgstr "Instalē pakotnes: %s"
 msgid "Key: %s\n"
 msgstr "Atslēga: %s\n"
 
-#: common/mlcustomize/customize_cmdline.ml:237
+#: common/mlcustomize/customize_cmdline.ml:239
 msgid "LOCALPATH:REMOTEDIR"
 msgstr "LOKĀLAIS_CEĻŠ:ATTĀLĀ_DIREKTORIJA"
 
@@ -1317,9 +1325,9 @@ msgstr "Uzskaitīt pieejamās veidnes"
 msgid "List supported operations"
 msgstr "Uzskaitīt atbalstītās darbības"
 
-#. common/mlcustomize/customize_cmdline.ml:299
-#. common/mlcustomize/customize_cmdline.ml:293
-#: common/mlcustomize/customize_cmdline.ml:305
+#. common/mlcustomize/customize_cmdline.ml:301
+#. common/mlcustomize/customize_cmdline.ml:295
+#: common/mlcustomize/customize_cmdline.ml:307
 msgid "METHOD"
 msgstr "METODE"
 
@@ -1343,7 +1351,7 @@ msgstr "Mainīt diska attēlu uz vietas"
 msgid "Mount point on host"
 msgstr "Montēšanas punkts resursdatorā"
 
-#: common/mlcustomize/customize_cmdline.ml:345
+#: common/mlcustomize/customize_cmdline.ml:347
 msgid "Move files in disk image"
 msgstr "Pārvietot failus diska attēlā"
 
@@ -1423,7 +1431,7 @@ msgstr ""
 "instalētu Windows pirmās sāknēšanas skriptus.  To var iegūt, uzbūvējot "
 "rhsrvany (https://github.com/rwmjones/rhsrvany)"
 
-#: common/mlcustomize/customize_cmdline.ml:521
+#: common/mlcustomize/customize_cmdline.ml:534
 msgid "Only relabel FHS directories"
 msgstr "Pārmarķēt tikai FHS direktorijas"
 
@@ -1451,18 +1459,18 @@ msgstr "Izvades formāts (noklusējums: raw)"
 msgid "Output size"
 msgstr "Izvades izmērs"
 
-#. common/mlcustomize/customize_cmdline.ml:247
-#: common/mlcustomize/customize_cmdline.ml:432
+#. common/mlcustomize/customize_cmdline.ml:249
+#: common/mlcustomize/customize_cmdline.ml:445
 msgid "PATH"
 msgstr "PATH"
 
-#: common/mlcustomize/customize_cmdline.ml:193
+#: common/mlcustomize/customize_cmdline.ml:195
 msgid "PERMISSIONS:FILE"
 msgstr "ATĻAUJAS:FAILS"
 
-#. common/mlcustomize/customize_cmdline.ml:312
-#. common/mlcustomize/customize_cmdline.ml:277
-#: common/mlcustomize/customize_cmdline.ml:439
+#. common/mlcustomize/customize_cmdline.ml:314
+#. common/mlcustomize/customize_cmdline.ml:279
+#: common/mlcustomize/customize_cmdline.ml:452
 msgid "PKG,PKG.."
 msgstr "PAKOTNE,PAKOTNE.."
 
@@ -1498,7 +1506,7 @@ msgstr "Sagatavo %s"
 msgid "Print info about template cache"
 msgstr "Izvadīt informāciju par veidņu kešatmiņu"
 
-#: common/mlcustomize/customize_cmdline.ml:220
+#: common/mlcustomize/customize_cmdline.ml:222
 msgid "Read customize commands from file"
 msgstr "Nolasīt pielāgošanas komandas no faila"
 
@@ -1506,11 +1514,11 @@ msgstr "Nolasīt pielāgošanas komandas no faila"
 msgid "Read passphrases from stdin"
 msgstr "Nolasīt paroles frāzes no stdin"
 
-#: common/mlcustomize/customize_cmdline.ml:433
+#: common/mlcustomize/customize_cmdline.ml:446
 msgid "Recursively truncate all files in directory"
 msgstr "Rekursīvi saīsināt visus direktorijas failus"
 
-#: common/mlcustomize/customize_run.ml:303
+#: common/mlcustomize/customize_run.ml:307
 msgid "Recursively truncating: %s"
 msgstr "Rekursīvi saīsina: %s"
 
@@ -1776,19 +1784,19 @@ msgstr ""
 msgid "Run arbitrary scripts against the guest"
 msgstr "Palaist viesim patvaļīgus skriptus"
 
-#: common/mlcustomize/customize_cmdline.ml:271
+#: common/mlcustomize/customize_cmdline.ml:273
 msgid "Run command at first guest boot"
 msgstr "Palaist komandu viesa pirmajā sāknēšanā"
 
-#: common/mlcustomize/customize_cmdline.ml:380
+#: common/mlcustomize/customize_cmdline.ml:382
 msgid "Run command in disk image"
 msgstr "Palaist komandu diska attēlā"
 
-#: common/mlcustomize/customize_cmdline.ml:265
+#: common/mlcustomize/customize_cmdline.ml:267
 msgid "Run script at first guest boot"
 msgstr "Palaist skriptu viesa pirmajā sāknēšanā"
 
-#: common/mlcustomize/customize_cmdline.ml:374
+#: common/mlcustomize/customize_cmdline.ml:376
 msgid "Run script in disk image"
 msgstr "Palaist skriptu diska attēlā"
 
@@ -1808,11 +1816,11 @@ msgstr ""
 "B<Piezīme:> Ja skripts nav $PATH, jānorāda\n"
 "pilns absolūtais ceļš uz skriptu."
 
-#: common/mlcustomize/customize_cmdline.ml:421
+#: common/mlcustomize/customize_cmdline.ml:434
 msgid "Run touch on a file"
 msgstr "Izpildīt touch failam"
 
-#: common/mlcustomize/customize_run.ml:312
+#: common/mlcustomize/customize_run.ml:316
 msgid "Running touch: %s"
 msgstr "Izpilda touch: %s"
 
@@ -1821,38 +1829,38 @@ msgstr "Izpilda touch: %s"
 msgid "Running: %s"
 msgstr "Izpilda: %s"
 
-#. common/mlcustomize/customize_cmdline.ml:264
-#: common/mlcustomize/customize_cmdline.ml:373
+#. common/mlcustomize/customize_cmdline.ml:266
+#: common/mlcustomize/customize_cmdline.ml:375
 msgid "SCRIPT"
 msgstr "SKRIPTS"
 
 #: common/mltools/tools_utils.ml:430
-#: common/mlcustomize/customize_cmdline.ml:363
+#: common/mlcustomize/customize_cmdline.ml:365
 msgid "SELECTOR"
 msgstr "ATLASĪTĀJS"
 
-#: common/mlcustomize/customize_run.ml:372
+#: common/mlcustomize/customize_run.ml:376
 msgid "SELinux relabelling"
 msgstr "SELinux pārmarķēšana"
 
-#: common/mlcustomize/customize_run.ml:374
+#: common/mlcustomize/customize_run.ml:378
 msgid "SELinux relabelling deferred to first boot"
 msgstr "SELinux pārmarķēšana atlikta līdz pirmajai sāknēšanai"
 
-#: common/mlcustomize/customize_run.ml:373
+#: common/mlcustomize/customize_run.ml:377
 msgid "SELinux relabelling only FHS"
 msgstr "SELinux pārmarķēšana tikai FHS"
 
-#. common/mlcustomize/customize_cmdline.ml:226
-#: common/mlcustomize/customize_cmdline.ml:340
+#. common/mlcustomize/customize_cmdline.ml:228
+#: common/mlcustomize/customize_cmdline.ml:342
 msgid "SOURCE:DEST"
 msgstr "AVOTS:MĒRĶIS"
 
-#: common/mlcustomize/customize_run.ml:292
+#: common/mlcustomize/customize_run.ml:296
 msgid "SSH key could not be injected for this type of guest"
 msgstr "šāda tipa viesim SSH atslēgu nevarēja injicēt"
 
-#: common/mlcustomize/customize_run.ml:289
+#: common/mlcustomize/customize_run.ml:293
 msgid "SSH key inject: %s"
 msgstr "SSH atslēgas injicēšana: %s"
 
@@ -1860,15 +1868,15 @@ msgstr "SSH atslēgas injicēšana: %s"
 msgid "Script or program to run on guest"
 msgstr "Viesim palaižamais skripts vai programma"
 
-#: common/mlcustomize/customize_cmdline.ml:386
+#: common/mlcustomize/customize_cmdline.ml:388
 msgid "Scrub a file"
 msgstr "Attīrīt failu"
 
-#: common/mlcustomize/customize_cmdline.ml:478
+#: common/mlcustomize/customize_cmdline.ml:491
 msgid "Scrub build log file"
 msgstr "Attīrīt būvēšanas žurnāla failu"
 
-#: common/mlcustomize/customize_run.ml:386
+#: common/mlcustomize/customize_run.ml:390
 msgid "Scrubbing the log file"
 msgstr "Attīra žurnāla failu"
 
@@ -1879,6 +1887,10 @@ msgstr "Attīra: %s"
 #: builder/repository_main.ml:52 builder/cmdline.ml:149
 msgid "Set GPG binary/command"
 msgstr "Iestatīt GPG bināro failu/komandu"
+
+#: common/mlcustomize/customize_cmdline.ml:399
+msgid "Set an extended attribute, including SELinux label"
+msgstr ""
 
 #: customize/customize_main.ml:80 builder/cmdline.ml:130
 msgid "Set attach disk format"
@@ -1891,6 +1903,10 @@ msgstr "Iestatīt curl bināro failu/komandu"
 #: get-kernel/get_kernel.ml:58 drivers/drivers.ml:51
 msgid "Set disk sector size"
 msgstr "Iestatīt diska sektora izmēru"
+
+#: common/mlcustomize/customize_run.ml:288
+msgid "Set extended attribute %s on %s"
+msgstr ""
 
 #: sysprep/main.ml:133 customize/customize_main.ml:84
 msgid "Set format (default: auto)"
@@ -1930,7 +1946,7 @@ msgstr "Iestatīt izvades faila nosaukumu"
 msgid "Set partition alignment (default: 128 sectors)"
 msgstr "Iestatīt nodalījumu līdzinājumu (noklusējums: 128 sektori)"
 
-#: common/mlcustomize/customize_cmdline.ml:488
+#: common/mlcustomize/customize_cmdline.ml:501
 msgid "Set password crypto"
 msgstr "Iestatīt paroles kriptogrāfiju"
 
@@ -1938,7 +1954,7 @@ msgstr "Iestatīt paroles kriptogrāfiju"
 msgid "Set program name"
 msgstr "Iestatīt programmas nosaukumu"
 
-#: common/mlcustomize/customize_cmdline.ml:368
+#: common/mlcustomize/customize_cmdline.ml:370
 msgid "Set root password"
 msgstr "Iestatīt root paroli"
 
@@ -1955,7 +1971,7 @@ msgid "Set temporary block device, directory or prebuilt file"
 msgstr ""
 "Iestatīt pagaidu bloku ierīci, direktoriju vai iepriekš sagatavotu failu"
 
-#: common/mlcustomize/customize_cmdline.ml:415
+#: common/mlcustomize/customize_cmdline.ml:428
 msgid "Set the default timezone"
 msgstr "Iestatīt noklusējuma laika joslu"
 
@@ -1963,7 +1979,7 @@ msgstr "Iestatīt noklusējuma laika joslu"
 msgid "Set the format for --list (default: short)"
 msgstr "Iestatīt --list formātu (noklusējums: short)"
 
-#: common/mlcustomize/customize_cmdline.ml:288
+#: common/mlcustomize/customize_cmdline.ml:290
 msgid "Set the hostname"
 msgstr "Resursdatora nosaukuma iestatīšana"
 
@@ -1971,7 +1987,7 @@ msgstr "Resursdatora nosaukuma iestatīšana"
 msgid "Set the output architecture"
 msgstr "Iestatīt izvades arhitektūru"
 
-#: common/mlcustomize/customize_cmdline.ml:357
+#: common/mlcustomize/customize_cmdline.ml:359
 msgid "Set user password"
 msgstr "Iestatīt lietotāja paroli"
 
@@ -1979,7 +1995,7 @@ msgstr "Iestatīt lietotāja paroli"
 msgid "Setting a random seed"
 msgstr "Iestata nejaušības sēklu"
 
-#: common/mlcustomize/customize_run.ml:359
+#: common/mlcustomize/customize_run.ml:363
 msgid "Setting passwords"
 msgstr "Iestata paroles"
 
@@ -1995,7 +2011,7 @@ msgstr "Iestata resursdatora nosaukumu: %s"
 msgid "Setting the machine ID in %s"
 msgstr "Iestata mašīnas ID %s"
 
-#: common/mlcustomize/customize_run.ml:307
+#: common/mlcustomize/customize_run.ml:311
 msgid "Setting the timezone: %s"
 msgstr "Iestata laika joslu: %s"
 
@@ -2039,15 +2055,15 @@ msgstr "Retināšana pabeigta bez kļūdām."
 msgid "Specify a LUKS key"
 msgstr "Norādīt LUKS atslēgu"
 
-#: common/mlcustomize/customize_cmdline.ml:404
+#: common/mlcustomize/customize_cmdline.ml:417
 msgid "TARFILE:REMOTEDIR"
 msgstr "TAR_FAILS:ATTĀLĀ_DIREKTORIJA"
 
-#: common/mlcustomize/customize_cmdline.ml:323
+#: common/mlcustomize/customize_cmdline.ml:325
 msgid "TARGET:LINK[:LINK..]"
 msgstr "MĒRĶIS:SAITE[:SAITE..]"
 
-#: common/mlcustomize/customize_cmdline.ml:414
+#: common/mlcustomize/customize_cmdline.ml:427
 msgid "TIMEZONE"
 msgstr "LAIKA_JOSLA"
 
@@ -2304,8 +2320,8 @@ msgstr ""
 "tik daudz brīvas vietas nebūs vajadzīgs.\n"
 "\n"
 "Šo brīdinājumu var ignorēt vai pārvērst par stingru kļūmi ar\n"
-"opciju --check-tmpdir=(ignore|continue|warn|fail).  Skatiet virt-sparsify(1)"
-".\n"
+"opciju --check-tmpdir=(ignore|continue|warn|fail).  Skatiet virt-"
+"sparsify(1).\n"
 "\n"
 "%!"
 
@@ -2347,11 +2363,11 @@ msgstr "Kopējā izmantojamā vieta"
 msgid "Trimming %s"
 msgstr "Apgriež %s"
 
-#: common/mlcustomize/customize_cmdline.ml:427
+#: common/mlcustomize/customize_cmdline.ml:440
 msgid "Truncate a file to zero size"
 msgstr "Saīsināt failu līdz nulles izmēram"
 
-#: common/mlcustomize/customize_run.ml:299
+#: common/mlcustomize/customize_run.ml:303
 msgid "Truncating: %s"
 msgstr "Saīsina: %s"
 
@@ -2359,15 +2375,15 @@ msgstr "Saīsina: %s"
 msgid "Turn off sparse copying"
 msgstr "Izslēgt retināto kopēšanu"
 
-#: common/mlcustomize/customize_cmdline.ml:204
+#: common/mlcustomize/customize_cmdline.ml:206
 msgid "UID:GID:PATH"
 msgstr "UID:GID:CEĻŠ"
 
-#: common/mlcustomize/customize_cmdline.ml:351
+#: common/mlcustomize/customize_cmdline.ml:353
 msgid "USER:SELECTOR"
 msgstr "LIETOTĀJS:ATLASĪTĀJS"
 
-#: common/mlcustomize/customize_cmdline.ml:392
+#: common/mlcustomize/customize_cmdline.ml:405
 msgid "USER[:SELECTOR]"
 msgstr "LIETOTĀJS[:ATLASĪTĀJS]"
 
@@ -2379,31 +2395,31 @@ msgstr "UUID maiņatmiņas nodalījumā %s mainīts no „%s” uz „%s”"
 msgid "Uncompressing"
 msgstr "Atspiež"
 
-#: common/mlcustomize/customize_cmdline.ml:444
+#: common/mlcustomize/customize_cmdline.ml:457
 msgid "Uninstall package(s)"
 msgstr "Atinstalēt pakotni(-es)"
 
-#: common/mlcustomize/customize_run.ml:316
+#: common/mlcustomize/customize_run.ml:320
 msgid "Uninstalling packages: %s"
 msgstr "Atinstalē pakotnes: %s"
 
-#: common/mlcustomize/customize_run.ml:295
+#: common/mlcustomize/customize_run.ml:299
 msgid "Unpack tar file: %s to %s"
 msgstr "Izpako tar failu: %s uz %s"
 
-#: common/mlcustomize/customize_cmdline.ml:450
+#: common/mlcustomize/customize_cmdline.ml:463
 msgid "Update packages"
 msgstr "Atjaunināt pakotnes"
 
-#: common/mlcustomize/customize_run.ml:321
+#: common/mlcustomize/customize_run.ml:325
 msgid "Updating packages"
 msgstr "Atjaunina pakotnes"
 
-#: common/mlcustomize/customize_cmdline.ml:461
+#: common/mlcustomize/customize_cmdline.ml:474
 msgid "Upload local file to destination"
 msgstr "Augšupielādēt lokālu failu mērķī"
 
-#: common/mlcustomize/customize_run.ml:326
+#: common/mlcustomize/customize_run.ml:330
 msgid "Uploading: %s to %s"
 msgstr "Augšupielādē: %s uz %s"
 
@@ -2431,11 +2447,11 @@ msgstr "Kā pārklājumu izmanto iepriekš sagatavoto failu %s"
 msgid "Wrap log messages even if not tty"
 msgstr "Aplauzt žurnāla ziņojumus arī tad, ja nav tty"
 
-#: common/mlcustomize/customize_cmdline.ml:472
+#: common/mlcustomize/customize_cmdline.ml:485
 msgid "Write file"
 msgstr "Ierakstīt failu"
 
-#: common/mlcustomize/customize_run.ml:351
+#: common/mlcustomize/customize_run.ml:355
 msgid "Writing: %s"
 msgstr "Raksta: %s"
 
@@ -2548,14 +2564,14 @@ msgstr ""
 "būt libguestfs pārbaudes kļūme.\n"
 "\n"
 "OS, kurām nav pakotņu pārvaldības (piemēram, Windows), tas nav iespējams.  "
-"Tā vietā mēģiniet kādu no karogiem „--firstboot*” (aprakstīti virt-customize"
-"(1) rokasgrāmatā)."
+"Tā vietā mēģiniet kādu no karogiem „--firstboot*” (aprakstīti virt-"
+"customize(1) rokasgrāmatā)."
 
-#: common/mlcustomize/customize_cmdline.ml:541
+#: common/mlcustomize/customize_cmdline.ml:554
 msgid "command '%s' cannot be used in command files, see the man page"
 msgstr "komandu „%s” nevar izmantot komandu failos, skatiet rokasgrāmatas lapu"
 
-#: common/mlcustomize/customize_cmdline.ml:558
+#: common/mlcustomize/customize_cmdline.ml:571
 msgid "command '%s' not valid, see the man page"
 msgstr "komanda „%s” nav derīga, skatiet rokasgrāmatas lapu"
 
@@ -2590,9 +2606,9 @@ msgid ""
 "guest.  It may be either a very old or very new version of Windows that we "
 "cannot process."
 msgstr ""
-"šajā Windows viesī neizdevās atrast reģistra ierakstu HKEY_LOCAL_MACHINE\\S"
-"YSTEM\\DriverDatabase\\DeviceIds.  Tā var būt ļoti veca vai ļoti jauna "
-"Windows versija, ko nevaram apstrādāt."
+"šajā Windows viesī neizdevās atrast reģistra ierakstu "
+"HKEY_LOCAL_MACHINE\\SYSTEM\\DriverDatabase\\DeviceIds.  Tā var būt ļoti veca "
+"vai ļoti jauna Windows versija, ko nevaram apstrādāt."
 
 #: common/mlcustomize/firstboot.ml:232
 msgid ""
@@ -2901,9 +2917,9 @@ msgstr "iekšēja kļūda: is_file_owned: negaidīta dpkg komandas izvade: %s"
 msgid "internal error: regular expression did not match ‘%s’"
 msgstr "iekšēja kļūda: regulārā izteiksme neatbilda „%s”"
 
-#. common/mlcustomize/customize_cmdline.ml:165
-#. common/mlcustomize/customize_cmdline.ml:157
-#: common/mlcustomize/customize_cmdline.ml:173
+#. common/mlcustomize/customize_cmdline.ml:167
+#. common/mlcustomize/customize_cmdline.ml:159
+#: common/mlcustomize/customize_cmdline.ml:175
 msgid "invalid format for '--%s' parameter, see the man page"
 msgstr "nederīgs „--%s” parametra formāts, skatiet rokasgrāmatas lapu"
 
@@ -2951,7 +2967,7 @@ msgstr "žurnāla fails %s: %s (ignorēts)"
 msgid "lv"
 msgstr "lv"
 
-#: common/mlcustomize/customize_cmdline.ml:484
+#: common/mlcustomize/customize_cmdline.ml:497
 msgid "md5|sha256|sha512"
 msgstr "md5|sha256|sha512"
 
@@ -3168,7 +3184,7 @@ msgstr ""
 "Ja tas nav pareizi, izmantojiet opciju --password-crypto un ziņojiet par "
 "kļūdu."
 
-#: common/mlcustomize/customize_run.ml:364
+#: common/mlcustomize/customize_run.ml:368
 msgid "passwords could not be set for this type of guest"
 msgstr "šāda tipa viesim paroles nevarēja iestatīt"
 
@@ -3186,7 +3202,8 @@ msgstr "pvresize"
 
 #: sparsify/in_place.ml:136 sparsify/copying.ml:288
 msgid "pwrite: short write restoring swap partition header"
-msgstr "pwrite: nepilnīga rakstīšana, atjaunojot maiņatmiņas nodalījuma galveni"
+msgstr ""
+"pwrite: nepilnīga rakstīšana, atjaunojot maiņatmiņas nodalījuma galveni"
 
 #: sparsify/in_place.ml:190
 msgid "quit (^C) at user request"
@@ -3417,7 +3434,7 @@ msgstr ""
 "laika josla „%s” neeksistē, izmantojiet atrašanās vietu, piem., „Europe/"
 "London”"
 
-#: common/mlcustomize/customize_run.ml:309
+#: common/mlcustomize/customize_run.ml:313
 msgid "timezone could not be set for this type of guest"
 msgstr "šāda tipa viesim laika joslu nevarēja iestatīt"
 
@@ -4849,8 +4866,8 @@ msgstr ""
 "Autortiesības (C) 2010-2025 Red Hat Inc.\n"
 "Lietošana:\n"
 "  %s [--opcijas] -d domēna_nosaukums direktorija [direktorija ...]\n"
-"  %s [--opcijas] -a disk.img [-a disk.img ...] direktorija [direktorija "
-"...]\n"
+"  %s [--opcijas] -a disk.img [-a disk.img ...] direktorija "
+"[direktorija ...]\n"
 "Opcijas:\n"
 "  -a|--add image       Pievienot attēlu\n"
 "  --blocksize[=512|4096]\n"
